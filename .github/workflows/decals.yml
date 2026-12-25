@@ -15,14 +15,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/cache@v4
-        with:
-          path: creators.json
-          key: makers-${{ github.run_id }}
-          restore-keys: makers-
-      - run: PRIVATE=$(gh api "repos/$GITHUB_REPOSITORY" --jq .private || echo unknown) python3 .github/fetch.py
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - run: python3 .github/fetch.py
       - run: |
           git add decals sounds index.json refused.json
           git diff --cached --quiet && exit 0
