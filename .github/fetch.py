@@ -1,8 +1,10 @@
-"""Downloads the decals in publish.txt (and all.txt, when the repo is private) that are not here yet, then writes index.json."""
+"""Downloads the decals and sounds of the game (on a public repo: publish.txt and what owners.txt made) that are not here yet, then writes index.json."""
 import json, os, pathlib, re, shutil, subprocess, tempfile, time, urllib.error, urllib.parse, urllib.request
 
 THUMBS = os.environ.get("THUMBS", "https://thumbnails.roblox.com/v1/assets")
 CONVERTER = os.environ.get("CONVERTER", "https://roblox-decal-converter.quincianf3x.workers.dev")
+DETAILS = os.environ.get("DETAILS", "https://economy.roblox.com/v2/assets")
+PAUSE = float(os.environ.get("PAUSE", ".5"))
 KINDS = {".png", ".jpg", ".webp", ".ogg", ".mp3", ".wav"}
 home, noise = pathlib.Path("decals"), pathlib.Path("sounds")
 REFUSED = pathlib.Path("refused.json")        # Roblox said no. Delete a line there to try it again
@@ -10,8 +12,8 @@ have = lambda: {f.stem: f for f in sorted([*home.iterdir(), *noise.iterdir()]) i
 
 STOP = time.time() + 40 * 60                  # save what is there after 40 minutes, the next run goes on
 
-def get(url, most=9_000_000):
-    for wait in (5, 20, 60, 0):
+def get(url, most=9_000_000, tries=(5, 20, 60, 0)):
+    for wait in tries:
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "roblox-asset-storage"}), timeout=40) as r:
                 return r.read(most)
@@ -45,9 +47,35 @@ def smaller(b):
         print("::warning::Kept a wav as it is:", e)
         return b
 
-def sounds(refused, failed):
+CREATORS = pathlib.Path("creators.json")       # id -> "u" or "g" and the number of who made it
+
+def listed(name): return re.findall(r"(?m)^\s*([1-9]\d{0,15})\b", pathlib.Path(name).read_text())
+
+def ours(ids):
+    """The IDs made by someone in owners.txt. Looks up a part each run and remembers it."""
+    who = json.loads(CREATORS.read_text()) if CREATORS.exists() else {}
+    own = {k[0] + n for k, n in re.findall(r"(?m)^\s*(user|group)\s+(\d+)", pathlib.Path("owners.txt").read_text())}
+    until, errors = time.time() + 20 * 60, 0
+    for i in ids:
+        if i in who: continue
+        if time.time() > until or errors >= 5: break
+        try:
+            c = json.loads(get(f"{DETAILS}/{i}/details", tries=(20, 60, 0))).get("Creator") or {}
+            t = c.get("CreatorTargetId")
+            who[i] = ("g" if c.get("CreatorType") == "Group" else "u") + str(t) if t else "?"
+            errors = 0
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 404): who[i] = "?"
+            else: errors += 1; print(f"::warning::Creator of {i}: error {e.code}")
+        except (OSError, ValueError) as e: errors += 1; print(f"::warning::Creator of {i}: {e}")
+        time.sleep(PAUSE)
+    CREATORS.write_text(json.dumps(who, indent=0) + "\n")
+    print(sum(i in who for i in ids), "of", len(ids), "creators known")
+    return {i for i in ids if who.get(i) in own}
+
+def sounds(ids, refused, failed):
     """Roblox only gives sounds to a key. The converter has it, and only gives out the IDs in sounds.txt."""
-    for i in re.findall(r"(?m)^([1-9]\d{0,15})\b", pathlib.Path("sounds.txt").read_text()):
+    for i in ids:
         if i in refused or i in have(): continue
         if time.time() > STOP: failed["sounds"] = "out of time, the next run goes on"; return
         try: b = get(f"{CONVERTER}/v1/sound/{i}", 26_000_000)
@@ -62,15 +90,16 @@ def sounds(refused, failed):
         if kind(b) == "wav": b = smaller(b)
         if kind(b): (noise / f"{i}.{kind(b)}").write_bytes(b)
         else: refused[i] = "not a sound"
-        time.sleep(.3)
+        time.sleep(PAUSE)
 
 def main():
-    text = pathlib.Path("publish.txt").read_text()
-    if os.environ.get("PRIVATE") == "true":      # the full list has other people's decals: never on a public repo
-        text += "\n" + pathlib.Path("all.txt").read_text()
-        try: text += "\n" + get(CONVERTER + "/v1/ids").decode()   # IDs sent from the Roblox tab in Godot
-        except OSError as e: print("::warning::No new IDs from the converter:", e)
-    ids = re.findall(r"(?m)^\s*([1-9]\d{0,15})\b", text)
+    decals, noises = listed("all.txt"), listed("sounds.txt")
+    try: decals += re.findall(r"[1-9]\d{0,15}", get(CONVERTER + "/v1/ids").decode())      # sent from the Roblox tab in Godot
+    except OSError as e: print("::warning::No new IDs from the converter:", e)
+    if os.environ.get("PRIVATE") != "true":      # public: only what is ours
+        mine = ours(list(dict.fromkeys(decals + noises)))
+        decals, noises = [i for i in decals if i in mine], [i for i in noises if i in mine]
+    ids = listed("publish.txt") + decals
     refused = json.loads(REFUSED.read_text()) if REFUSED.exists() else {}
     todo = [i for i in dict.fromkeys(ids) if i not in have() and i not in refused]
     failed = {}
@@ -100,7 +129,7 @@ def main():
         if not todo or time.time() > STOP: break
         time.sleep(15)
     failed.update({i: "Roblox did not finish it, trying again later" for i in todo})
-    if os.environ.get("PRIVATE") == "true": sounds(refused, failed)
+    sounds(noises, refused, failed)
     REFUSED.write_text(json.dumps(refused, indent=0) + "\n")
     index = {i: str(f) for i, f in sorted(have().items(), key=lambda x: int(x[0]))}
     pathlib.Path("index.json").write_text(json.dumps(index, indent=0) + "\n")

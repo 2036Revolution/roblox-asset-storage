@@ -1,5 +1,5 @@
 # Sounds that are in the game or loaded by its scripts. The radio's AudioList is not in here.
-# Only downloaded while this repo is private.
+# On a public repo only the ones made by owners.txt are downloaded.
 2691591
 10209786
 10209788

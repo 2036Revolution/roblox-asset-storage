@@ -1,0 +1,3 @@
+# Whose decals and sounds may be public: yours, your group's, or people who said yes.
+# One per line: "group 123" or "user 123" (the number in the Roblox profile link).
+group 10608653
