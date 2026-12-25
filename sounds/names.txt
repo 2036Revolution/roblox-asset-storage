@@ -1,0 +1,314 @@
+2691591	AK-74 Reload
+10209786	minigun_wind_down
+10209788	minigun_wind_up
+10209859	smg_shoot
+10548108	2x4 Sound 1
+10721950	SodaCanOpening
+10722059	SlurpingSodaAhhhh
+11949128	Police Baton Thunk
+12221984	collide.wav
+12222208	swordlunge.wav
+12222216	swordslash.wav
+12517136	Sandwich Unwrapping
+12544690	Sandwich nomnom
+13075805	TurkeyLeg Eat
+13076573	TurkeyLeg PickUp
+13510737	PiratePistolEquip
+16211030	CrossbowBoltThunk
+16211041	CrossbowShot
+16720281	Bill1
+16720502	Bill2
+16720508	Bill3
+21391806	Pouring Milk
+21391849	Straw Sip
+22593428	Pizza
+22593942	Pizza
+22772750	Watermelon Slurp
+22786502	Yum!
+24346281	Frying Pan Thump
+25495689	beach ball hit
+26723422	balloonpop
+27801510	firex
+28445431	soccerkick
+31173735	hihat
+31173771	crash
+31173799	snare
+31173820	kick
+31173844	tom1
+31173863	tom2
+31173881	tom3
+31173898	ride
+31836045	light
+57723734	Ice Cream Cone Lick Attempt 2
+82273261	Taser Sound
+91154405	SwordClash1
+91154446	SwordClash2
+91154471	SwordClash3
+91154503	SwordClash4
+91154521	SwordClash5
+91154708	Swoosh3
+91154909	Slash2
+91154932	Slash3
+91154954	Slash4
+91155889	Swoosh2
+94125590	m1garandfire
+94153793	m1garandreload
+95309366	lugarfire
+95309699	lugerreload
+97848255	revolverreload
+97848313	revolverfire
+103842566	Can Noise
+115959318	ClickClack
+122292723	moto-idleing
+130091914	lasercycle
+130113322	Fire
+130113370	Reload
+130113415	HitFade
+130945434	Windows 2000 Startup
+131886985	cash register
+134973578	HorseGallopLoop
+136637717	Tank Engine Sound
+149649902	Force Lightning
+151776332	autoload_02
+156283121	molotov_detonate_1
+157167203	door_open
+157167205	door_close
+160248302	Pop 2
+160248368	Firework Fountain
+160248505	Bang 4
+167674390	Water Fountain
+177635558	Switch On
+179507208	Night Ambience
+180163752	Shovel Dig1
+182006959	Soccer goal sound effect
+183065474	Geppo
+184997015	Motorbike Horn
+189446768	Shotgun Reload
+189797299	Bike Bell
+190126354	Knocks
+200289834	Pump Shotgun Reload
+203678313	RMX 120mm Fire
+235380806	Swivel1
+236919724	Freddy's Laugh
+247718224	Swing1
+247718230	Swing2
+247718248	Swing3
+268445237	M1A1 Carbine Mag out Sound
+268869717	Explode2
+277635663	TASER_DEPLOY
+289824844	Cookie Clicker - Button SFX
+291431305	Flamethrower - Ignite
+297213102	Space Craft - Flying Loop
+297223569	Digital Beep
+297223593	Space - Laser Shot
+297233448	System Shutdown
+297233472	Alarm
+298660207	charging
+328460122	cough
+329997777	Air Conditioner Sound
+332210075	Hospital Beep
+333033853	LightSaberClash
+335835856	ForceHeal
+335835905	ForceMovement
+338529172	Bottle Liquid Movement
+339970568	Unsheath
+339972529	Sheathe
+358130654	e92_offmid
+360726997	Sink Water Loop
+365003340	Weapon Sounds - Pipe Bomb Explode 1
+399762682	Koozie Sip
+444895479	Grab Item
+452069236	Metal door
+456267525	ak-47 bolt pull
+467832106	Cummins Engine Start
+485115792	Computer Ambience
+491213759	Eating Sound Effect Loop
+491229510	flames
+626807593	Botella rota HD
+651986414	Windows 7 Error
+898059911	Sea Ambience
+917817430	Sound Fail (Fallo)
+972340421	car_horn
+975173739	Minecraft death sound uo
+1355880382	Flare Sizzling
+1565725028	Flesh_01
+1565831129	Sand_02
+1702720013	Windows Log On Sound
+1862045322	Windows 8 Notify Email
+2428638996	Windows Shutdown
+2504743770	four wheeler sound
+2513507721	BOO IN THE RIGHT FORMAT
+2546411966	mag in
+2712533735	bullet_case_i
+2886410788	PickItem2
+3084314259	Dash Sound Effect
+3755636438	swoosh-long1
+3823529284	Ghost "ooOOoo" Sound Effect [Free]
+3848640975	chainsawstart
+3848642339	chainsawidlelooped
+3848643367	chainsawhighspeedloop
+3848646775	chainsawdie
+3908308607	Metal Door Slam
+3916168328	Toilet Flushing
+3917161508	Audience Clapping HD
+3963015379	weapon_RocketLauncher_Explosion_FadeOut_0.2
+3963016451	weapon_RocketLauncher_Traveling_0.1
+4314625021	Gun shot
+4398694764	Drumroll
+4459571342	gorecrush3
+4459571443	gorecrush4
+4459573786	goreycrush5alt
+4545514554	Door Bell
+4590662766	notification
+4623155809	Elevator Door Close
+4626145950	[CC] Underwater Ambience
+4812411794	Slip Sound Effect
+5057582133	Idle steam loop
+5207654419	fire
+5257533692	Sedan Loop Low
+5257534962	Sedan Loop Mid
+5257536258	Sedan Loop High
+6011094380	metal pipe falling sound effect
+6098419898	beep
+6212969290	click_off
+6212969851	click_on
+6212970338	off
+6212970852	on
+6230234797	car door closing
+6234792983	Apple Mac Startup Sound
+6377822658	Frying Food
+6414492911	Sedan_acceleration
+6417138409	Sedan_Loop_Mid
+6417165160	Sedan_Loop_High
+6417179625	Sedan_Loop_Low
+6417189222	Veh Sedan Police Car Startup 01
+6417192842	Veh Sedan Police Car Shutdown 01
+6417198859	Veh Sedan Police Car Idle 01
+6417203767	Sedan Door Open Close 01
+6436188054	Correct Sound Effect 1
+6530496628	ar15 fire
+6531010123	you-are-going-to-Brazil
+6556968450	Heartbeat
+6735107335	mw hitmarker
+6737582037	Glass Break 3
+6794413282	DO (Korean)
+6830386386	taco gear - eat sound effect (high quality)
+6962153997	Bullet Hit Concrete-1
+7112183471	Windows 7 Startup
+7147847068	Gojo saying Yowai Mo
+7228180405	Revolver Fire [TF2]
+7329457810	mag_pouch_in
+7405486561	reload
+7453586976	Bicycle Idle
+7511730566	Door Knocking
+7518444129	gear helmet equip
+7535802020	Barrens Day Ambience
+7650220708	Pickaxe Strike 02
+8749386406	Scream 4003_13_5
+8806987319	(Removed for copyright)
+8807005135	boxer rebellion
+8807018029	china
+8853404182	east germany
+8853425409	mexico
+8853427298	brasil
+8853432866	france...
+8853609310	russia
+8863872650	Anthem of the Kingdom of P russia
+8864378104	turkey
+8890308805	eurasia
+8899328112	germany
+8899331077	taiwan
+8899333252	poland
+8899338044	yugoslavia
+8899339943	india
+8899341727	egypt
+8899345420	japan
+8899499941	vietnam
+8899551068	march
+8899552905	empire
+8899556148	farewell
+8899704420	PA
+8899712956	ae
+8899859934	ukraine
+9049343922	kazakhstan
+9049351017	croatia
+9049353177	romania
+9049359216	cameroon
+9049360590	belarus
+9049365195	finland
+9049367415	britain
+9049369840	fin
+9065255168	Regency
+9065291377	Windows ##
+9065292678	Microsoft Windows NT Startup Sound
+9065436326	Scotland and FREEDOM Countryballs
+9066374234	Audio/700A_Floor
+9068545868	Dooropen
+9078877103	power restored
+9079463756	Fire Crackling
+9083627113	Button Click sound
+9085027122	The Microsoft Sound(Windows 95 Startup Sound)
+9112823813	Light Bulb Buzz 2 (SFX)
+9112835068	Neighborhood Birds 2 (SFX)
+9112854440	Rain On Leaves 2 (SFX)
+9113025793	35 Mm Still Camera 3 (SFX)
+9113552215	Bottle Breaks 2 (SFX)
+9114011965	Crowd Laugh Reverberant Interior 4 (SFX)
+9114074033	Dice Roll Roll On Pavement 11 (SFX)
+9114395530	Fall
+9114576087	Giant Flag Flap 1 (SFX)
+9114576096	Giant Flag Flap 3 (SFX)
+9115480677	snoring
+9117940939	Puddle Impact Big Puddle Splash Footsteps 7 (SFX)
+9117969892	Punch Kit Beefy Hit 5 (SFX)
+9375071117	Ukranian SSR
+9375072811	Belarussian SSR
+9375074169	Azerbaijan SSR
+9375075990	##### SSR
+9375080216	Norway
+9375083757	Armenia
+10652911149	Audio/indoff
+10652911247	Audio/indon
+10705452708	ussr #
+14730355710	peace
+14776610140	Fog_horn
+15279885153	Uk and USA talk show
+16080025434	march!
+16305907108	Lightsaber hum sound effect
+16306258424	nothing
+17748272957	Awkward Cricket Sound Effect
+17758255993	Scream if you like metal gear
+17811873391	WAR
+17812908075	Audio/DEPOSIT SUGAR BAG TRASH CHUTE_ogg
+18218672455	elevator1_move
+18837596365	Refurbished 2
+73424455618351	TFR_se_united_victory
+74278866711489	NeoChinaTFR
+74590667808987	CentristVictoryTFR
+75018416309307	RedEuropeVictoryTFR
+75252663376211	Powering Off
+82692839231452	lock door
+85431291802904	Metal Gear Solid V： The Phantom Pain ｜ Item Pickup
+90811457693947	printer~1
+94766682429775	LojiVictoryTFR
+98558340716931	LeftistInfightingTFR
+99196320086922	elevator ding
+99336935666828	NapoleonReturnTFR
+104947063377388	TFR_se_nato_victory
+105222975307777	Honk Panic Alarm
+111557485266292	EuraVictory
+112265473274179	Renault - Signature sonore ⧸ Audio Logo
+117225671482507	ReformistTFRChina
+117386062623295	TFR_se_pdto_victory
+118042999065766	Garage_Door_Closing
+118638202883733	EmpireRevivalTFR
+120392530228788	Garage_Door_Opening
+120714138513879	Cursed energy
+124776747466589	EuraEuroWar
+125267000476096	ReconquestTFR
+126911263556786	TheGreatAsianWar TFR
+130095334569536	RevanchistTFRVictory
+134761487047168	TFR Superevent: New Normal
+135047968805442	TFR_se_soviet_victory_in_second_war
+138300090791608	My anthem - 2026 parade
+138824024772729	TFR_se_red_dawn
