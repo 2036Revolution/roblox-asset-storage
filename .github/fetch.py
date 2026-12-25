@@ -1,4 +1,4 @@
-"""Downloads the decals and sounds of the game (on a public repo: publish.txt and what owners.txt made) that are not here yet, then writes index.json."""
+"""Downloads the decals and sounds of the game (on a public repo: publish.txt and approved makers) that are not here yet, then writes index.json."""
 import json, os, pathlib, re, shutil, subprocess, tempfile, time, urllib.error, urllib.parse, urllib.request
 
 THUMBS = os.environ.get("THUMBS", "https://thumbnails.roblox.com/v1/assets")
@@ -48,14 +48,13 @@ def smaller(b):
         print("::warning::Kept a wav as it is:", e)
         return b
 
-CREATORS = pathlib.Path("creators.json")       # id -> "u" or "g" and the number of who made it
+CREATORS = pathlib.Path("creators.json")       # id -> maker. Kept in the Actions cache, not in the repo
 
 def listed(name): return re.findall(r"(?m)^\s*([1-9]\d{0,15})\b", pathlib.Path(name).read_text())
 
 def ours(ids):
-    """The IDs made by someone in owners.txt. Looks up a part each run and remembers it."""
+    """The IDs whose maker is on the approved list, which is kept in the converter. Looks up a part each run and remembers it."""
     who = json.loads(CREATORS.read_text()) if CREATORS.exists() else {}
-    own = {k[0] + n for k, n in re.findall(r"(?m)^\s*(user|group)\s+(\d+)", pathlib.Path("owners.txt").read_text())}
     until, errors = time.time() + 20 * 60, 0
     for i in ids:
         if i in who: continue
@@ -72,7 +71,12 @@ def ours(ids):
         time.sleep(PAUSE)
     CREATORS.write_text(json.dumps(who, indent=0) + "\n")
     print(sum(i in who for i in ids), "of", len(ids), "creators known")
-    return {i for i in ids if who.get(i) in own}
+    ask = urllib.request.Request(CONVERTER + "/v1/allowed", json.dumps({i: who[i] for i in ids if i in who}).encode(), {"User-Agent": "roblox-asset-storage", "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(ask, timeout=40) as r: return set(json.load(r))
+    except (OSError, ValueError) as e:
+        print("::warning::Could not ask the converter, so nothing new this time:", e)
+        return set()
 
 def sounds(ids, refused, failed):
     """Roblox only gives sounds to a key. The converter has it, and only gives out the IDs in sounds.txt."""

@@ -2,7 +2,7 @@ name: Download decals and sounds
 on:
   push:
     branches: [main]
-    paths: [publish.txt, owners.txt, all.txt, sounds.txt, 'decals/**', 'sounds/**', '.github/**']
+    paths: [publish.txt, all.txt, sounds.txt, 'decals/**', 'sounds/**', '.github/**']
   schedule:
     - cron: '23 */2 * * *'
   workflow_dispatch:
@@ -15,11 +15,16 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: creators.json
+          key: makers-${{ github.run_id }}
+          restore-keys: makers-
       - run: PRIVATE=$(gh api "repos/$GITHUB_REPOSITORY" --jq .private || echo unknown) python3 .github/fetch.py
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |
-          git add decals sounds index.json refused.json $(ls creators.json 2>/dev/null)
+          git add decals sounds index.json refused.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

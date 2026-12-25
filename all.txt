@@ -1,4 +1,4 @@
-# Every decal ID the game uses. On a public repo only the ones made by owners.txt are downloaded.
+# Every decal ID the game uses. On a public repo only the approved ones are downloaded.
 128
 1028796
 1028847
