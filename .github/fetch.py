@@ -1,5 +1,5 @@
 """Downloads the decals in publish.txt (and all.txt, when the repo is private) that are not here yet, then writes index.json."""
-import json, os, pathlib, re, time, urllib.error, urllib.parse, urllib.request
+import json, os, pathlib, re, shutil, subprocess, tempfile, time, urllib.error, urllib.parse, urllib.request
 
 THUMBS = os.environ.get("THUMBS", "https://thumbnails.roblox.com/v1/assets")
 CONVERTER = os.environ.get("CONVERTER", "https://roblox-decal-converter.quincianf3x.workers.dev")
@@ -7,6 +7,8 @@ KINDS = {".png", ".jpg", ".webp", ".ogg", ".mp3", ".wav"}
 home, noise = pathlib.Path("decals"), pathlib.Path("sounds")
 REFUSED = pathlib.Path("refused.json")        # Roblox said no. Delete a line there to try it again
 have = lambda: {f.stem: f for f in sorted([*home.iterdir(), *noise.iterdir()]) if f.suffix in KINDS and re.fullmatch(r"[1-9]\d{0,15}", f.stem)}
+
+STOP = time.time() + 40 * 60                  # save what is there after 40 minutes, the next run goes on
 
 def get(url, most=9_000_000):
     for wait in (5, 20, 60, 0):
@@ -29,10 +31,25 @@ def kind(b):
     if b[:4] == b"RIFF": return "wav"
     if b[:3] == b"ID3" or b[:1] == b"\xff" and b[1] >= 0xe0: return "mp3"
 
+def smaller(b):
+    """Roblox mostly gives ogg, which is already small. Only wav is huge, so that becomes ogg."""
+    try:
+        if not shutil.which("ffmpeg"): subprocess.run("sudo apt-get update -qq && sudo apt-get install -qq -y ffmpeg", shell=True, check=True, stdout=subprocess.DEVNULL)
+        with tempfile.TemporaryDirectory() as t:
+            a, o = pathlib.Path(t, "a.wav"), pathlib.Path(t, "o.ogg")
+            a.write_bytes(b)
+            subprocess.run(["ffmpeg", "-v", "error", "-i", a, "-vn", "-c:a", "libvorbis", "-q:a", "6", o], check=True, timeout=120)
+            new = o.read_bytes()
+            return new if kind(new) == "ogg" and len(new) < len(b) else b
+    except (OSError, subprocess.SubprocessError) as e:
+        print("::warning::Kept a wav as it is:", e)
+        return b
+
 def sounds(refused, failed):
     """Roblox only gives sounds to a key. The converter has it, and only gives out the IDs in sounds.txt."""
     for i in re.findall(r"(?m)^([1-9]\d{0,15})\b", pathlib.Path("sounds.txt").read_text()):
         if i in refused or i in have(): continue
+        if time.time() > STOP: failed["sounds"] = "out of time, the next run goes on"; return
         try: b = get(f"{CONVERTER}/v1/sound/{i}", 26_000_000)
         except urllib.error.HTTPError as e:
             why = e.read(200).decode(errors="replace")
@@ -42,6 +59,7 @@ def sounds(refused, failed):
                 return
             continue
         except OSError as e: failed[i] = str(e); continue
+        if kind(b) == "wav": b = smaller(b)
         if kind(b): (noise / f"{i}.{kind(b)}").write_bytes(b)
         else: refused[i] = "not a sound"
         time.sleep(.3)
@@ -59,6 +77,7 @@ def main():
     for go in range(4):                      # Roblox sometimes needs a moment to make the picture
         again = []
         for at in range(0, len(todo), 50):
+            if time.time() > STOP: break
             some = todo[at:at + 50]
             try:
                 data = json.loads(get(f"{THUMBS}?assetIds={','.join(some)}&size=420x420&format=Png"))["data"]
@@ -78,7 +97,7 @@ def main():
                     (home / f"{i}.png").write_bytes(b)
                     del failed[i]
         todo = again
-        if not todo: break
+        if not todo or time.time() > STOP: break
         time.sleep(15)
     failed.update({i: "Roblox did not finish it, trying again later" for i in todo})
     if os.environ.get("PRIVATE") == "true": sounds(refused, failed)
