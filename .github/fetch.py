@@ -35,18 +35,40 @@ def kind(b):
     if b[:3] == b"ID3" or b[:1] == b"\xff" and b[1] >= 0xe0: return "mp3"
 
 def smaller(b):
-    """Roblox mostly gives ogg, which is already small. Only wav is huge, so that becomes ogg."""
+    """Makes an mp3 at a quality you can't tell from the original (VBR V2). If the original is already smaller, that one stays:
+    converting it again would only make it bigger and worse."""
     try:
         if not shutil.which("ffmpeg"): subprocess.run("sudo apt-get update -qq && sudo apt-get install -qq -y ffmpeg", shell=True, check=True, stdout=subprocess.DEVNULL)
         with tempfile.TemporaryDirectory() as t:
-            a, o = pathlib.Path(t, "a.wav"), pathlib.Path(t, "o.ogg")
+            a, o = pathlib.Path(t, f"a.{kind(b)}"), pathlib.Path(t, "o.mp3")
             a.write_bytes(b)
-            subprocess.run(["ffmpeg", "-v", "error", "-i", a, "-vn", "-c:a", "libvorbis", "-q:a", "6", o], check=True, timeout=120)
+            subprocess.run(["ffmpeg", "-v", "error", "-i", a, "-map", "0:a:0", "-map_metadata", "-1", "-c:a", "libmp3lame", "-q:a", "2", o], check=True, timeout=120)
             new = o.read_bytes()
-            return new if kind(new) == "ogg" and len(new) < len(b) else b
+            return new if kind(new) == "mp3" and len(new) < len(b) else b
     except (OSError, subprocess.SubprocessError) as e:
-        print("::warning::Kept a wav as it is:", e)
+        print("::warning::Kept a sound as it is:", e)
         return b
+
+NAMES = noise / "names.txt"                   # id, tab, name of every sound
+
+def names(ids):
+    """Looks up the names that are not in names.txt yet. Saves what it has if Roblox stops answering."""
+    known = dict(l.split("\t", 1) for l in NAMES.read_text(encoding="utf-8").splitlines() if "\t" in l) if NAMES.exists() else {}
+    until, errors = time.time() + 10 * 60, 0
+    for i in ids:
+        if i in known: continue
+        if time.time() > until or errors >= 5: break
+        try:
+            name = " ".join((json.loads(get(f"{DETAILS}/{i}/details", tries=(20, 60, 0))).get("Name") or "").split())
+            if name: known[i] = name
+            errors = 0
+        except urllib.error.HTTPError as e:
+            if e.code not in (400, 404): errors += 1
+            print(f"::warning::Name of {i}: error {e.code}")
+        except (OSError, ValueError) as e: errors += 1; print(f"::warning::Name of {i}: {e}")
+        time.sleep(PAUSE)
+    NAMES.write_text("".join(f"{i}\t{known[i]}\n" for i in ids if i in known), encoding="utf-8")
+    print(sum(i in known for i in ids), "of", len(ids), "sound names known")
 
 CREATORS = pathlib.Path("creators.json")       # id -> maker. Kept in the Actions cache, not in the repo
 
@@ -92,7 +114,7 @@ def sounds(ids, refused, failed):
                 return
             continue
         except OSError as e: failed[i] = str(e); continue
-        if kind(b) == "wav": b = smaller(b)
+        if kind(b): b = smaller(b)
         if kind(b): (noise / f"{i}.{kind(b)}").write_bytes(b)
         else: refused[i] = "not a sound"
         time.sleep(PAUSE)
@@ -134,6 +156,7 @@ def main():
         time.sleep(15)
     failed.update({i: "Roblox did not finish it, trying again later" for i in todo})
     sounds(noises, refused, failed)
+    names(noises)
     REFUSED.write_text(json.dumps(refused, indent=0) + "\n")
     index = {i: str(f) for i, f in sorted(have().items(), key=lambda x: int(x[0]))}
     pathlib.Path("index.json").write_text(json.dumps(index, indent=0) + "\n")
