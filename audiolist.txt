@@ -1,0 +1,3475 @@
+# The radio's AudioList: ID, tab, name. The names come from the game, not from Roblox.
+14942456998	Song of the Onion
+15657145392	Over the Hills and Far Away
+15999801213	Song of Victory
+9095458605	Cup Of Solid Gold
+16031500779	Yankee Doodle
+12317613978	We are Free (HOI4)
+16236876855	Glory to the Ones Who Look Forward
+1838857104	Roselita
+16357975605	United Nations on the March
+9074736152	Time Forward
+15001832150	Song of Rifle
+9966553543	North Korean Funeral March
+15719817262	The Lost Rites
+10501298430	Oh grenade, my grenade
+15425406045	HOI4 main theme
+15256738902	Spetsnaz
+12152765228	The Empire of the Sun (HOI4)
+16021246386	War Games
+9065426090	Chant du départ
+15989966852	Vindobona Austrian march V2
+15989961037	Vindobona Austrian march V1
+15719813485	Above Top Secret
+15727020254	East Asia
+18445008129	Pasadoble (Palawan Instrumental folk)
+1845756489	Town Talk
+1846458016	No More
+1846575559	Diamonds
+1837066593	Coffee Break
+1837070127	Prima Bossa Nova
+1845458027	Smooth Nylons
+1840684208	Playground of the Stars
+16227927931	Winds of Fjords
+16227790870	Mother Anarchy Loves Her Sons
+16227810277	God Save The Tsar (Instrumental)
+9081125048	Battle of the Ice
+9143651595	Drum Bun
+16021208010	The Final War (TNO remix)
+16373014128	Bella Ciao
+16021249808	Verify Your Clock (TNO)
+16021240207	Johnny Wont be Coming Home (TNO remix)
+16021213255	Moskau (TNO remix)
+16467347270	Online Social Hangout
+16138417027	Over There
+16525937735	In Praise of Genghis Khan
+16214810908	55 days at Peking
+16231904301	Ich Bin Soldat
+16091161575	Aegukka (North Korean anthem)
+16227794957	1991 anthem of Russia
+17284907908	Facing the Inevitable (Guts and Blackpowder)
+15537502568	La victoire est à nous
+16754725831	Arstotzka theme
+16715921630	1812 Overture Trap Remix
+16715651036	Auld Lang Syne
+16715946942	Chant du depart (different instrumental)
+16715654087	Chant du depart (Vocal)
+16754672505	Anthem of the Beiyang Fleet
+1836362602	Tomfoolery
+16055962889	MULE Theme
+1846368080	Stadium Rave
+17163147052	Cursed Abbey (Monastery in Disguise)
+17094423432	Papers Please Victory Theme
+16758618073	Indomitable Spirit
+17094938729	Papers Please Death Theme
+1848015112	Facing the Inevitable
+17727115061	Morsmordre Morsmordre
+17630093077	DJ Birdie Chicken Dance (Madness Combat 1)
+17364520824	Dark Night
+17549485313	Al Las Barricadas (Accoustic)
+17602505182	Anthem of the USSR (Slow piano instrumental)
+17602499175	Star Spangled Banner in Minor Key
+17748277719	Technology (Millennium Dawn HOI4 mod)
+17748540546	Growing Threat (Millennium Dawn HOI4 mod)
+17758061695	The Great Strategy
+17748531827	Firewall (Millennium Dawn HOI4 mod)
+17649829720	The Final Flash
+16716146158	Look at the Owl (Instrumental)
+17823704856	Revolutionary march
+18206004235	My Army (Instrumental)
+14942619831	My Army
+18227098412	When Johnny Comes Marching Home (Instrumental)
+18227202622	When Johnny Comes Marching Home (Metal)
+16331151819	Workers Marseillaise (Russian)
+18114895922	Russian Peace 2 (East vs West Soundtrack)
+16070816360	No Motherland Without You
+16515394836	Westerwaldlied (Poorly instrumental)
+17891306806	We've Got Hostiles
+9068321797	War Ambience Loop
+17773608633	Windows XP Theme Song
+17801253759	Minnesoda (Sound effect)
+17891312018	Battle Cry of Freedom
+17801094427	Clear Sky Bandit Radio
+16880815645	Üsküdara Giderken
+17163184272	Iron Assault Background Music 2
+16687107442	Kerosene (Roblox remix)
+16454251714	In the Hall of the Mountain King
+18236066139	Rome Total War
+18237037367	Decisions
+18280532458	In My Spirit
+18255390005	The Star Spangled Banner (Ayden George)
+18262599264	Song of Happiness for the Great Leader
+18255370015	Yazov's March (Ayden George)
+18255388027	America the Beautiful (Ayden George)
+18296502655	Bossfight - Captain Cool
+18296455856	Opposing Force Maze Remix
+18296793389	Bossfight - Milky Ways
+18296858980	DVAS - Inner Sactum
+18296798278	
+18445015170	The Red Army Stands Strong (TNO)
+18373438762	What Shall We Do with the Drunken Sailor
+18444974876	To ???-Paris (TNO)
+18444978566	The Partisans Song (TNO)
+18445181420	The Descent (Kevin Macleod)
+18473907171	Fallen Skies (Ayden George)
+18609330879	Svetovid
+18613440337	SABATON - The Last Stand
+18599537850	Ceddin Deden
+18599177797	On the Hills of Manchuria (Instrumental)
+18599332892	On the Hills of Manchuria
+18626115422	SABATON - Rorkes Drift
+18688773566	Aux champs Fife and drum
+18688820617	La Grenadiere Fife and Drum
+18688793388	Quick March of The Pavlovsky Life Guard Regiment
+18688788459	Marsch Herzog von Braunschweig
+18688784860	Call to the Citizens (South Vietnam Anthem)
+18688818857	Liberate the South
+18688776394	Ça Ira Instrumental
+18688824417	On va leur percer le flanc
+1842241530	Lazy Sunday
+18688840260	Les Adieux des Chasseurs à Cheval aux Lanciers polonais
+18688846844	Parademarsch der königlich bayrischen
+18688799961	March of The Preobrazhensky Life Guards Regiment
+18688795810	Marcha de Cádiz
+18525050493	The Party Gave Us a Spring
+18473916071	Paruparong Bukid Version 1
+18521443297	Star Spangled Banner (Epic Version)
+18520846892	Broadcast Intrusion
+18712035497	Anthem of the Holy Roman Empire 1797 instrumental
+114825511301292	The Fatherlands Nightmare (Guts and Blackpowder)
+18771426756	SABATON - Sparta
+136442320624274	Roblox Theme (full)
+18776232666	SABATON - The Red Baron
+18776179484	SABATON - Defence of Moscow
+18776248393	SABATON - The Attack of the Dead Men
+18776230085	SABATON - Uprising
+18776207617	SABATON - Bismarck
+18771430820	SABATON - Fields of Verdun
+18837851676	Schwarzbraun ist die Haselnuss
+18789895836	GOJIRA - Ah Ca Ira
+18776174158	SABATON - Soldier of Heaven
+18837590898	Dark is the Night
+18838870940	Der Machtigste Konig im Luftrevier
+18839558424	Kaiserlicher Marinemarsch "Gruß an Kiel“
+18867703098	Nachts steht Hunger starr in unserm Traum
+18863283664	MADNESS
+79892565449157	Thermopylae
+128360804540879	March of Achaemenes
+111096375759426	The Companions
+105341779073217	Legends of Sparta
+80336356362231	Cyruss Dreams
+92392855776697	Suspense (Phoenix Wright Ace Attorney)
+78325105485693	Stealth Music Resistance
+139071976425664	Stealth Music Subversion
+125048586402652	Tactical Music Battleground
+102912778201569	Tactical Music Invasion
+130587596849694	Tactical Music Desert Storm
+93005160958255	Tactical Music Task Force
+74786152633063	Maya Fey Turnabout Sisters Theme 2001 (Phoenix Wright Ace Attorney)
+120861124519457	Mariposa bella Paruparong bukid
+109862092748206	Investigation Opening 2001 (Phoenix Wright Ace Attorney)
+119436071811939	Questioning Moderato 2001 (Phoenix Wright Ace Attorney)
+107629162977589	And on Mars There Will Be Apple Blossoms (Spirit of the Revolution)
+94309684909858	Au 31 du mois daoût
+110969674640643	Balbastres Romance 1778
+118781438160256	Cargo Ship Heist Theme (Mad City Chapter 2)
+116619812372772	Goodbye Forever - Freestyle (Ayden George's Remix)
+92253358313260	Kino Gruppa Krovi alternative version
+132158125382881	La Marche de la Garde Impériale à Waterloo
+94352447116257	Lade
+128187380782701	The Longest Day March
+84832590090276	untitled (mistfulplays)
+120509522810852	The White Horse (Waterloo)
+127771267737792	Мы армия народа
+105180234456537	Half Life 2 Episode Two Last Legs Remix
+125326647690219	Song for Yuri Gagarin
+88910817053678	Pizza Tower OST Unexpectancy Part 3 Final Boss
+74939500945502	Angélique (Guts and Blackpowder)
+70475720061413	D-Mode-D - Shriek
+117973400241872	Moscow Will Return (Guts and Blackpowder)
+70381679769805	Over the Hills and Far Away (Gin Lane)
+106479487355249	Jerma The Fog is coming Breakcore Extended version
+138652368445995	CCR Fortunate Son Retrowave cover
+83221141297597	Napoleon Returns (Waterloo)
+99272581082478	Te Souviens-tu?
+124123206069026	Jetpack Joyride Main Theme
+104935100119842	Аашуудекейоо Tuvan Folk Song (Aashuudekeioo)
+87645181618279	La Marche des Bonnets À Poils
+99581708257113	Just dont tell mom I'm in Chechnya
+111651048367647	One More Time Im Back with a New Rhyme
+16512650791	Rubilovka
+16178884344	Petoria better version
+17183569297	CC generals Soundtrack Usa Idle 5 Theme
+17097535035	Dont Play the Fool America
+103742830932701	Al Watan Al Akbar (Set pitch to 0.83335)
+113268317033432	Indonesia Raya (Ciptaan WR Supratman)
+102894814830363	Russian Anarchy Theme (Ayden George)
+90392888460112	Halo Halo Bandung
+101852018851216	Paint It Black (Wednesday Playing Cello Theme)
+97346310106316	Team Strike Force Main Menu (Strike Force Heroes)
+135670123913357	Hero Emerges (Strike Force Heroes)
+134336880497748	Rose at Eclipse (Strike Force Heroes)
+95773873238654	The Final War (Ayden George)
+129024896547027	1812 Overture Piano (TRIMMED AUDIO)
+133664656463903	Battle Hymn of the Republic (Piano)
+100367355055802	Soviet Connection (2009 Roblox style)
+117774052764822	C418 Aria Math JSchlatt AI Cover
+132521323597364	Pas de Charge de la Marine Impériale
+129155336460005	Säkkijärven Polkka (HOI4)
+89793844594996	La Victoire est a Nous (Epic version)
+95922082126606	Boney was a warrior
+88811076451899	Buddy Holly (2009 Roblox style)
+115889097621777	Тыва Интернационал (圖瓦國際歌)
+113761789042875	Улаан Туг
+91013378589060	Улаан Туг (Instrumental)
+72049918933427	FOB Phase Lost Evasion
+124388979797225	Toquz Oyuz
+114785486844239	Lunar Soul
+129284005752228	Dnia pierwszego września
+106873359601459	Säkkijärven Polkka
+122992203913291	Burgundian Lullaby Teufelslied Piano Cover
+127278268881481	Хай живе вільна Україна
+11487647849	Investigations (KM)
+9904569956	Full On (KM)
+9094787825	Coming Percussion (KM)
+9094810953	Coming Percussion with drums (KM)
+9094785430	Unrelenting (KM)
+9143483233	Five Armies (KM)
+9143487199	Industrial Revolution (KM)
+9143494414	Oppressive Gloom (KM)
+91066554123874	Transformers Devastation Soundtrack Kickback
+99146004784241	Not Like Us (2009 roblox style)
+91111441600473	The Complex (KM)
+74661265205809	Lucifers Dance (Rayden Remix by Shiro Sagisu)
+104557032285589	Rainbow Tylenol (2009 Roblox style)
+99101813580272	The End of Mankind
+80832260338906	Frozen North
+9095476481	With Marshal Tito
+103978021117339	Томский вальс
+104678580083087	Last Broadcast of the Polish Free Radio (1939 sound effect)
+15484064377	Aurora (TNO)
+15484068991	New Computers (TNO)
+15983068914	Bonfires in Siberia (TNO)
+15983079165	Fall Britannia (TNO)
+15983074283	Echoes (TNO)
+15983061253	Between the Bombings (TNO)
+15995827238	A Missile Over the Pole (TNO/Pitch is 1.666)
+15997118429	Marcia La Ritirata
+15997114304	Marcia di Radetzky
+15997127852	Marcia Passo di Corsa dei Bersaglieri
+15997135941	Marcia d'Ordinanza della Polizia di Stato Giocondità
+15997428598	Russian Imperial March - Saint Georges Banner
+15990038568	March of 108th Saratov Infantry regiment
+78741206909229	Uraliin (Old recorded)
+133485159437605	WW1 Ambience (Sound effect)
+101961474699163	Ai Ai Kerensky
+137348113640723	Åttopojat Warshavjanka
+125986860525184	Nearer My God to Thee (Horbury Version)
+89684878622877	Kremlin uni
+136847608896396	Risto Rytin Natopuhe
+131343716740812	Jean Sibelius Finlandia (Original pitch is 0.667)
+106374705652630	Kaiserhymne
+91574102314018	Marseljeesi
+15995905612	Pasodoble de la Bandera Las Corsarias
+15995915638	Adelante Inmemorial
+15996586382	Marsz Warszawianka
+15995911378	Los Voluntarios
+15996535412	Marsz Kozietulskiego
+15995888475	March of Polish Land Forces
+15997171238	Pariser Einzugsmarsch (1815)
+15997150363	Erzherzog Albrecht
+15996544729	Kaiserjäger Regimentsmarsch
+15997158271	Tambours et fifres bgha Le pas de manoeuvre
+15990174827	Unter dem Doppeladler
+15990212525	Florentiner Marsch
+15990182183	Soldatenabschied Marsch
+15990172705	Monika (Instrumental)
+15990042478	Paradermarsch der Nationalen Volksarmee
+112890333554760	50 Million Year Trip
+15989950837	Marche des Cornets de la Garde Impériale (V2)
+90842114993943	With the Spirit of the Arduous March
+84943172503410	Friendly Father (DPRK)
+79696793013056	Tarantella Napoletana
+92369182102100	Funiculi Funicula
+81425756813530	Славься
+112461617112892	Остаюсь ленинградцем
+15990179767	Prinz Eugen Marsch
+15990030930	Grenadier marsch
+15997217771	Musique de la Garde Républicaine Le prévot des Maréchaux
+15997213752	Musique de la Gendarmerie Mobile le prévôt des maréchaux
+15990162059	Imperial Marches
+94050949040966	USSR Anthem (Sad Version)
+120075318667469	An Escalation
+82812442534187	Campaign Brief
+117365844560051	Super Mario 64 Remastered Title Theme
+131687774005429	Chant du départ (Second instrumental)
+138870188510830	
+14942931102	Unsere Panzerdivision instrumental
+15910280672	Club Brooks (Brookhaven)
+16103651406	Grey Warden Song
+16031504045	Goodbye Forever (Freestyle/Instrumental)
+16031599174	Goodbye Forever (Freestyle)
+16031609085	Bosanska Artiljerija (Instrumental)
+16031664291	Los Gigantes del Cenepa
+15484072290	Open Markets (TNO)
+15990049219	Yorckscher Marsch
+15999447292	Yorckscher Marsch (East German)
+15989948588	Marche des Cornets de la Garde Impériale (V1)
+73220608109612	Jääkärimarssi Jaegers (March Instrumental)
+139206559191136	Jääkärimarssi Jaegers
+130480688413935	"R U Ready 4 Ze New World Order" (CAUTION)
+94637982317440	JonTron Nah its probably nothing (sound effect)
+106878000151453	Polish EAS Alarm (1939 sound effect)
+115470048847557	Narvan marssi
+74361468351435	Eldankajärven jää
+107205798284924	Kansainvälinen
+113606138324478	Punakaartin marssi
+80453874818876	Porilaisten Marssi
+97571583245630	Balladi toveri Viljasesta
+105382932735376	Björneborgarnas Marsch
+105343708647993	SABATON - Seven Pillars of Wisdom
+94672817504427	SABATON - Winged Hussars
+135887954543983	SABATON - Back In Control
+92253693993451	The Girl I Left Behind Me (Instrumental, Extended Version)
+109038473945432	Amour Plastique (Instrumental Remake)
+132411099038166	We'll Meet Again (Ayden George)
+15997147743	Erzherzog Carl Marsch
+16103530815	Säkkijärven Polkka (Metal Version)
+9095444936	Säkkijärven Polkka (Different instrumental)
+72699783260537	När solen lyser klart på himlen blå
+84908798481731	Vi går fram fram fram
+102241822670938	
+117836189418168	The Silver Shields
+114054015447558	La Grenadière
+103153301369182	Der Phooeys Face (Ayden George)
+78898991337164	SÄKKIJÄRVEN POLKKA, Viljo Vesterinen ja Dallapéorkesteri v.1939
+81877922390091	Njet Molotoff (Eurobeat Remix)
+121190903570491	Czerwone Jagody (Red Berries)
+123041921994261	SCP-3008 Friday Theme but its 2009 Roblox song
+138441560665240	Jumala ompi linnamme
+112944042800027	Greet Us, Beautiful Finland
+106090585312519	A Night to Remember 1958 - Nearer My God to Thee (With some other sound effects)
+94376314598270	Hava Nagila but youre the last line of defense at the Golan Heights
+124049447602634	1904 Finnish song about the Russo-Japanese War
+120985411531768	Kauan on Kärsitty
+130272100767513	Työväen Marssi
+79927940479131	Karjalaissuomalainen SNT hymni (2nd version)
+102696853143181	Karjalaissuomalainen SNT hymni (1st version)
+114698059566983	Let there be just one more sunrise
+117357396640822	Ruvim Pergament's Karelo-Finnish SSR anthem
+119784489339975	La Victoire est a Nous Extended
+119247953968400	Winter breeze thaws my burning soul
+137568649318205	Suomi marssii
+135881805368402	Dnia pierwszego września but Poland is invaded by Germany
+98691742317775	Säkkijärven Polkka (Eurobeat Remix)
+81110875760924	Bosanska Artiljerija but youre shelling Serbian positions
+127624422944772	The Day of Judgment (Yom Kippur War)
+120135459663924	House of the Rising Sun/Haus in Neu Berlin (Wolfenstein)
+74605926022891	USA anthem but with Soviet tune
+99963847251235	Its Going Down Now
+112268292678005	Amispoppia - Muumit massive bass
+88391657969678	To Serve Russia
+104486721726389	Dyson Theme
+84189057502256	ford bronco theme
+124102267898144	Chorus Of The Undead (Guts and Blackpowder)
+129035516681662	The Horseman Rides Again (Guts and Blackpowder)
+81642993292179	Song of Storms (Zelda)
+135293548737948	Fly Away (TheFatRat)
+106760244700443	Time Lapse (TheFatRat)
+73544408813209	Sleeping Sun (Instrumental)
+93849908527398	God Save The Tsar
+136650192228475	Ivan the Terrible, Op. 116: The Holy Fool
+99645098677568	The Fire Rages (Ayden George)
+77769833472218	Marching Through Georgia (Instrumental)
+119365756979376	Walrider (Chase theme)
+84745792754135	Last French Broadcast of Marseillaise before German occupation (Sound effect)
+116134867091374	Dr. Rick Trager (Chase theme)
+125130302807099	The Red Sun in The Sky (Instrumental, vocals cut off)
+126226653842273	Spongebob sings "The Red Sun In The Sky"
+97423994321993	Qassaman (National Anthem of Algeria)
+73504200520933	Daytime (Roblox Break In OST)
+111654407515837	Hãy yên lòng mẹ ơi
+132153680666945	Vui ngày hội
+96696074066735	Omega Scary Larry/Robot Scary Larry Boss Battle (Roblox Break In 2 OST)
+79997147527897	Monody (TheFatRat)
+88958857698219	Königgrätzer Marsch
+78175076914885	Haru Mamburu (Nogu Sveló!)
+99664797919062	Im Dienste des KGB
+78543190174869	Jertsa - Kääkkä
+80942304567018	Lobby (Roblox Break In OST)
+131326218418100	Nam Bộ kháng chiến
+98762685368938	Vapaussoturin Amislaulu (Remix)
+73410705952585	Moje miasto Białystok
+86776021770481	Tobu - Candyland
+134148592798274	MS Estonia Adiemus
+1842889775	Night Heist
+123225204422193	Financial Obligations
+113641659931470	Veillons au salut de l'Empire
+11461214278	Plague Inc Main Theme
+95606445997487	Europes Beauty
+126202563297784	Le réveil au bivouac
+85578780098149	Fanchon (Chanson napoléonienne)
+77116443580755	Les retraites françaises
+110810625349335	Le rigodon d'honneur
+134633099216401	La Marche des Grognards Garde impériale
+109925930635287	Le Pas Accéléré
+78195668065717	Airs et marches de la Garde Impériale (set pitch to 0.5)
+106253531496472	Hey, Slavs (SFR Yugoslavia)
+92705577650679	Terraform Venus (set pitch to 0.8)
+133578682491499	Honneur à lEmpereur
+122023083795755	La Garde Impériale
+120964299257552	La Favorite
+88133147557640	La Marche de la Garde a Leipzig
+127327142732783	Satiate (Kevin Macleod)
+81609523404568	Auprès de ma blonde
+18556191501	GTA Vice City Introduction Theme (Extended)
+18520844951	GTA III Full Theme
+113633013076310	Marche consulaire
+131951279213225	La marche
+128879408858059	Le drapeau d'Austerlitz
+117725965487108	Its a Long Way to Tipperary (WW1 American Version)
+76995048657931	Project Sundial
+76196059187047	Rick and Morty Theme Remix
+88270088553512	Gruppa Krovi - Kino (Instrumental)
+115944832067392	Radio (Command & Conquer Remastered Soundtrack)
+128878784339309	Marche de la Garde Consulaire and La Victoire est à Nous
+94167021899416	La batterie d'Austerlitz
+123295488685978	Reclaim the Motherland
+87231748942258	Yanbian People Love Chairman Mao
+114262008542148	Only Without The Communist Party, Will There Be a New China
+76108094323702	L'hymne a la Liberte
+138457294655228	Look at the Owl (Full version)
+89384873492775	The Only Thing They Fear is You (Ayden George Remix)
+96010198274520	Njet Molotoff (Ayden George Remix)
+92174921357810	Wenn Die Soldaten (West German version)
+87082086294895	Battlefield Vietnam Menu Music
+120880481317970	Fractured Timeline
+125460586666629	Night Featuring Spooky Scary Atmosphere (Piano)
+104140761560878	SAINT PEPSI: ALPINE ICE
+77892233351824	Insurrection
+123733532857700	HOME: 4
+78242685194402	国际歌 (The Internationale in Chinese)
+108435961770935	Wendigo Forest Ambience (Sound effect)
+87091819613729	We'll Meet Again (Gravity Falls Instrumental)
+123837159168460	Final Count
+114349192687567	Mond, Mond, Ja, Ja (Die Käfer)
+97132805386609	Specky Woods (ROBLOX Camping)
+139513656822501	Gothic (zero-project)
+131756994809565	Undead Frontier (Zombie Uprising OST)
+131295594502787	Battle is On
+127509905568711	Bella Ciao (Ayden George remix)
+98544889312351	Flatten The Curve (Plague Inc OST)
+103312560379894	Adverse Reactions (Plague Inc OST)
+71850976784629	Plague Bloom (Plague Inc OST)
+120362972952501	Shadow Plague (Plague Inc OST)
+137573391085651	All In Your Head (Plague Inc OST)
+122896528642261	Suspense
+73628744186979	Z Com Falls (Plague Inc OST)
+122540012148235	Find The Bomb - Epic Score
+71049813058578	Rose at Nightfall
+93001604643833	Heartaches (Ayden George's remix of Al Bowlly's song)
+120081825542523	Artiljerija (Ayden George remix)
+106774530674987	IndiHome Paket Phoenix (Full version)
+104080279755210	APT. - ROSÉ & Bruno Mars (Piano Cover)
+115997835191209	Прорвемся! (Опера)
+79839410212331	Ascension To Heaven but its a 2009 Roblox song
+97344196155006	I Cant Fix You but its a 2009 Roblox song
+87779080600764	Countdown (The Stanley Parable OST)
+80597699759276	Hsiao
+91325915971469	All I Want For Christmas Is ROBUX
+101521717860832	The World of My Arena (CEPHEI MC)
+71635107704260	Hail to the Chief (Instrumental)
+90489890415956	The Chagatai (Normal pitch is 0.667)
+71989647778199	El Monte (Half Sword Extended)
+114130968605360	LOST IN HELL NULLY34R REMIX
+120254985649631	instrumental (hordas)
+123367979361594	TPOT Intro (extended)
+1845868993	Preussens Gloria
+90219718912074	Final Broadcast of Radio Athens (April 27 1941)
+72442695493889	Somebody That I Used To Know (Instrumental)
+89237699687244	Home (TDTNTOR 2 OST)
+116898061033581	Tây Du Ký 1986 Nhạc mở đầu
+95274881764901	C418: Moog City 2 (Minecraft Volume Beta)
+87374487090560	Dorian Concept: Hide but its slowed/atmospheric (Yamaha CS01)
+93474424213113	BẢN PHỐI NHẠC PHIM TÂY DU KÝ - 1986 CỰC HÙNG TRÁNG
+79224707145998	Dorian Concept: Hide (Orchestral)
+87730585159232	Glory, Glory, Hallelujah combined with Svetovid
+105176523542013	If I die in the combat zone
+17822491999	Green Mountaineer
+15253998845	Summer 41
+83773389908942	Hell sirens
+76076939247857	ONE NATION UNDER ME (KAMALATALE)
+128363201977395	Freikorps voran
+120767305299463	The World of My Arena (CEPHEI MC)
+17822483019	Heaven Pierce Her - ORDER
+17811873391	Heaven Pierce Her - WAR
+17811866368	Heaven Pierce Her - Clear Sky
+17811509522	Heaven Pierce Her - Death Odyssey
+17811834136	Heaven Pierce Her - Deep Blue
+17811504920	Heaven Pierce Her - The Death of Gods Will
+17811155661	Heaven Pierce Her - War Without Reason
+17835043538	He Is the Light in My Darkness
+17897950402	ASEAN anthem
+17891386762	Black Mesa theme
+17891393939	Anthem of Ukraine (1910)
+17899268616	Mesa Theme UC Remix
+17891373953	Questionable Ethics 1
+17899428533	Questionable Ethics 2
+17899864480	Lambda Core
+18101843488	Unabomber
+108339587402749	За Отрока за Голубя за Сына
+81122015784954	Creepy Radio Static sound effect with breathing
+119463772590986	Farewell, Germany
+73856982849675	Half a League Onward
+140118882633296	Kumukutikutitap (The Philippine Meistersingers)
+83531852093796	"Pretty Short Song" (Hey, a badly cropped Genesis!)
+81692670471340	"Miguel is a fish" (Hey, a badly cropped Genesis!)
+79324929370891	Хочу перемен (KINO)
+120609407004618	Farewell of Slavianka
+94446424750649	Half a League Onward (Tiffany Roman)
+81595959738535	Close the Door, I'm Taking Off (KINO)
+109212083843381	Villager News Theme Instrumental Extended
+128425074088494	Flood (ROBLOX Camping OST)
+93876362685074	God is here (Squirrel Stapler Soundtrack)
+113903677119120	On the Hills of Manchuria (Instrumental 2)
+120308074203965	Giants Loom
+97989551473176	Wide is My Motherland
+78002340117503	Heaven Pierce Her - Danse Macabre
+73438898892363	Bailar Con Mi Corazon (Beiba Remix)
+77675293627290	Morning of D-Day (HOI4)
+131074603796654	Teenage Mutant Ninja Turtles Theme (Medieval Cover/Bardcore)
+72318465385717	Wonderwall (Medieval Cover Bardcore)
+138155236882168	Ievan Polkka (Medieval Cover)
+128684151244824	The White Stripes (Seven Nation Army/Medieval Cover)
+107911568794853	Valhalla Calling (Instrumental)
+119420343507401	National Anthem of USA (Medieval Cover)
+104212150296650	Brittle Rille (Kevin Macleod)
+137196691500947	Adventure Awaits
+98250235183726	Wide is My Motherland (Reorchestrated)
+76012149209041	Buddy Holly (Chiptune)
+9095460494	God, Syria and Bashar (Controversial)
+110443122153844	Final Strike (HOI4)
+133546916700696	Hadal Ahbek: Issam Alnajjar (Instrumental)
+103114609349287	Hej Sloveni (Instrumental)
+117217842016740	READ BY THE BOOK: CRABLOOSHI
+127297288090035	Marcha Real (Spain's National Anthem)
+93183836151028	Death Waltz Synthesia
+106433132764337	HMC (Merry Go Round of Life)
+133175118291512	Get out, Bashar (Controversial)
+85988260461911	No Paradiddle (Hey, a badly cropped Genesis)
+91854336498766	Green is our background (Hey, a badly cropped Genesis)
+85999644135773	Računajte na nas
+102310536675649	Davay Tri Poloski
+88305723054058	there is no need to be upset
+101199244925337	Main Theme (Press Your Luck)
+9143571107	Space Forces (Vocal)
+124418811355531	Are Cage-Free Eggs Actually Worth It (Sound effect)
+103125692108158	Allah Selamatkan Sultan Kami
+72440411551628	Allah Selamatkan Sultan Kami (Instrumental)
+128816913727465	Lagu Malaysia: Negaraku
+89123140548441	Jalur Gemilang
+126580319735720	2019 Bonus Round Board Spin Cue (Press Your Luck)
+140366932309667	Bosanska Artiljerija
+111173902942956	Soviet Union Anthem (1945 Victory Parade)
+83937284130986	For God and Queen
+132043742396250	Bring Forth the Tanks (HOI4)
+123007234460366	Nirvana - Smells Like Teen Spirit (MIDI)
+92005245459322	End of the Tour (HOI4)
+115264705433710	Eek! but every note is C
+120546020535025	Comintern Theme (HOI4)
+116293960133506	KINO: Kamchatka
+84260691312637	Ayden George: Don’t Surf (Paint it, Black)
+132027849254195	Ayden George: Katyusha
+107998987163036	Kevin MacLeod: Air Prelude
+79698892696023	Katyusha (Russian Folk Song)
+90467216904124	Red Army is the Strongest (Rare Version)
+99187328896412	WW1 Artillery (Sound effect)
+86716798571892	Anthem of Petoria (Better)
+111530375431057	euphoria by Kendrick Lamar but its 2009 roblox (Instrumental)
+70659822933386	World War 1 Artillery Barrage (7 minutes of shellshock sound effect)
+135507508094792	Anthem of the Soviet Union (Dissolution)
+74215602841228	Lepi Mića: Republika Srpska (Controversial)
+121130176492248	You Never Know I'm There (Instrumental)
+111680675964241	SPACE TRAVELER
+116606462243140	Death by Glamour
+103360124096346	Heil dir im siegerkranz (1914)
+72062936021220	Death by Glamour (Pitch-Corrected and Tempo Fixed) | Set pitch to 0.667
+92512387888657	Johan's Waltz
+91698235405983	Glory to Russia (Syrian)
+132780919918003	Like That but its 2009 roblox (instrumental)
+86665040747580	Eek! but its in swing rhythm
+133341981911404	Wo alle Straßen enden (All 5 Epic Stanzas)
+130438462400006	My native Novosibirsk
+79939820090812	Westerwaldlied (Grand Version)
+16381796253	Deutschlandlied
+87353540565182	Deutschlandlied (Other version)
+84725561031292	Kevin MacLeod - Killers
+114841424394563	Mr.Kitty - After Dark ("piano orechester edit")
+79564471768882	Goodbye Forever but you're burning the Russian White House (With sound effects, compared to the orig
+78252419990365	Deutschlandlied (Ayden George)
+124348970365418	HBCG: Often Times to Hear in the turning off day
+103080101013179	Vulta: Shattered
+114737509603749	Säkkijärven Polkka Eurobeat (Epic Version)
+74556621327300	Tis for Thee (Edited/Aged Version)
+80340118607390	BROTHER, May I have some oats (Sound effect)
+94797603718569	✻H3ЯД✻7luCJIo0T6... (Second Drop and Super Slowed, Variant 2)
+74209489971426	HORKGLORPGLOOP
+126356272871056	✻H3ЯД✻7luCJIo0T6... (Second Drop and Super Slowed, Variant 1)
+137621208445337	All I Want for X-mas (Four & X BFDI version)
+76790094267751	Distorted Trumpets Music File (Half life 2 sound effect)
+131755774568003	KINO: Закрой за мной дверь, я ухожу
+123145766855738	Sonic the Hedgehog 3 OST: Ice Cap Zone (Act 1)
+111642709371357	Sonic the Hedgehog 3 OST: Competition
+107867718820091	Sonic the Hedgehog 3 OST: Act 1 Boss
+103065821812275	Sonic the Hedgehog 3 OST: Final Boss
+72681756465376	Sonic the Hedgehog 2 OST: Metropolis Zone
+134519612671260	Sonic the Hedgehog 2 OST: Chemical Plant Zone
+99981508999958	Beethoven Virus
+104441684607057	Ogryzek: EMPIRE (Official Visualiser)
+82133337482283	Beethoven Virus (Nightcore)
+75212553099068	SCP-914 (Ambience music)
+121549539704427	The Fire Rises: Second American Civil War super event (Sound effect)
+87817057060187	Presentation of Strategic Defense Initiative (U.S government program "STAR WARS")
+90677759907863	Syria Is Cooked (Sound effect)
+84359718435624	Hairy Tinkle (Sound effect)
+79752909798814	East vs West Soundtrack: Water Vapour
+84744954158979	Undertale OST: Bergentrückung + ASGORE
+98987819879127	Half Life 2: City 17 Streetwar Ambience
+120521986326761	DOORS Roblox OST: Elevator Jam
+82745865540693	Megalovania (AmatsukiUta's version)
+87302353350741	TS!UNDERSWAP OST: Dummy Chase!
+122677670309176	Undertale OST: Amalgam
+124888224364169	Undertale OST: Dummy!
+88931657720849	Lupang Hinirang (Instrumental)
+102584984758367	KINO: Summer is Ending (Instrumental)
+114309590911293	FNF Hortas Edition V2 OST: Outerspace (Instrumental)
+112484070212794	Undertale OST: Another Medium
+105809662622721	Ja ti odoh majko Bosnu braniti
+88526410756676	Deltarune OST: The Circus
+90948663359471	Deltarune Circus: Jevil's Pre Battle Theme
+85397925605014	Matthew Chastney: Asunder to Void
+86390080589611	Die Toten Erwachen
+125983817379451	KINO: Верь мне (Альбом "Это Не Любовь")
+118412304467656	TNO Omsk Theme (slow)
+120279023321961	KINO: Это не любовь (Альбом "Это Не Любовь")
+103719534474502	KINO: Саша (Альбом "Это Не Любовь")
+77121518697519	KINO: Я объявляю свой дом (Альбом "Это Не Любовь")
+108916862117082	KINO: Уходи (Альбом "Это Не Любовь")
+83819993960391	KINO: Музыка волн (Альбом "Это Не Любовь")
+127394534382584	KINO: Разpеши мне... (Альбом "Это Не Любовь")
+113355300053019	KINO: Дети проходных дворов (Альбом "Это Не Любовь")
+137429292841964	KINO: Стишок (Альбом "Это Не Любовь")
+95394011784231	KINO: Прохожий (Альбом "Это Не Любовь")
+73911589659178	KINO: Весна (Альбом "Это Не Любовь")
+89864911226677	Forest Maze (Super Mario RPG)
+79039939224996	OMORI Final Duet but CURSED
+91048070160794	Weezer I Just Threw Out The Love Of My Dreams (Piano)
+123867273712099	Freie Deutsche Jugend (Piano)
+130448149443849	Eek! but different
+137740604618570	Wolfenstein Youngblood OST: Mond Mond Ja Ja
+111477745166153	Addicted (INST.wav - Monroe)
+79977061916854	Ataraxia (INST.wav - Monroe)
+88824886666494	Stargazing (INST.wav - Monroe)
+105203221047196	Begone (INST.wav - Monroe)
+123793260182142	"random floating sandbox music when the lusitania went down/rare sinking"
+96924139631632	Ages of Conflict World War Simulator OST: Empires Long Gone
+110320571283974	Black Mesa OST: We've Got Hostiles (Remix)
+74020964077418	It's Been So Long but its a 2009 Roblox song
+97079837874727	Deltarune OST: A Town Called Hometown (Pitch corrected)
+79587750798539	Deltarune OST: A Town Called Hometown
+78966636027105	Call of Duty Black Ops Cold War OST: Main Theme (Beta Remix)
+114988172001266	Hriste bože (MCconbyoto REMIX and sped up)
+120944225604694	Call of Duty Black Ops Cold War OST: Alpha Menu Main Theme
+104166512391705	Hriste Bože (MCconbyoto REMIX)
+109581201660596	Just Shapes and Beats Factory Theme
+123307358400853	FNF OST: Disruption (Instrumental)
+98473668275383	Korsuorkesteri: Tikkakosken Mannekiini
+123756562902634	Never gonna give you up (Rīċa Ēastlēah's version)
+117499777019966	Undertale Yellow OST: Retribution
+73667134075303	Undertale Yellow OST: Remedy
+97988285693574	Auferstanden aus Ruinen (Sovietwave Version)
+107824151718139	Auferstanden Aus Ruinen (Best Remix)
+80405938104141	Dj Mangoo: Eurodancer (2013 Remake)
+95025668450712	Null_y34r: Oblivion (Instrumental)
+137496084273017	Mega Man 2 (NES) OST: Wily Fortress 1
+124619574163053	FGTeeV: GRANNYS HOUSE
+87124870079243	Down To Be Ready: HBCG (jimbo album)
+138339029927278	DnB fantrack: Extrance (Instrumental)
+87328729899796	Esso Beštija: Brigada "Zmaj od Bosne"
+92439372021121	55 days at Peking (French instrumental)
+121849880413173	55 days at Peking (Chinese Pro-Boxer)
+109921831407707	55 days at Peking (Japanese)
+77151034822925	Modlitwa obozowa (Prayer of Camps)
+84460555183049	55 days at Peking (Russian)
+88331659221682	Kenet & Rez: Unreal Super Hero 3
+119646063768508	Anthem of the Arab Socialist Baath Party
+128986701294766	East vs West Soundtrack: Sand Struggle
+132175057389214	Chernobyl OST: Concrete burying
+86756183020435	KINO: Троллейбус (Начальник Камчатки)
+84009423928370	KINO: Последний герой (Начальник Камчатки)
+114494951160335	KINO: Дождь Для Нас (Начальник Камчатки)
+99977269478204	KINO: Сюжет для новой песни (Начальник Камчатки)
+100329556687311	KINO: Хочу быть с тобой (Начальник Камчатки)
+109581908428282	KINO: Транквилизатор (Начальник Камчатки)
+115164528919553	KINO: Растопите снег (Начальник Камчатки)
+104477764190954	KINO: Ария Мистера Х (Начальник Камчатки)
+80968803095205	KINO: Прогулка романтика (Начальник Камчатки)
+109586812410170	KINO: Генерал (Начальник Камчатки)
+85513982596782	KINO: Камчатка (Начальник Камчатки)
+102396724829689	GosT: Behemoth (Perturbator remix)
+113566584270183	Welcome to Hong Kong (The New Order OST)
+85229407014820	KINO: Последний герой (The Last Hero)
+116681573160722	TS!UNDERSWAP OST: Stage Fright
+90487717085146	TS!UNDERSWAP OST: SOUL Ablaze
+89404918927358	Mega Man 2 Title Screen Theme
+131632530759482	Da Yoopers: Rusty Chevrolet
+71085928064479	Initial D OST: Killing My Love
+81885936285973	Media Vita (Medieval Crusade chant)
+123614267747948	Kosovski poklici (Kosovo Cries) (Controversial)
+75577738180375	Godzilla vs Mechagodzilla (1974) OST: Godzilla vs Anguirus
+104160481943427	Vrijeme je za Grom
+76599085741083	My Army (Ayden George's remastered version)
+116340398895846	Crni Bombarder (The Black Bombers)
+73089333909837	Godzilla OST: Main Title (Godzilla Vs. Mechagodzilla 2)
+125158549532619	Godzilla vs Destroyah OST: Main Title/Hong Kong Destruction!
+133368469948756	KINO: Танец (Альбом "Ночь")
+70421886305112	1974 Mechagodzilla Roar (Sound effect)
+128124237361853	KINO: Мама анархия (Альбом "Ночь")
+110544542226097	Tetoris / Kasane Teto SV [Chiptune Remix]
+134194676729097	KINO: Фильмы (Альбом "Ночь")
+73913852873517	KINO: Ночь (Альбом "Ночь")
+125532681281623	Tetris Theme (ΔriK's Piano version)
+139139080143321	KINO: Жизнь в стёклах (Альбом "Ночь")
+131930246427058	KINO: Последний герой (Альбом "Ночь")
+118104936411294	KINO: Игра (Альбом "Ночь")
+76953288781855	KINO: Твой номер (Альбом "Ночь")
+113940766878294	KINO: Дальше действовать будем мы (Альбом "Ночь")
+90792556612868	KINO: Попробуй петь вместе со мной (Альбом "Ночь")
+121595761186994	KINO: Закрой за мной дверь я ухожу (Альбом "Ночь")
+106452418285185	Corporates in the crib
+111434879419531	14 Minutes To Start
+106022826039060	14 Minutes To Start (Alternate version)
+100686830864413	O'Ba'athist Revolutionary (Controversial)
+109729951692277	Half-Life 2 OST: Ambient Siren Sound (city_siren_loop2.wav)
+96419960981322	Assassins Creed Valhalla Siege Music (Caustow Castle)
+130166943030351	Poor Old Man (Sound effect)
+72621311828683	Godzilla OST: Kiryu Theme
+109385921874029	ЛЮБЭ: Давай за...
+105657829295527	ワルシャワ労働歌 (Warszawianka in Japanese)
+104277396385696	Round and Round (Medieval-Cover⧸Bardcore)
+98477541280487	ゴジラ対メカゴジラ (M11EXT)
+127447736725287	KINO: Спокойная ночь (Альбом "Ночь")
+109743512600378	14 Minutes To Start (Instrumental)
+123724797196347	Uraliin (Slowed and short)
+100151341464832	TS!Underswap OST: MUSCLEMEMORY Give You Hell
+76060817654857	TS!Underswap OST: Skeletal Showdown
+87642188694460	Tigrovi Tame: Grebnice (Controversial)
+112998321200158	Zelene Beretke: patriotska pjesma
+97048371101437	V i n a f o u n t a i n
+74279720933012	S.P.Q.R
+79385368936947	Legends of Sparta
+82306707558205	Hellish Quart Soundtrack: Tatars Theme Extended
+109478832735981	Eldankajärven jää
+79619778180116	Комбат
+133822414270849	张震岳-再见（Good-Bye）
+104093832322500	Majulah Singapura
+116958124010058	Great Monster War March (3 minute extension)
+128811043597376	Godzilla Roar (1954) | Sound effect
+74676525952666	Godzilla 1954 Theme
+115735710232636	Moja Zemlja
+121764408585177	Godzilla 1954 Theme (Slow)
+117999548430010	Ceddin Deden (Different version)
+118460036114649	Terror Of Mechagodzilla 1975 Theme
+74309949430834	Terror Of Mechagodzilla 1975 Theme (Slowed)
+125487011232658	Khmeimim (Vocal only, can be combined with the instrumental version)
+120996022721618	Burg.OS (Ayden George)
+138529773289623	Khmeimim (Instrumental only, can be combined with the vocal version)
+93506819745655	Maybe (Ayden George remix)
+92050854557864	Marsalkan hopeatorvet
+95118348233111	Burgundian Lullaby but you cant wash the blood from your hands
+118417641500101	Uraliin (Slowed + Reverb)
+123357960617948	Teufelslied but...
+133696459618501	Talonpoikaismarssi
+86505421284387	Erika (Phonk House Version) (Slowed + Reverb)
+134871087344890	Erika but you're stuck in the bush waiting for extract (TNO)
+129853618913031	I Hope You Die in a Fire but it's a 2009 roblox song
+137906813971561	Serenade Shubert
+84120829253837	Instrumental Of This Astray Cover lol (set pitch to 0.667 for normalcy)
+130750524197204	God Save the Tsar (Polyphon version)
+96645658791921	Black Mesa Blue Shift OST: Unnamed
+96415954732435	God Save the King (Polyphon version)
+140561508406215	Black Mesa Blue Shift OST: The Keeper Ultima
+95161663543815	Black Mesa Blue Shift OST: The Dark World (Main Menu)
+122919337299952	Black Mesa Blue Shift OST: Meta-Collide
+89150452276087	VS. Dave and Bambi Fantrack: Bewilderment (Instrumental)
+76141902232221	Half Life 2 City 17 Ambience (V2)
+115048845409927	Dusttale: Attack of the sans
+137908463300578	Undertale Yellow OST: TENTH LEVEL LOCKDOWN
+111450858219951	Die Toten Erwachen (Instrumental)
+129966236862879	Fire in the Sky (American Space Age Anthem)
+94832788118284	Frantic (Instrumental)
+87648741095814	Aversion (Instrumental)
+123487417177026	Crusader Kings III Roads to Power: A Journey To Adventure
+110056241099960	Crusader Kings III Roads to Power: Ectenia
+119595682588371	Crusader Kings III Roads to Power: Divine Mercy
+91201706077826	Crusader Kings III Roads to Power: The Winds of Fortune
+137204097944005	Crusader Kings III Roads to Power: Constantinople at Sunrise
+115854366473415	Crusader Kings III Roads to Power: Eastern Prayers
+110890595960996	Crusader Kings III Roads to Power: Greek Fire
+113830247182475	Crusader Kings III Roads to Power: In the Name of the Lord
+91634663767503	Crusader Kings III Roads to Power: Knowledge from the Past
+74581288086082	Crusader Kings III Roads to Power: The Winds of Fortune
+123490202847846	Crusader Kings III Roads to Power: Main Theme
+87798810616045	Al Watan Al Akbar (Instrumental)
+138011633476927	VEXATION X
+117780641140981	Fighters of Iraq (Controversial)
+105272549572357	Swords of Iraq (V2)
+114012557833118	Undertale Yellow OST: Trial By Fury
+75113961440438	FNF Hortas Edition V3 OST: Phlogiston (Instrumental)
+124544654660144	Swords Of Iraq (Syrian)
+81510163038629	Oleg Gazmanov: Forward, Russia! (Controversial)
+114677952485649	FNF Hortas Edition V3 OST: Jeopardized
+138667902627339	Battlefield 1 OST: Sinai Desert
+89257798497746	1812 Overture
+98822058570690	Armend Miftari MENDI: Thank You USA (Controversial)
+120415656903143	OMORI OST: Final Duet
+100394574148180	VS Bambi Strident Crisis OST: Sweetcorn (Instrumental)
+123829086646121	Muumimusiikkia 17
+109167111917369	Muumimusiikkia 15
+120791451669579	Muumimusiikkia 31
+74559474531980	Super Mario Galaxy OST: Buoy Base Galaxy
+94957234503987	C418: Mice on Venus (Minecraft Volume Alpha)
+84184317319904	Shape World Intro
+75985296397230	C418: Key
+126079687371318	Polyushko Polye (October Revolution parade)
+80277497008622	SharaX - Dark Darker Yet Darker (Undertale Remix)
+124637003010280	Muumimusiikkia 44
+112522486862110	Just Cause 3 Radio announcer music
+91216953201088	Undertale Wildfire OST: Hearts Stars
+125196092711987	55 Days At Peking (High quality)
+136053748117572	any station! any station! (Sound effect)
+119957483697963	Battlefield 1 OST: In the Name of the Tsar (Trailer) (Pitch should be set to 0.8 for normalcy)
+93815264117300	Battlefield 1 OST: They Shall Not Pass End of Round theme (Extended 2)
+87938307064203	Battlefield 1 OST: "They Shall Not Pass Main Theme - Libera Me"
+125440305011224	Hurricane (Pierre Gerwig Langer/Lynne Publishing)
+136384996536414	ЭзирКара (Ezir-Kara)
+87844625685339	THE HONORED ONE (Jujutsu Kaisen sound effect)
+125393699479296	Soka! Mona! (Jujutsu Kaisen sound effect)
+109367437630982	Half-Life 2 City 17 ambience
+75182620805506	HBCG: Sit Back and Relax
+126074301379034	Eliminating BFDI (Extended Version)
+94293398575943	Home Depot Theme Song
+132967172762955	Finlandia hymni
+105311546389781	Swords of Iraq
+117675564628252	Mechagodzilla 1974-1975 Showa Sounds (A bunch of sound effects combined in one audio, suggested)
+78580416872854	Vili Ronkainen Elämää juoksuhaudoissa
+128037262680962	Jake Chudnow: Moon Men (Instrumental)
+71867403268801	Deltarune OST: Chaos King
+87969563136207	Home Depot Theme but its a rap song..
+137471987687559	3000 Subbies
+140511838172701	Undertale Yellow OST: A Teaspoon of Gunpowder
+114013779322274	Deltarune OST: Lancers Theme
+109970760578348	Sokolovi, sivi tići
+101600527197912	Alexander Buinov: "VDV - Hello from the sky"
+78782366038337	Heil dir im Siegerkranz (organ version)
+77121507027945	HBCG: Dont Like Me, its fine.
+91116681269065	Freikorps marschiert In fremdes Land (1919)
+85813788764657	Westerwaldlied (rare version)
+100205041544073	Säkkijärven Polkka (Orchestral Version)
+110490097911553	LMOP: The Whisper Man
+105674199850514	Merry Go Round of Life (Old Piano)
+95949589546601	Ayden George: ПРОЩАЙ НАВЕКИ
+94806385670490	Zzz (Roblox High School)
+78358275791972	Abaso: Blast Processing Full Version (Geometry Dash)
+96503660530166	Pioneerien taistelulaulu: Musta lippu yhdistää
+133137934419560	Vigahugr - for Battle
+99902095827232	BFDI OST: lighto
+79973408657374	Cyberpunk 2077 OST: Kerrys Song (Instrumental)
+102577073722425	"Suspiciously Familiar Song" (Papers Please something)
+137811610668380	Muumimusiikkia 41
+86066717622049	Villager News: Send the Daladas
+111192731290106	Rock My BFDI
+118991124542826	Kevin Macleod: Constance
+103412838882308	Kevin Macleod: Pina Colada
+117519480156834	Kevin Macleod: Hard Boiled
+75620632216932	Godzilla 1992-1994 Heisei Sounds (A bunch of sound effects combined in one audio, suggested)
+127114684474269	Kevin MacLeod: Fast Talkin
+86457068977231	FNF Dave And Bambi Mod OST: Unfairness (Instrumental)
+106909677929632	Dimrain47: The Disturbance
+75830131682410	Three Principles of the People (National Anthem of Taiwan)
+140640346292729	Deltatraveler & GG!Underfell: Eye For An Eye (Unfinished)
+90199104448808	Swords of Iraq (Rare version, change pitch to 0.8 for normalcy)
+130601367829915	SwapFell: HYPERMANIAC (KnuckleDusters cover)
+15989109055	Oj Alija aljo (Instrumental)
+80177824187303	The Anti-Communist Aggression Song
+140047763382140	The Duce Puts on His Uniform
+85126407711887	Mandyjú: Cotton
+90669836578376	平和への祈り
+101780606913152	"Bullet Hell" (OverSave-Tale) Sans BOSS Theme
+118639250072220	Battle For BFDI OST: Doras Island Song (6 seconds long, could be disrupting)
+75528817011411	Megalovania (Hard mode sans)
+113176505921087	Blocked Forever V2.5 (Instrumental)
+96041374658289	Godzilla Comes Ashore
+124967576404806	Traumatism Remix (Instrumental)
+104011388741561	Play My Way (Karaoke with Backup Vocals)
+75157613799727	Sealers of Arabism (Set pitch to 0.8 for normalcy)
+116269143502269	Mingle Song (Not owned by MQWC) (Set pitch to 0.23 for normalcy)
+101981285038864	DOORS FLOOR 2 Roblox OST: Ready or Not
+74261924659130	Brother Hao: Without the Communist Party There Would Be No New China
+92780469593882	Animal Crossing City Folk OST: City Day
+117563642361297	Keranamu Malaysia
+118637637545633	Square head chinese singing Katyusha
+97641899602776	Razormind
+109077311401984	Undertale OST: Here We Are
+80676863723432	Super Idol Man praises China (Sound effect)
+84263805153536	Just Cause 3 OST: Action Theme 3
+122441590899901	Deltarune OST: Scarlet Forest
+84317461773782	The Dancing Plague Of 1518 (Voiceover sound effect)
+73273729717012	Dimrain47: At the Speed of Light
+122970581832214	Kevin Macleod: Prelude and Action
+98160969393178	Guts and Blackpowder Ambience
+122957596368819	Kevin Macleod: Invariance
+113808865595283	Lagu Kebangsaan SELANGOR: Duli Yang Maha Mulia
+135174137641222	Gǒng Jīnōu (Qing National Anthem)
+114322078331333	Teufelslied (Rare organ instrumental)
+112659145522180	Eduard Artemyev: Fire (Shukshinwave)
+116749238479065	Devastated Tokyo
+111195380641881	Оторвали
+137294602525793	Airex Reactor / ambient1.wav (Half-Life 2 Beta)
+135289975822175	Every Man a King
+114461218377012	All Aboard the Dream Express!
+130830966216992	World 15. Dream Express
+100573603255443	Francesco Pellegrino: Parata d'Eroi
+112905221954526	Yankee Doodle (State Anthem of Connecticut)
+103025643868092	Over there (Goodbye Broadway hello france)
+118653584188393	MaSssuguMusic: Waltz Ballad
+109813350222333	When Johnny Comes Marching Home
+10016335649	Cheeki Breeki
+76580883110558	Twos Lullaby and the EXIT TPOT intro combined
+103813714711431	Friendly Father, Kim Jong Un
+98632478446298	Cookie Run Kingdom OST: Realm of Apathy
+113662364946317	Cookie Run Kingdom OST: Circus of Shadows
+105620798523404	AC/DC: Thunderstruck
+128865690849031	Somebody That I Used To Know (Earth Lore)
+86182255207224	Mitski Washing Machine Heart (Slowed/Reverb, Instrumental)
+73746502967272	Freie Deutsche Jugend (Ayden George's 8Bit Remix)
+127052455675850	Freie Deutsche Jugend (Ayden George's Synth Remix)
+134818929312211	Godzilla 1954 Soundtrack Footsteps (Sound effects)
+93776694418438	Frigate March I
+124337689653860	Avanti ragazzi di Buda
+113521946859485	Parademarsch der Legion Condor (Instrumental)
+111476269303480	We are Russia, Putin is strong! (Controversial)
+74899036987130	TNO Burgundian lullaby (Instrumental V2)
+123554553867265	Zì Jāu Fäa (Flower of Freedom)
+114681338266460	Farewell to the Crown
+87086685333855	Battle of the Falklands (Controversial)
+116444139829932	Yes, My Leader (Libyan Arab Jamahiriya)
+73594038045209	Maamme, Suomen Marssi, Porilaisten marssi combined
+72104318927705	Glory to Hong Kong [A CAPELLA VERSION]
+106372130520855	Who Will Know (24 Bigslow)
+100092746250787	Jerusalem is in our Eyes
+106013068836594	TNO Burgundian Lullaby (Piano)
+119454527379272	Erika (Music Box)
+73319718407665	FrostFM: "Killer Sans Fight Theme Remix: X99"
+82729495362938	Shinagawa Pandemonium
+109192624199998	DOORS VOL 1 OST: Guiding Light
+88235105424422	Farewell of Slavianka but you're a White Army officer fighting in Siberia
+127016836557361	Andy Arthur Smith: When The Saints Go Marching In
+135762346219131	DOORS VOL 2 OST: Curious Light
+83470994036954	Victory Song but you're defending Sihang Warehouse to your last breath
+88659318954637	Rule, Britannia but you're aboard Bucentaure at Trafalgar
+127475754959558	Marcha Real (Old recording)
+138549467522767	Legio Aeterna Victrix but you're marching through Teutoburg Forest and can't find Arminius
+135749765440042	Edward Hamilton: Pack Up Your Troubles In Your Old Kit Bag And Smile, Smile, Smile!
+127883906315272	Marching Through Georgia (1864)
+75364805668445	Aj Karmela!
+74342207542204	Verdun On Ne Passe Pas but you’re the 5th French soldier waiting
+73206114829478	The Return of Godzilla 1984 OST: Main Title
+136005794538607	Harlan & Stanley (1904): Marching Through Georgia
+124259276885671	Il Canto degli Italiani (Rare version)
+71803565568972	ゴジラ登場 M13
+81060476289088	At the Gates of Babylon
+83399229778369	¡Ay Carmela!
+75582997699137	Yuval Raphael: Dancing Queen (ABBA Cover)
+113622099720578	Goodbye Maria I'm off to Korea but you're retreating from the Chosin Reservoir
+135540033206700	Los Voluntarios (1893 Instrumental)
+76998329320761	Hohenfriedberger Marsch
+107588123907296	(Unknown song #10 of ggg's track "coffee.")
+111875339645192	In the House in a Heartbeat (Ayden George Remix)
+128619515007232	The Rakehornpipe
+81676512070180	DOORS OST VOL. 4: Oh Dam
+133810607834139	DOORS OST VOL. 4: Jeffs Jam
+129636219477849	BLUE HORIZON FUNK-1-1
+90566617985920	Godzilla vs Mechagodzilla (1974) OST: Fake Godzilla vs Anguirus (extended version) | Change pitch to
+111075302894053	Yankee, Go Home! (Canadian)
+124696971331824	Open City
+91351771456466	Grenadier Marsch, Fife and Drums (Guts and Blackpowder)
+139706802497347	siinamota: Young Girl A but it's a 2009 roblox song (V2)
+137945099270023	Pientalonpoikain marssi
+94368981683237	Erika Vikman: Ich Komme (Eurovision 2025)
+93284194038336	katyusha but you are a German soldier make the final stand against the soviet in the reichstag
+77683773108975	BFDI OST: famous 600k
+77868474442253	Peter Hurts His Knee (Extended sound effect)
+109651717133382	The Petercopter (Sound effect)
+102230896203215	Amos Ta ren sa Puerto Princesa
+123684014563210	Around the Clock At Bikini Bottom OST: The Overlord Boss Fight Phase 1
+102484813470308	Black-capped Chickadee (Random music and sound effect combined)
+84249969538344	Chickadee dee dee dee Call
+136960886310716	HBCG: You're a sweet one!
+123650056070493	Weezer (ASeriousThreat): No Other Pain
+76671568108899	Weezer (ASeriousThreat): Tired of Unwanted Pain
+110395313783720	One Pound Fish Song
+125565000750305	Frontier Soldiers Listen the Most to President Xi
+74863262938356	Super Mario 64 OST: Endless stairs
+91083770099482	Metal Gear Solid V OST: Happy Birthday
+138206171449811	Alpha Animals
+94885161922549	Metal Gear Solid V OST: Parasites
+130628533387051	Invincible and Legendary (Instrumental)
+70407919881973	Hearts of Iron IV OST: Patagonian Dreams
+130305177745846	Holmgang
+93121946782923	Yourself
+71692410295026	ggg: flat white (ggg's track "coffee.")
+129654932464320	ggg: mocha (ggg's track "coffee.")
+106663964795975	ggg: cappuccino (ggg's track "coffee.")
+94094337560317	ggg: affogato (ggg's track "coffee.")
+86465631564592	ggg: doppio (ggg's track "coffee.")
+90498059177649	ggg: latte (ggg's track "coffee.")
+72834263404773	ggg: macchito (ggg's track "coffee.")
+126124723609069	ggg: expresso (ggg's track "coffee.")
+86721949549408	ggg: americano (ggg's track "coffee.")
+76725039804849	(Unknown song #1 of ggg's track "coffee.")
+71786409645913	(Unknown song #2 of ggg's track "coffee.")
+130058544667139	(Unknown song #3 of ggg's track "coffee.")
+130669355487598	(Unknown song #4 of ggg's track "coffee.")
+136012184564467	(Unknown song #5 of ggg's track "coffee.")
+78953235283874	(Unknown song #6 of ggg's track "coffee.")
+77612262901209	(Unknown song #7 of ggg's track "coffee.")
+93557108350196	(Unknown song #8 of ggg's track "coffee.")
+99947521456118	(Unknown song #9 of ggg's track "coffee.")
+94277987859625	Initial D OST: Grand Prix
+100537558315274	Initial D OST: Get me power
+86096725864511	Initial D OST: Streets of Fire
+136536060633950	DOORS VOL 2 OST: Jeffs Jingle
+102786722792513	Initial D OST: Go Beat Crazy
+98699011649131	SONNE in style of DOOM
+87623109526591	House of the Rising Sun but its a 2009 old Roblox song
+89167879392794	ggg: ristretto (ggg's track "coffee.")
+134751448500571	Čičina Satnija
+85058554611023	Katjuša (Yugoslav Version of Katusha in Slovenian)
+102934226188628	My Deer Friend Nokotan OST: Opening Theme
+114645000806651	The Last Flame
+126681974027450	The City Must Survive
+113461420751905	Damned Souls
+124863891671611	Into the Storm
+78369080845945	Frostpunk Theme
+75616443615339	Are We Alone
+89655414118711	my name is retep and I am evil (Sound effect)
+74277784928502	Frostpunk OST: Frontpunk Theme
+109655060254953	PinocchioP ft. Hatsune Miku & ARuFa: Anonymous M
+110971239844615	Serious Sam 4 OST: Oil Rig Suite
+82826895043188	Alan Aztec feat. R5on11c: Disco Panzer
+114891976536168	Alan Aztec feat. R5on11c: Bass Bomber
+127675009586441	ROBLOX runaway
+99987170088487	Poppy Playtime Chapter 2 OST: Game On
+127705172681203	T-Rex Roar (Jurassic Park sound effect)
+72472110589898	L'Aube Nouvelle
+88674568476910	Wii Shop Channel Main Theme
+82956788574421	New Kings Walking (Union State Theme)
+130890466322311	Deltarune Chapter 2 OST: BIG SHOT
+126352150003779	Deltarune Chapter 2 OST: Spamton
+130465023176580	frozy x joyful - frog x The Dancing Rat (Sped up Reverb)
+71198711371242	Acid Plant Medicine (C700 Original)
+117569176577474	MIMAROPA MARCH
+100699193070397	Total War Rome II OST: Imperia
+87790947236427	Deltarune Chapter 2 OST: Acid Tunnel of Love
+130285041144650	Deltarune OST: The Chase
+88962132496643	Bayan Ko
+90968662707659	Hatsune Miku & Kasane Teto: Mesmerizer
+96802531304174	AYDEN GEORGE: THE FIRE RISES (REMIX)
+76301081703660	Undertale Yellow OST: Enemy Retreating
+138462856763475	MARETU ft. Hatsune Miku: Coin Locker Baby
+90938206932934	MARETU ft. Hatsune Miku: S.I.U
+122999617258133	Vyatka reunification TNO super event (Liberal Democratic)
+113414936954475	weezer: say it ain't so (summer sonic 2000)
+124886656916129	FNF vs Dave and Bambi Golden Apple OST: Disability (Instrumental)
+89722391560233	FNF VS Dave and Bambi 3.0 OST: Interdimensional (Instrumental)
+121760582969552	FNF Vs. Dave and Bambi 3.0 OST: Exploitation (Instrumental)
+125295100115894	My name is Glenn Quagmire (Sound effect)
+105175470655713	Frostpunk OST: The City Must Survive
+96886627612016	Combination of the US anthem and Erika (Upside down America)
+74586581247741	Deltarune OST: Weird Birds
+106940032360671	Deltarune OST: Vs. Susie
+88710909165978	Cadets of the Guards School
+114841786399344	Undertale Yellow OST: Meltdown
+100713224519646	Undertale OST: Anticipation
+137301489670322	14 минут до старта/14 Minutes Until Start (Calm)
+75419819783019	2025 Eurovision Song Contest: Logo Flags Theme
+79029817746800	66 Transformation Theme (Remake)
+114249083749361	Adrian Berenguer: Metal
+137475610257774	Alan Aztec feat. R5on11c: Bassmarck
+129062327124145	Alexei Goman: Space Forces
+140326629371780	Ayden George: Burgundian Endsieg (DEFCON 1)
+96278974288322	Ayden George: TFR Main Theme (Remastered)
+85758480780048	Can A Grenade’s Pin Be Put Back? (Sound effect)
+111896019127266	CoD Black Ops Zombies OST: "Beauty Of Annihilation"
+126455950667961	Cookie Run Kingdom OST: 'The Heroes of Dark Cacao' (Main Theme)
+96363878350171	DAGames: Hello Neighbor Song
+100492805737369	DELTARUNE OST: Vs. Lancer
+82398998746594	DOORS OST: Final Hide
+81666154079558	DOORS OST: Make Haste
+107487794077115	DOORS OST: Ready To Rumble
+133891149658663	F.S. Sleeping Sun remix
+135450524852718	FGTeeV Intro
+99189569482193	GRANNYS BLUEBERRY PIE GOT FLIES IN IT!
+75342216189600	Hearts of Iron IV OST: Bella Ciao
+108997881361635	I ain't marching anymore (American Anti-War Song)
+112918582637948	Kevin Macleod: Anxiety
+116947361850531	Makedonski Tigri
+119767306875925	Marchthirtyseventh: Vox Humana
+135069763873856	Multi: Cosmic Danger
+123679138487662	OO dat banana pew bana pew (Sound effect)
+75479203819691	Poison, A Minecraft Horror Map OST: The Gas
+125207304068741	Polyushka Polye (Non copyrighted version)
+116993928129491	SEAL Team Six used the Petercopter (Family Guy sound effect)
+86895111934931	SQUIRREL STAPLER OST: GOD IS COMING
+101616278824708	SUBNAUTICA - Into The Unknown [Slowed and Reverb...]
+137544953829653	SpongeBob OST: Best Day Ever
+82571809452034	TFR OST： Daughter Of Russia
+117666117577578	TFR OST： Schwarzflammen
+80232566321125	TV time song
+114591392622346	The Creepy Discs Combined
+97288439599179	Transformers Cybertron/Galaxy Force OST: Combination Power.
+106802463147697	UNDERTALE (LAST CORRIDOR) OST: THE SLAUGHTER CONTINUES
+103450348982778	Watery Graves
+133137412445206	Weezer: Buddy Holly (Bass Only)
+117706055693268	Yuval Raphael: New Day Will Rise
+118306409721364	peter griffin in the femur breaker (Sound effect)
+87016766997033	victorious march/победный марш 1975 (Instrumental)
+123626584453884	"funny song" (titled by teapot9031)
+135464374229940	Around the Clock At Bikini Bottom OST: Goofy Goobers
+122953380364107	1984 speech sound effect
+133862073589268	The Soldiers' Song
+84124287412211	JolyFox: Wir sind des Geyers schwarzer Haufen (TNO fan-made)
+88290968222110	DOORS OST： The Figure Enraged
+121974315589008	Wir sind des Geyers schwarzer Haufen
+81448051997066	Iceberg, Right ahead (Titanic movie sound effect)
+124685370753915	FGTeeV: Theres so many milks (Cut from a video, suggested by AdilAdul1978)
+139491682196148	Sacri: HAPPY STARS RAGE (111robloxdude remix)
+70409459292792	F3 (Internal bewildered World)
+122642103558313	Graze the Roof
+125461101266100	TLOZ Majoras Mask OST: Final Hours w⧸ Bells
+71918565693623	Ace Combat 3D OST: Like a Phoenix Rising
+131960747608534	DELSs Dusttale OST: Sans Encounter
+104266847810740	“it’s a small world” (Disneyland 2022 Clock parade sound effect)
+72651368260788	Dusttale The GN End OST: BLIZZARD BOLERO
+108054761049593	Rigor Mormist
+111778828472929	lovegeezer's Dusttale OST: Sentry Duty
+92989709309825	Jam Project: PRAISE BE TO DECEPTICON
+122447124813533	F2 (Drifting time misplaced)
+75064567371966	Workers & Resources Soviet Republic OST: The Ruska Roma
+130183558817132	Workers & Resources Soviet Republic OST: Old Bolshevik
+117745716678597	All you are going to want to do is get back there
+120661779504613	DOORS OST: Elevator Jam II
+78477288089621	Titanic OST: Take Her To Sea, Mr. Murdoch
+71837422847184	Печаль
+16629897031	Was ist des Deutschen Vaterland
+18877596355	Hej sokoły (Polish)
+103053312032438	LA JUPO VANIA: spilled_milk.ogg
+125268306003964	LA JUPO VANIA: I AM A GOD
+101438415090259	LA JUPO VANIA: Hell Organs
+104558241401667	LA JUPO VANIA: Happy Landing
+74554933210676	LA JUPO VANIA: The Amazing Menu
+115715859255441	LA JUPO VANIA: Shamuseum
+92115909162835	LA JUPO VANIA: PARASITE
+87405279169745	LA JUPO VANIA: ORIGINS
+98341520419468	LA JUPO VANIA: Long Road
+121828540067925	LA JUPO VANIA: IN THE NAME OF DAVID
+116009776706555	LA JUPO VANIA: La Jupo
+131131999325167	LA JUPO VANIA: Demo End (BONUS)
+118401022413589	This Grill is Not A Home! (Spongebob song)
+116356912865319	Ultimate Battle
+107684032714545	Roblox DOORS Modifiers UST: MAXIMUM OVERDRIVE
+105241922164067	Việt Nam-Trung Hoa (越南一中国-)
+78202664960884	LA JUPO VANIA: ???
+91787862827195	LA JUPO VANIA: LA JUPO VANIA 2
+133570677735560	LA JUPO VANIA: Afterrage
+116297968338094	LA JUPO VANIA: Welcome To Shamuseum
+118526659026104	LA JUPO VANIA: Welcome to Hell
+96348994779629	LA JUPO VANIA: The Theme of C4
+99752735025962	LA JUPO VANIA: The Amazing BLOODFIST Operating System
+135202824860465	Grasswalk
+123345134813849	Groke Growling (Sound effect)
+83060752017986	Wind of Fjords (slowed + reverbed)
+98518034142928	Teufelslied + Red Alert 3 Soviet March
+100430693322162	Workers & Resources Soviet Republic OST: Working for the Leader
+100719247700563	Pact of Steel Victory (TFR Superevent sound effect)
+100637373873491	Wide is my motherland (TNO Anthem of Kharm's Russian Republic)
+108533137668993	Brainiac Maniac
+77680128829529	Socialism Is Good (Obama parody)
+130526442334939	Socialism is Good (社会主义好)
+95979816745256	Socialism is Bad (社會主義壞)
+87755541474461	Uraliin (Alternative Version)
+72418499656527	Titanic OST: Hard To Starboard
+71195998591060	My Fatherland is Dying (Умираетъ отчизна моя)
+80059388420343	Victorious March (Победный Марш)
+102922175584165	Moongrains
+130532230590654	Titanic whistle sound effect (Titanic movie sound effect)
+138281576115296	RMS Olympic’s 2010 Whistle Blowing (Sound effect)
+74938640994218	Me and the Birds
+132405956762433	Titanic Splits (movie scene sound effect)
+114279627929098	I've Never Met a Nice South African
+136261879396413	Poppy Playtime Chapter 4 OST: Always Hurt Back
+84747517639558	Shadrow: Never Be Alone (FNAF4 Instrumental Song)
+82001132940464	Marshall Islands National Anthem (Instrumental)
+95082406184806	Titanic OST: The Sinking
+140434342983252	Sleeping Sun (Instrumental)
+71902871749726	K.K. Parade: K.K. Slider
+93613321133172	Two Days Into Belgium
+71507948171361	March of the Volunteers (CCTV1 version)
+125185226379562	The Greyhound March (1912)
+118885934425082	Plankton singing the FUN song
+134007558462755	Creative Control (Instrumental)
+122401657212531	Learn From Lei Feng's Good Example
+81007557374056	Three Principles of the People (三民主義)
+128791697426742	Ray Can’t Stand Living In Taiwan Anymore And Misses The U.S Food (Sound effect)
+94339003185120	S.S. Nomadic & S.S. Traffic tender to R.M.S. Titanic
+111781774548532	Johann Sebastian Bach • Lukas Passion • Lasst mich ihn nur noch einmal küssen
+105442912797054	Whampoa men, The most heroic (黃埔男兒最豪壯)
+132391466750501	The Blitz Bombing Air Raid (Sound effect)
+123485276004347	Ich Hatt' Einen Kameraden (Ayden George's remix)
+78891489283712	Titanic OST: Arrival In New York (Rain/Thunderstorm)
+123077874487791	Slav Battle Music
+137950653564769	Nearer my God to Thee (Ayden George's remix)
+95814399576992	Rule Britannia (Instrumental)
+74560593492090	Freikorps voran
+92033678782568	The Inevitable
+132057488626057	USSR Anthem (1979 Revolution Day)
+73577544070852	Workers & Resources Soviet Republic OST: Main Theme
+137588822498243	Война (Backing Track) (MDX v2 Voc FT)
+74350095253466	Assassins Creed Mirage OST: World Map Theme
+134718972396299	Titanics Last stand (Movie sound effect)
+81468759894447	Spongebob OST: Twinkle Twinkle Patrick Star
+131352970104888	Kaarina marssilaulu
+132949067213722	La poupée monte le son
+102652038260311	Ritt am morgen
+107179583438479	Undertale Something New OST: Lethal Deal (N/A Remix)
+124260327093738	Kaarina marssilaulu (V2)
+91023892513185	Justyna Steczkowska: GAJA
+100576288482649	Grüne Teufel (Green Devil) [Orchestral Cover]
+80202349703072	Trizonesien-Song (Trizonesia Song)
+112892030139027	Assassins Creed Mirage OST: Deadly Shade (Intense Version)
+129476823705736	Titanic OST: Death of Titanic (Set pitch to 0.8 for normalcy)
+94186683290106	red sun in the sky (slowed reverb)
+139258272167820	Assassins Creed Mirage: Tales of Baghdad (Ambient Version)
+80455501641860	Transformers OST: Scramble City Intro
+93458028962961	RASA SAYANG
+140172499134359	Crysis 3 OST： New York Memories
+71893124219044	Guns, Gore & Cannoli OST: When Johnny Comes Marching Home)
+128074673503626	Undertale Last Breath] - [An Enigmatic Encounter] (Accelerate Remix v.2)
+99490157864192	Hell March 3
+112904833690490	Poland is not yet Lost (1918)
+110967112305188	Hearts of Iron III OST: Loose Alot of Fights
+108361029223291	Brave New World
+116869002816224	The Shepherd
+96088685755249	Marcha mi bandera (Uruguay)
+108406831430415	Say Hail Victoria (piano version)
+139847242999007	Rey: Axel Transformers
+111332127288419	Guts And Blackpowder OST: The Final Push (Extended)
+78699783814159	Transformers OST: Micron Legend Dream Again
+74822812515029	Tokyo Ghoul OST: Unravel FULL [German Fancover]
+117459939749725	Workers & Resources Soviet Republic OST: Perestroika
+100536953648354	Happy Wheels victory sound effect
+76659951707112	Dustswap DUSTTRUST Animated OST: HL Lunacy
+73167481512921	The Hope (Controversial)
+110954152852457	Guts and Blackpowder OST: The Final Push
+103935030434026	На сопках Маньчжурии (On the Hills of Manchuria)
+105487604469464	smezir_2
+72687338254799	HOI4: The Great Darkness OST: And Say We'll Never Part (The Masochism Tango)
+93161929545628	Tribal War Chant (Saxon Traditional Music)
+73796601328951	陸軍航空兵團歌 (Army Air Corps Song)
+100008058251902	C&C Generals Zero Hour OST: Main Menu Vanila
+109282695774837	Tri Tankista (Song of the Soviet Tankmen)
+84973866508467	COUNTERMEASURE
+126450108204675	AstroCat: Stardust Mania
+133965473158411	Bandiera Rossa
+97075138337444	Bebaskan Malaya
+140265489443279	Bebaskan Malaya! (TNO Anthem of the Democratic Republic of Malaya)
+74566646155113	Bombe sull'Inghilterra
+105246636332108	Burgers in the Back by CaseOh (AI)
+136951449970676	Crni Bombarderi (Ayden George)
+72016933478978	Der Heimlich Marsch (TFR Eurointern)
+99526636626939	Die Arbeiter von Wien (TFR Socialist Germany)
+124272055812280	Einheitsfrontlied
+102238299763563	El-Geel Es-Saed
+83656140861721	Grüne Teufel (V2)
+79346671801507	In Two Winters (Через Две Зимы)
+130314537703477	Inno alla gioia (EU Anthem in Italian)
+100952626162101	Inno Imperiale Italiano (Italian WW2 Anthem)
+79546693174990	Kominternlied (Bukharina's TNO USSR)
+89509415690179	La Canzone Del Fronte Unito (Einheitsfrontlied in Italian)
+93664911241295	La Leggenda del Piave
+90324729415565	Les Hordes Sauvages (TFR Frankish State)
+99239022341859	Moscow in May (Москва Майская)
+131545079943378	Pepsi Needs a Hug (Future Funk)
+114890622046560	Se il Papa è andato via
+117474116782477	Sinking Town (magicant ver.)
+76285254725484	Sosialisma Menanti (Socialism Awaits)
+102483481745198	Stato e Padroni (Warszawianka)
+138177885984491	Sui monti e sui mar
+137436290770506	Tamo Daleko (Ayden George)
+117804599272364	The NATO Hymn
+128887045513808	The Power of China
+92550115554603	Titanic (Falco Symphonic)
+107032224375787	Venceremos (Italian)
+87724108580731	We Are the Army of the People
+138897611350944	What A Time It Was (Historical use)
+127013839870961	Комсомольская (Komsomol Song)
+99012772218387	Песня Байкало-Амурской магистрали (Song Of The Baikal–Amur Mainline)
+99286856878546	Попурри на темы армейских песен (Potpourri)
+78781941316954	Тост за новый год (Soviet New Year)
+77901625508407	新的天地 (New World, TFR Centrist Victory)
+72043688051135	Rh Never Die! (Historical use)
+86659772593000	Rise O Voices of Rh (Historical use)
+16715625415	Five Nights at Freddys AI
+16715591452	Night Raid
+16754728111	Arstotzka theme v2
+17091390414	Taps
+17094429419	EZIC Resistance Theme
+16901320697	DPRK version of "To Serve Russia"
+17250228553	Hong Kong March
+17250237823	Soul of Whampoa
+17250232266	The Great Little Army
+17173168578	Invincible and Legendary (Parade extended)
+16764855705	Comrades raise the martial
+17250230701	Mechanized Infantry
+17250240487	Victoria Marș
+17191238289	TNO opening theme
+17191236107	Tides of Wrath
+17250233934	March of the Peoples Volunteer Army
+17250241486	Battle Hymn of a Strong Army
+17268868248	Death to the Traitors (Political and left-wing anti-revisionist song)
+18210375365	Old Times
+18212680911	Tanc a Lelek
+17409823868	I Vow To Thee My Country (Battlefield 5 OST)
+17485436274	Era of the Setting Sun (Aydan George)
+17485422050	House of the Black Sun (Aydan George)
+17364681277	Initial D Extra Stage OST 12 Sileightys Theme
+17364728020	Burning Air Through The Night (Elronin's anthem)
+17364527343	Going forth carrying a weapon
+17364694514	Ciężkie czasy legionera
+17356072064	Greek Song About The Fall of Constantinople
+17333129622	Super Mario RPG Waltz of the Forest
+17233485395	Its A Long Way To Tipperary (British Army)
+17233520133	Its A Long Way To Tipperary (Instrumental)
+17233510557	La Leggenda del Piave
+17250204519	East vs West OST: A Path of Danger
+17268877588	East vs West OST: An Uncertain Future
+17268879629	East vs West OST: Nonplus
+17268881778	East vs West OST: Responsibilities
+17250222521	East vs West OST: Gradient
+17250206289	East vs West OST: A State of Panic
+17250220276	East vs West OST: Democratic Rebellion
+17287041089	East vs West OST: Ties are Broken
+17250226713	Holyrood Quick March of the Royal Air Force Regiment
+16715604872	Spongebob Squarepants under Vichy France
+16630511064	Boundless Longevity to Chairman Mao
+16618585148	55 Days at Peking (Rare)
+1844280119	Ride of the Valkyries
+16427303370	Hearts of Iron III OST: Leningrad
+16427401978	Hearts of Iron III OST: Storming Omaha Beach
+16427173998	East vs West OST: Latin Battle
+16427135073	East vs West OST: Russia Battle 1
+16431508542	East Vs West OST: Allies Battle 1
+16431516433	East Vs West OST: Orient
+16431513374	East Vs West OST: Superpowers
+16438622836	La Pas Cadence (Fife)
+16438601456	First of September (Fife)
+16438605225	La grenadiere (French fife)
+16467471880	positively dark awakening
+16467496427	how we stood at shipka
+16585192266	55 Days at Peking (Italian)
+16509791600	Liberty Song
+16467866296	11 Orchestra dell'Opera Italiana
+16493121478	Mars Corps Polisi Militer
+16509681076	God Save Our Thirteen Colonies
+16509703461	Free America
+16629848284	55 days at Peking (German version)
+16618594567	The King is Dead, Long Live the King!
+16725934396	Star Wars Empire Recruitment
+17250244685	The Army Goes Rolling Along
+16715936805	Mao's speech on the Korean War (Sound effect)
+14943958532	Japan WW2 speech (Sound effect)
+16716051256	Socialism Is Good (Instrumental)
+16716045010	The East Is Red (Instrumental)
+16716048980	Sailing the Seas Depends on the Helmsman
+14943951693	Mao's Proclamation of Peoples Republic of China (Sound effect)
+14943956581	Recreational version of Lenin's speech during russian revolution (Sound effect)
+16757209219	La Marcha Granadera (Francoist Spain)
+18205984294	Bulgaria National Anthem
+18206007725	Not Your Average Cop
+18205809498	Der Offene Aufmarsch
+18205992215	Confrontation
+18205756015	Driven
+18205814595	Der letzte Sonntag (TNO)
+18205997402	An Unsightly Scene
+18205994967	Dark Stalker
+3116376383	The Nijmegen Company
+18206154063	A felszabadulás dala
+18206141271	Nearer My God To Thee
+18206264040	They Watch Our Every Move
+18206269912	Low
+18206247679	A Narrow Path (TNO)
+18206282422	Total War (TNO)
+18206274366	What Was That
+18206432519	We're The Army of The People
+10022960405	From Russia with Love
+9094789925	Epic Chase Music
+13938413009	Bad Apple
+12317617105	Charge of the Knights
+14942634045	Anthem of Zapatista?
+16069417264	Hej Sokoly (Ukrainian)
+9095451896	Warsaw Pact Anthem
+14818227990	HOI4 declare war (sound effect)
+12152752973	Aggression (HOI4)
+14776610140	Fog Horn (Sound effect)
+12152800856	The War Ends (HOI4)
+18222753403	March of the Pilots (March instrumental)
+18222779998	Iron Infantry
+18222776309	Always With You (may not work)
+18222771717	Let it Sway
+18121472222	Forget About Freeman
+18121475363	Office Complex
+18101838499	Barayie Vatan be pish
+18109366726	HEV Suit Theme Klaxon Beat
+18109370717	Herrchrist (TNO)
+17898655352	GHDusttrust The Final Showdown
+17899242378	GHDusttrust The Final Showdown III (thekrajoz's version)
+17899272324	Apprehension
+17899423828	On a Rail 2
+17748272957	Awkward Cricket Sound Effect (for silence)
+17773823367	Oh no sound effect
+17748537828	Soldiers Without Guns (Millennium Dawn HOI4 mod)
+17758326307	Tenebre Rosso Sangue
+13761144420	Dummynations music 1
+13761140393	Dummynations music 2
+18222910160	Dummynations music 3
+18222935203	Dummynations music 5
+7746290055	Alarm SCPCB sound
+17746752550	Decontamination Process LCZ in SCP SL
+17746748889	Attention all Class-D personnel
+17736192771	SCP Containment Breach Blue Feather
+17736176434	NightHawk22 Isolation Piano Cover
+629678054	Greek Radio Station 1941
+17409819662	1126 Roblox 3008 OST Apple Theme
+17409821497	4122 Roblox 3008 OST Monday Theme
+73841467988391	How Beethoven Heard Music While Deaf (Sound effect)
+72927560697856	Rescued Penguin Returns Every Year (Sound effect)
+137572556331546	Disguising Footprints In WWII (Sound effect)
+118817025624182	How A Paintball Gun Works (Sound effect)
+82358867425443	Alte Kameraden (Rare Version)
+74617841498427	Lego Island OST: Brick by Brick
+74787051762016	水師営の会見
+73925419842930	Lobotomy Corporation OST: Neutral01
+70851094097235	Lobotomy Corporation OST: First Warning
+133701767259175	Lobotomy Corporation OST: Second Warning
+137797975945394	Hava Nagila (1918)
+79115329785170	Blue Skies (Ace Combat Infinity) [Ultimate Mix]
+79266769902844	Stage ready sound (Eurovision 2024)
+138322088105846	lava chicken
+75795724710824	Kevin MacLeod: Ice Demon
+80883864941564	SABATON: 7734
+76319790171637	Death of Nelson (Guts & Blackpowder)
+88375301023589	Winners Theme (Eurovision Song Contest 2024)
+94494860968424	SABATON: Aces in Exile
+90705877772553	SABATON: Hearts Of Iron
+135616755165904	Red Sebastian: Strobe Lights (Eurovision 2025)
+75455714953381	SABATON: Talvisota
+103250993530983	chicken jockey
+124786985908329	FLINT AND STEEL CHICKEN JOCKEY song
+91574172410417	Overdrive
+113049191506790	National Anthem of Afghanistan 1943-1973 (by a military band)
+125031300385803	Al Watan Al Akbar (Oud Instrumental)
+95041598747859	ENEMY REPROACHING [2]
+72029612529977	Al Watan Al Akbar (1959 Damascus Concert Version) [set pitch to 0.555 for normalcy]
+127293391232867	As-Salam al-Malaki
+129709605711999	Hilbe Agirî
+79069022547535	55 Days at Peking (Australian Version)
+87086232149199	Red Dead Redemption 2 OST: Trailer 2 Music
+104462159066766	DVBBS & Borgeous: Tsunami (Jay Cosmic Remix) [Hardcore]
+118654790356320	Minecraft C418: Aria Math (Slowed To Perfection)
+99671180267048	Shirō Sagisu: Fate (Extended, set pitch to 0.5 for normalcy)
+72696756696558	Undertale OST: An Ending (Extended, set pitch to 0.4 for normalcy)
+132123700653503	An Arabic Christmas Carol (Byzantine Hymn of the Nativity)
+97397879836908	Midinoise Scariest Sound Ever
+80932890706672	Shiro Sagisu: Invasion [Breakbeat] (Rayden Remix)
+137645445765406	Sirius Beat: Nobility
+95147101360061	Devil May Cry 3: Devils Never Cry (Remix)
+78940359152037	Black Bullet OST: # Point (Descension)
+74022687711732	Celldweller: Lost In Time (Set pitch to 0.8 for normalcy)
+105610525668836	Nightcore: This Time It's Different
+94993385492617	Nightcore: Losing Your Senses
+128218077270000	Bad Apple!!! (feat. Rena) [Intense Symphonic Metal Cover]
+80132080453859	Red Dead Online OST： The Fine Art of Conversation
+104030672655222	Armageddon OST: Prologue
+115463966420640	Overseer: Supermoves
+90696569384692	Rayden: DarkCraft Fate (Epic Breakbeat)
+125993154798357	Dragon Slayer
+133505139296688	Audiomachine: Blitzkrieg
+86275733776035	firefight sound effect
+133133485251390	The Crew Is One Family [1982]
+77338064857925	Super Mario 64 - Final Bowser Battle Remix (Bowser Armageddon)
+102690562938742	Wail⧸Siren Tone US Military Base [Iraq Alarm Red]
+112963313968653	Warfare sound effect 1 (close firefight)
+128077996048632	Ace Combat 6 OST: Briefing 2
+86099067829047	Ace Combat 4 OST: Operation
+140128157149103	Ace Combat 4 OST: Scramble
+74215461623254	Ace Combat 7 OST: LRSSG Briefing III
+135105952878134	Ace Combat 7 OST: LRSSG Briefing II
+87895642832514	Ace Combat 4 OST: Emancipation
+109115552841132	Ace Combat 4 OST: Comona
+130798506058519	Battlefield 1 OST: Fao Fortress/Suez/Sinai Desert End of Round Theme (Extended, set pitch to 0.5 for normalcy)
+133980085575410	The NATO Hymn (Instrumental)
+71101871046101	Taxi 3 OST: Pursuit Remastered
+96235310990310	Traust ok Svikráð: Trust and Treachery
+94778021618094	Bluerra-sai: Old Doll
+93300335363142	Assassin's Creed Mirage OST: Madinat al Salam (Intense Version)
+98742668428940	Deltarune OST： Field of Hopes and Dreams
+102759888962686	Red Dead Redemption 2 OST: Red Dead Redemption (Set pitch to 0.4 for normalcy)
+97789708186120	Siberiade (Higher quality)
+112678776518424	The Foggy Dew
+108257997736616	Russian Dance
+100030752869679	Стани, юнак Балкански!
+121890657367806	Ayden George: TNO Russian Anarchy Theme
+86283609795715	Titanic Iceberg Collision (Sound Effect)
+110193176827445	Initial Doot： Space Boy
+82475675205739	National Anthem of Russia
+133195306432161	Flames Of War (Iraqi Version)
+85676130690217	Scream (Roblox Bat Knight Bat Sword sound effect)
+129455764707092	Wir sind des Geyers schwarzer Haufen (TNO Fanmade)
+78182291475149	BTSV Eintracht 1895: Erste Vereinshymne
+101251567262332	Pod Falującymi Cieniami (Instrumental)
+113818628078447	JALUR GEMILANG (MINUS ONE) TANPA VOKAL
+139528578275262	Moonbase Circulation
+133730365819428	Minecraft Wet Hands but in Moonbase Alpha
+116165511223766	Ich bin ein Preuße, kennt ihr meine Farben? (Preußenlied)
+137987263772755	Hello Aeiou (Hello World Moonbase Alpha Cover)
+121762522242933	Where Did It All Go Wrong
+70512247399792	Super Mario Bros 2 (Moonbase Alpha)
+131588131523329	Henry Theel: Säkkijärven polkka
+121871464964655	Tumma Yö, Georg Malmsten ja Dallapé-orkesteri v. 1945
+119563650075601	Man hits propeller (Titanic sound effect)
+135831420404843	Kita-chan Omurice Magic Spell
+126901932937127	The Musical Continues [KnuckleDuster + Bub8les]
+81375193004524	Alan Aztec: Ravemarine
+95385054228481	Alan Aztec: This is Finland
+103015072535346	family guy glock in my rari but on VHS (Sound effect)
+1847795200	Winter by Vivaldi A
+1847795164	Winter by Vivaldi B
+1847795214	Winter by Vivaldi C
+122759197072804	Zenga Zenga Song
+121233875457709	Good Morning Family Guy
+82202178092064	The Marseillaise and God Save the Tsar (1812 Overture)
+109592702547309	Eduard Artemyev: Farewell
+95752742957985	Out of the North
+125942002317115	Marschlieder Potpourri II
+80612695815498	Assassin's Creed： Valhalla - Monastery Theme
+113754717841400	credits song for my death (2009 ROBLOX cover⧸remix)
+98521692581233	Nearer My God To Thee (Horbury)
+91446915550042	André Rieu: Nearer my God to Thee
+128292205923457	Ayden George: The Fire Rises (Main Theme, Renewed)
+135912430405310	TOMER G: Te Deum (EUROVISION Theme)
+139460600904704	I have autism song (Sound effect)
+131139691857278	Buckingham Palace
+110641959291891	Alpha Animals
+138014334630848	Russian National Anthem (Winter Olympics opening in Sochi 2014)
+102602238936535	Chinese TNO Taboritsky meme
+100733478158514	ON ILKLA MOOR BAHT'AT
+112897088605562	Fair Molossia is Our Home
+92105380810121	Molossia's Declaration of War on Mustachistan (Sound effect)
+117090845559836	The Message (Maurice JARRE) [Set pitch to 0.667 for normalcy)
+104225645938715	Fight
+90073266581454	Never Be Alone but it's a 2009 old Roblox song
+94052504495953	Entry to Mecca
+103526423128083	The Message
+110640370218774	Presence of Mohammad
+82300208363045	Inno e Marcia Pontificale (National Anthem of Vatican City)
+102615067396722	Skybase (A Minecraft Parody)
+136112944676430	Jarabe Tapatio (a) [Spongebob Music]
+117893885082431	FrostPunk Totalitarian Announcer: All Thank... (Sound effect)
+93635291393874	Reunited⧸Ismail's Sacrifice
+76811969176057	Seville
+117999687625571	Harem Girls: Aladin (Eurovision 2025)
+130321384883764	Frostpunk: The last autumn Engineer path morning speech (Sound effect)
+73668309171487	Undertale Asgore Theme
+123103387798051	Undertale Yellow OST：END OF THE LINE
+132753360171952	Undertale Yellow OST：Showdown!
+121206761477340	Undertale Yellow OST：Guns Blazing
+104494965023130	Eurasia Forever (Edited audio, shorter version)
+93689758805283	Dancing on the Edge
+85615363039833	Die Arbeiter von Wien
+137638195004060	BF1 Airship SoundHorn
+124026433397744	Die Wacht Am Rhein (HOI4)
+137345053084479	Die Wacht am Rhein (Alternate version)
+87468004895937	Namewee ft. Wang Lei: The 20th Floor/二十樓
+134514557589100	Marcha de Radetzky/Radetzky March (Chilean March)
+119343190540822	Panzerlied
+82856582383428	Ripped Pants (Spongebob OST)
+71383839823644	Kikuo: Dance of the Corpses
+84593663681062	Hatsune Miku: Triple Baka
+130612000707582	Ave María Techno Remix
+139123614744625	Angry Video Game Nerd Adventures OST: Futureboss 2010
+110689546811516	FAITH The Unholy Trinity OST: Creepy Clinic
+79742405691454	Block Tales OST: Fear
+100795397061881	Fair Molossia Is Our Home (Legitimate version)
+106604822526871	Gigi D'Agostino: L'Amour Toujours (Piano Version)
+116616366066626	Champions League (Instrumental)
+119426867765116	Assault/Suppression
+127401626741377	Anthem of the Soviet Union (Rock Version)
+109811853101826	Hatikvah (Rare Version)
+113425902242246	Starfighter
+124593986431510	Cover Up
+130181199476704	HRT (Tactical Music)
+71363196236031	HOI4 Judgment Day Aftermath (Red Flood Cold War mod) OST: Main Theme
+125419687774180	Thermonuclear
+121018457491986	Far Cry 6 OST: Sneaking ⧸ Stealth Theme
+115824876180767	Shostakovich Jazz Suite No. 1： I. Waltz Part 1⧸3
+87890129459742	EscapeBoard OST: Main Theme
+82205518264020	Hoi4 TNO March: Anthem of Heydrich's Germany
+98480979965793	The Crew is One Family (Rare Version)
+81928172742633	The Bluetooth Device Is Ready to Pair (Sound effect)
+97751253382586	Deltarune OST: A CYBER’S WORLD?
+135464601206560	Rock of Ages 3 OST: Unlucky dragon
+109309488261031	Rock of Ages 3 OST: Escape from the cyclops
+94372577104159	Rock of Ages 3 OST: Yodeling in the Alps
+139467769356703	Ultravisionary Russia Theme (TNO)
+124626525771019	Rock of Ages 3 OST: Genghis Khans conquest
+74278777438959	BANH MI RAM RAM FUNK
+122301216493383	The Sacred War (The Holy War Begins)
+117406316074180	Jake Chudnow: Going Down
+112519476322489	Song for The Sólarenglar of Ythorn
+109876391532097	Sirius Beat: Nobility
+107053828554853	Bernadette Farrell: God, Beyond All Names
+78600011901867	Rock of Ages 3 OST: The roman empire
+110813998531049	Rock of Ages 3 OST: Make & Break
+79011308000500	Rock of Ages 3 OST: Naval conquest
+94707815389533	Rock of Ages 3 OST: World map
+123381216455664	Rock of Ages 3 OST: Kalis theme
+122624565438336	Do Not Cast Me Off in My Old Age, Op. 40, No. 5
+99794534429473	The Sacred War (The Great Trial)
+128420063518122	Hatsune miku murder (Sound effect)
+139622242370132	Nothing Ventured, Nothing Gained
+112475325564689	teufelslied but youre lost in moscow
+132819165086754	Vladimir Pasjukov: The twelve brigands
+91480226924367	Le Painter Has Arrived
+140193898705599	1984 Revolution HOI4 Mod: Title Music
+85706769643475	Tokyovania (NITRO Remix)
+105814192172745	Marc-Antoine Charpentier: Te Deum REMIX (Eurovision Remix)
+105822504372919	Anthem of Petoria (V2)
+110147565359564	Freikorps Voran
+71926505186902	Yalla erhal ya bashar (Remix)
+76357701726133	Tokyovania
+122276478287962	Marschlieder Potpourri I
+136821349992017	Fischia Il Vento (Italian version of Katyusha)
+124575634270994	Welcome to ROBLOX Building (Electronic. Marmalade Dream)
+138400752438223	Marmalade Dream
+119096928946428	Ich hatt einen Kameraden
+123340297891457	Ayden George: Oceania, ‘Tis for Thee (Synth Remix)
+85245863197575	Prussians arrive at the battle of Waterloo (Sound effect)
+70607647391759	Glory to you, Arab banner
+83430109606851	La Victoire est à Nous (V2)
+97681452439137	Bo Burnham (Instrumental)
+83917089197830	Мы идём широкими полями (Anthem of POA)
+86600441176781	Ayden George: The Battle Is Won
+91881577607341	Waterloo Scots Greys Charge (Sound effect)
+90446849047293	Allez, allez, allez! (Sound effect)
+123826647733966	Allez-y! (Sound effect)
+91070689819420	En avant! (Sound effect)
+131333347975218	Graveyard⧸Cemetery Battle (All Quiet on the Western Front 1930)
+124394393384307	Guts And Blackpowder Blütcher and Officer Voicelines (Combined in one audio. Change time position for a different voiceline)
+96294094503102	Marcia Reale and Giovinezza (Instrumental)
+130032455715947	Edith Piaf: Le Ca Ira (It'll Be Fine)
+103982567595243	Catacombes de Paris Finale (Guts and Blackpowder)
+111290726705994	Marshal Ney cavalry charge (Waterloo movie sound effect)
+78399041043043	Napoleon Return to Power (Waterloo Movie sound effect, change pitch to 0.667 for normalcy)
+136714034803095	TFR Super Event： Medvedev's Russian Victory (Sound effect)
+94381583483622	Imperial Guard Attack and Its Doom (Waterloo movie sound effect, set pitch to 0.555 for normalcy)
+110845706359420	HOI4 event popup 1 sound effect
+138732020112365	HOI4 World News sound effect
+124464661958900	1984 HOI4 Superevent: Second American Revolution
+121960647557589	1984 HOI4 Superevent: The Restoration of the United Kingdom
+84988134543087	tigidong
+99429281712734	Ne partez pas sans moi (Eurovision 2025)
+105758287709575	Ahn Ji-Hong: 'The Third Republic' Opening
+134539572777516	Call of Duty： Black Ops Cold War Main Theme
+81640064717034	Comrades In Arms
+127117098935602	Summer & crossbows (minus ver)
+73731728989268	La Victoire est à Nous (Guts & Blackpowder)
+105392257312434	C418: Dry Hands
+114205399876108	C418: Beginning 2
+109320382051435	C418: Chirp
+135026153194489	C418: Floating Trees
+75480467426633	C418: Mall
+70412469705286	TFR Super Event： Eurasian Victory (Sound effect)
+111725210731923	Afghan Concert Show 1980s song
+98004504376135	Left March
+139686490724041	Црногорци⧸Crnogorci
+80082230877547	La Victoire est à Nous (Fife and Drum)
+111411963979033	Rest in Peace, my comrades (전우야 잘자라)
+129311939955794	La victoire est à nous (Field)
+100994830095886	The Fatherland Is There (조국이 있다) [Instrumental]
+82108203292593	Prussia Glory (Prußen Gloria) (Trap remix)
+85145891426042	Melody: ESA DIVA (Eurovision2025)
+130579564802448	MEGALOVANIA OST: Undertale Yellow
+136251199223717	Half Life: Street War sound effect (V2)
+97901145165229	Half Life: indoor2.wav
+84717096217254	South Yemen & USSR 1978 visit (Anthems)
+87422544072898	National Anthem of South Yemen
+140400671937119	Half Life: Seven-Hour War Ambience (Sound effect)
+92648990091210	Battlefield 1 Turning Tides OST: North Sea Main Menu Theme 2
+138168437667366	Battlefield 1 Turning Tides OST: Main Theme 5 (Zeebrugge Harbour)
+116955182873527	Battlefield 1 Turning Tides OST: Spawn Menu 1
+105052173140595	Lego yoda death sound (Sound effect)
+118407874404933	FORSAKEN OST: ROCHAS 313 CHASE THEME
+73956892996075	Inno e Marcia Pontificale (Retro version)
+74828117925445	God Save the Queen (Australia)
+82146985201997	TFR Super Event： Pact of Steel 2nd European War (Sound effect)
+100723853361586	Heaven Pierce Her: In Absentia ΛΟΓΟΣ (ULTRAKILL 8-1 Theme)
+112207190649256	Assassin's Creed Valhalla OST: Combat Music 1 (Set pitch to 0.8 for normalcy)
+134270835332388	Star Wars/Wolfenstein II: The Imperial Colossus March MASHUP
+82983191714519	FNAF 4 OST: Clock Chimes
+86614243308464	Računajte na nas (Count on Us)
+79986026892786	Star Wars OST: Duel of The Fates (Remastered V2)
+83235579306493	FNAF 3 OST: Bad Ending (Extended, set pitch to 0.667 for normalcy)
+75371174522743	Chechnya in Flames
+111603993571701	Zahlensender⧸Number Station ＂G03＂ (＂Gongs and Chimes Station＂) DDR⧸GDR (1980) [Cropped]
+70416470969800	Zahlensender⧸Number Station ＂G03＂ (＂Gongs and Chimes Station＂) DDR⧸GDR (22.09.1978)
+95871040419878	Die in a Fire (Ayden George's remix)
+121925970320821	Kaiserlicher Marinemarsch "Gruß an Kiel"
+94266767714839	Ayden George: The Great Trial Begins!
+122445505125901	Star Wars Imperial March (Ayden George's Remix)
+129513065166413	Ich Bin Soldat but you're starting to think WW1 is pointless
+98091551401929	Ich Bin Soldat but you are hoping for change after Reformist victory in TNO German Civil War
+73013815417793	he’s not dead, yet.
+115739080649755	RedStone128: The Final Battle (8-bit Epic)
+104956958035982	It’s A Trap (Family Guy)
+130237682212048	Türkiye Komünist Partisi: Parti Marşı
+103132467934002	Enternasyonal (The Internationale)
+79478686616184	Jedi Temple March (EPIC VERSION!)
+96288086859971	The Directorate String Dance (Sped up)
+131917979560340	Over There! (Rare Version)
+113853124095918	Not dead YET! (battle theme) chiptune remix
+111329734364205	Zahlensender/Number Station "G03" ("Gongs and Chimes Station") (DDR/GDR) (1973)
+122309300285635	TFR OST： Dialtone
+133596959528321	HBCG: I Wish to Fail (TRACKING ROUGH)
+129025177221204	HBCG: The Great Sandy Summit
+77788583301256	I Can't Fix You but it's a 2009 Roblox song
+138559207569024	I Hope You Die in a Fire but it's a 2009 Roblox song
+115837598582206	It's Been So Long but it's a 2009 Roblox song
+96421180436529	FNAF 1 theme remix but it's a 2009 Roblox song
+74715884373010	Glory to the Ones Who Look Forward (Deep Toned)
+101563004234553	Citadel Alarm & Connecting Updated (Half Life 2 sound effect)
+79490864261189	Citadel Alarm & Connecting (Half Life 2 Sound effect)
+102624732479476	Citadel Alert (Half Life 2 Sound effect)
+134013162543535	better bfdi intro
+109525419224956	Polyushko-Polye (V2)
+86131206527866	Poliushko Polie (André Rieu's instrumental version)
+134909052488256	I Walk on Your Water
+94907083709975	The Mad Regent‘s Lullaby (TNO Taboritsky Theme V2)
+103875397678491	Alexei Lives (TNO Remix)
+131585281905837	Call of Duty Black Ops 2 OST: Main Theme
+89069905061592	Call of Duty Black Ops 2 OST: Escape from Anthem
+83153684129684	Call of Duty Black Ops 2 OST: Savimbis Pride
+83914154862550	Round Change Sound Effect (Call of Duty Zombies)
+126757468234437	Call of Duty, World at War: Game Over Song
+79219532937859	Tension (Stealth Music)
+91066807666137	Eerie Tornado Siren Ambience
+100248736429922	Health Charger sound effect (Half Life)
+134506501613294	Electronic Bell Chime Sound Effect (Tannoy, Pennsylvania)
+121277770807552	SOLTEROS: Tipano Rival Band (Cuyonon Song)
+99706141943971	TOTING Biyahe ni JULES 2021
+129243095157869	Tipano Revival Band: Madanleg Ang Dalan
+111202871967333	Māori Haka's NZ Parliament protest in metal remix
+109053111886708	General Hux's Speech
+83295645686474	Corvun tank being burned (CENTAURA sound effect)
+92403299541204	Ivan Torrent: Human Legacy
+108543623485684	Puerto Princesa City Mabuhay March
+138286161080603	Vamoose
+76038571061843	Army Charge Sound Effects
+80907449082386	rounded notes
+91637074089844	KAMI GURU MALAYSIA
+135745840385406	Homeland Honor Sincerity (Watan Sharaf Ikhlas)
+87495793522355	butter dog type beat
+134531997632941	Eikä me olla veljeksiä
+105442268749694	Heil dir im Siegerkranz & Preußenlied (1795, 1830)
+79143712350959	Heil dir im Siegerkranz (1942)
+135749736285334	R U Ready 4 Ze New World Order (Instrumental)
+80577286199577	Marko Bošnjak: Moli za nas
+74586895912259	Gloria Viktoria (Piano version)
+132782524946129	UVB-76 MDZhB in 2002
+99557961001968	Modern Warships: Two Samurai
+104947063377388	TFR Super Event: NATO wins European War (Sound effect)
+115385598718254	IF THE AMAZING DIGITAL CIRCUS WAS IN TPOT (Sound effect)
+90660498572834	TFR Super Event： Russian Victory (Navalny)
+123118182826420	War Thunder OST: Advance Australia (Extended Version, set pitch to 0.667 for normalcy)
+102434203975859	The Man Aoi Todo
+127305216494802	Workers & Resources Soviet Republic OST: Smychka
+89051685031618	Workers & Resources Soviet Republic OST: Working Class
+76256287167457	Workers & Resources Soviet Republic OST: Future Arrived to the Republic
+123935833931594	Workers & Resources Soviet Republic OST: Working And Singing
+103981469453306	Workers & Resources Soviet Republic OST: The Glory Of Soviet Union
+121325958994189	Workers & Resources Soviet Republic OST: 1979s Swing
+87413993527260	Workers & Resources Soviet Republic OST: Songs of Harvesting
+84655716855592	Workers & Resources Soviet Republic OST: Workers March
+85982529769240	Workers & Resources Soviet Republic OST: Workers March (Folk)
+130043530982218	Crazy Stories OST: Ordinarium
+78513237196729	We'll Fight for Uncle Sam
+132454602144964	You're a Grand Old Flag
+123832611679726	Es war ein Edelweiß
+128294445019340	Knights of Honour and Duty
+90432004247558	Once there was a Sovereign Russia
+99345713455611	FORSAKEN: UNREGGCOGNIZABLE (1eggs 1x1x1x1 Chase Theme, Chase)
+72605104055676	FORSAKEN: UNREGGCOGNIZABLE (1eggs 1x1x1x1 Chase Theme, Layer 1)
+99101118119613	FORSAKEN: UNREGGCOGNIZABLE (1eggs 1x1x1x1 Chase Theme, Layer 2)
+114400458839538	FORSAKEN: UNREGGCOGNIZABLE (1eggs 1x1x1x1 Chase Theme, Layer 3)
+106456529490116	Crazy Stories OST: Luminatro Inc
+104881325069357	Crazy Stories OST: On The Verge of Craziness
+102111959761960	Crazy Stories OST: Arrythmia
+121386285978079	Es wollt ein Mädchen früh aufstehen
+80722412387807	Drei Lilien
+87525887484386	British grenadiers march with sound effects
+107008243086830	Funkerlied
+119170643131735	Die Blauen Dragoner
+118959112238178	The British Grenadiers (Trooping the Colour 2024)
+75136547470474	1812 Overture (Guts and Blackpowder, slowed)
+83700687713517	Camping 2 OST: Lobby ⧸ Day (Old version)
+104284764264716	Camping OST: Lobby ⧸ Day (Old version)
+89579749285430	Pigstep (Stereo Mix)
+90770244976719	Battlefield urban combat 2 (Sound effect)
+121160179826526	TFR Super Event： 2nd Russo-European War (Navalny)
+133682687979189	TFR Super Event： Russian Victory 2nd European War (United Russia)
+72584632904284	Roblox Mansion OST: Lobby theme
+86027865640437	Frontal Attack but only the best part (Advance Australia remix)
+76781134693478	Battlefield 4 OST: Pearl Market Loading Music
+105818080785563	Hotel OST: Lobby ⧸ Day (Old version)
+132159873635464	Battleships Awakening (Diep.io orchestral)
+81792839346806	Cars Movie OST: Opening Race [Trimmed]
+73756695568606	Club Penguin Elite Penguin Force OST: Menu Theme
+82241117589538	House of the Rising Sun (Bardcore/Medieval Style)
+76917548255554	He needs medical attention! (Guts and Blackpowder French sound effect)
+133874726545523	Let yourself heal. (Guts and Blackpowder French sound effect)
+87530975971032	I'm bleeding out! (Guts and Blackpowder French sound effect)
+114386517617380	Load the cannon! (Guts and Blackpowder French sound effect)
+75710036565992	Loading canister! (Guts and Blackpowder French sound effect)
+99604187035367	Sir, you're not well! I have some bandages! Let me patch you up! (Guts and Blackpowder French sound effect)
+122425782572128	Sir! You're injured! Let me patch you up! (Guts and Blackpowder French sound effect)
+80341637864646	You should be ready to fight again, let it heal. (Guts and Blackpowder French sound effect)
+134781048545515	Prepare yourselves! (Guts and Blackpowder French sound effect)
+105562459519020	Stand still! I need to patch you up! (Guts and Blackpowder French sound effect)
+121974918838027	This doesn't feel right. Let's gather our defenses! (Guts and Blackpowder French sound effect)
+82199464228501	Stay safe, soldier. (Guts and Blackpowder French sound effect)
+95756920758186	The burning... it hurts. (Guts and Blackpowder French sound effect)
+129143506669904	Help me, Father... (Guts and Blackpowder French sound effect)
+76469061771658	The voices, they're getting louder... (Guts and Blackpowder French sound effect)
+118301334251783	Help! (V2) (Guts and Blackpowder French sound effect)
+125279963179949	I don't feel so well, Father.. (Guts and Blackpowder French sound effect)
+109727452732486	They're coming! (Guts and Blackpowder French sound effect)
+120653209732850	Help! (Guts and Blackpowder French sound effect)
+114478178096676	Wait, we need to reinforce our defenses! (Guts and Blackpowder French sound effect)
+121652041115242	We must protect the high ground. Give us time to prepare! (Guts and Blackpowder French sound effect)
+91185419359350	Shoot it down! (With a sound effect) (Guts and Blackpowder French sound effect)
+123068543478172	Loading grapeshot! (Guts and Blackpowder French sound effect)
+107927213242721	Those fiends did a number on you. Hold still. (Guts and Blackpowder French sound effect)
+109999729861202	Goodbye to a World (Epic Orchestral Version)
+112606764712005	I need medical assistance! (Guts and Blackpowder French sound effect)
+112862228520050	Lantern! (Guts and Blackpowder French sound effect)
+126779028720457	Help me! (Guts and Blackpowder French sound effect)
+129283780499623	Shoot the one with the barrel! (Guts and Blackpowder French sound effect)
+120904181948599	The red-eyes are near! (Guts and Blackpowder French sound effect)
+98376954013770	Sapper! (Guts and Blackpowder French sound effect)
+112732261233228	Red-eye! (Guts and Blackpowder French sound effect)
+72753503294573	Stand aside! (Guts and Blackpowder French sound effect)
+100928082094205	We need a barricade! (Guts and Blackpowder French sound effect)
+110828652412364	They won't let go! (Guts and Blackpowder French sound effect)
+86835823399016	They're coming! Help us! (Guts and Blackpowder French sound effect)
+121906682996693	The cannibals are coming! (Guts and Blackpowder French sound effect)
+124018479014431	The red-eye is near! (Guts and Blackpowder French sound effect)
+134203806671609	I need help repairing! (Guts and Blackpowder French sound effect)
+94766815923247	Gunpowder! (Guts and Blackpowder French sound effect)
+80373036537247	He's a cannibal now! Watch out! (Guts and Blackpowder French sound effect)
+80566324208937	Help us! (Guts and Blackpowder French sound effect)
+122201248994369	Don't ring the bell! Let us prepare! (Guts and Blackpowder French sound effect)
+99569170463440	Charge! (Guts and Blackpowder French sound effect)
+78181936311988	It's all I got, but this should be enough. (Guts and Blackpowder French sound effect)
+72237243046456	Attack! (Guts and Blackpowder French sound effect)
+100570456978475	Be ready to take them down! (Guts and Blackpowder French sound effect)
+88665619063535	Hold still, this may take a bit. (Guts and Blackpowder French sound effect)
+131484657007810	GIVE THEM HELL! (Guts and Blackpowder French sound effect)
+119451890187915	Get them off! (Guts and Blackpowder French sound effect)
+114690414415961	I'm injured! (Guts and Blackpowder French sound effect)
+71457778754394	I see a lamplighter! (Guts and Blackpowder French sound effect)
+115913493557963	Line up, men! (Guts and Blackpowder French sound effect)
+115812001427909	Come here, brother. Let me exorcise the evil within you. (Guts and Blackpowder French sound effect)
+85693828730592	Come here, brother. I must perform a blessing. (Guts and Blackpowder French sound effect)
+112535801925280	Don't go up the lighthouse! Let us prepare! (Guts and Blackpowder French sound effect)
+122443943640351	Prepare the defense! (Guts and Blackpowder French sound effect)
+123119827940628	Place down a structure! (Guts and Blackpowder French sound effect)
+121324736005502	Loading roundshot! (Guts and Blackpowder French sound effect)
+119474824178037	Cannibal! (Guts and Blackpowder French sound effect)
+106389092997100	Don't let them grab you! (Guts and Blackpowder French sound effect)
+87683497501389	Fire! (Guts and Blackpowder French sound effect)
+110051581862443	Get away! (Guts and Blackpowder French sound effect)
+135033984989047	Fall back! (Guts and Blackpowder French sound effect)
+90772483404129	What have they done to you? Put him out of his misery! (Guts and Blackpowder French sound effect)
+124233557730716	Snowballs⧸Снежочка (Caucasian Cossack Folksong)
+94072913390011	Cossack brothers/Братья Казаки
+70746367839019	In the wide Steppe
+115261014587855	Cossacks, the Cossacks (1939)
+72865716226163	The Sacred War (English Kaiserreich AI version)
+79453018132393	VIVE LA FRANCE! (Guts and Blackpowder French sound effect)
+82628967914839	Dusttale I miss you OST: Pancake Pandemonium
+137105537369965	Waltz of Subtlety
+120209797388090	My Country is the best! (DPRK song)
+77516996549240	Without a break (DPRK song)
+85481167766116	Song of the Decisive Battle (DPRK version of Teki wa Ikuman)
+78272596337117	Tiến Về Sài Gòn (Onwards to Saigon)
+101544348539716	It's just a burning memory but much sadder⧸scarier
+96651200971734	Dangerous Southern Beat
+70430350932683	Campanas Cloches de Solesmes (Long bell sound effect)
+103213502788941	Nightfall in Wess
+133880227972942	Aux muih meung Wax (I Love Wa State)
+104379445586498	Réveillez-vous, Picards!
+70843936678369	Quang Trung Đại Phá Quân Thanh
+104434856342904	Goodbye Forever (sad version)
+115256226396153	Programma Vremya intro (Sound effect)
+72338194536486	The Cavalry was passing by (Malorossiyan Liberation Army)
+102339130047628	KingSammelot: Jazzy Juice (Instrumental)
+104995357493987	KingSammelot: Jazzy Juice
+105903087940984	Assassin's Creed Valhalla OST: Out of the North (Intense Version)
+81205894339873	Assassin's Creed Valhalla OST: Return to Norway (Intense Version)
+75093080603909	Assassin's Creed Valhalla OST: Son of Fjord (Intense Version)
+103325692158381	Assassin's Creed Valhalla OST: Sons of the Great North
+131524544445037	Block 13 Song
+119141614845035	Matti Jurva: Njet, Molotoff
+131468739712402	Veteraanin Iltahuuto
+116296560050049	Njet Molotoff (Synthwave Remix)
+119982008125502	TFR Superevent： Russian Empire 2nd European War Victory (Sound effect)
+127002455381544	Together cheerfully to walk (8 Remix, Soviet Children's Choir)
+123267712145595	Friendly Father (DPRK Song/Jeonui Street Inauguration)
+85495274594133	휘파람（Whistle) [DPRK Song]
+136478397930929	Where Are You Dear General？ (DPRK song in synth version)
+112834876676265	Propaganda car in Pyongyang (DPRK sound effect)
+96408655352326	Modern Warships OST: Two Samurai
+112766207462877	TWIDDLEFINGER
+129628427223596	Marshal Mannerheim speaks on his 70th anniversary (1937 sound effect)
+112789821162260	SÄKKIJÄRVEN POLKKA (INSTRUMENTAL)
+102828469580298	Jääkärimarssi
+94103385714136	Silmien Välliin (Finnish War song, Controversial)
+94157360172215	Kevin Macleod: Anxiety
+131122846961222	Kevin MacLeod: Volatile Reaction
+108499565902450	Kevin Macleod: Cool Vibes
+80617731167941	The Execution of the Romanovs (Long sound effect)
+90517922892702	Chollima on the Wing (Unofficially for TFR Lukashenkos Juche USSR, instrumental)
+108192447520777	Chollima On The Wing (Pop Instrumental)
+124819932788377	ULTRAKILL Fan OST: REFLECTIONS OF THE PAST
+121946524496014	Eldankajärven jää
+113653072132722	Ateenalaisten Laulu
+129126078625095	Megaraptor: Njet Molotoff [Metal Version]
+133184793624587	Finnish Army 1941 Liberate Petrozavodsk
+104765936905684	Marseljeesi
+97512428635383	Yhteisrintama (Einheitsfrontlied in Finnish)
+107065351560782	DUSTTALE I MISS YOU OST: Pancake Pandemonium
+71745609369959	TFR Super Event： Eurasian-European War (Sound effect)
+108473545922522	Kalinka (Ivan Larionov's version)
+100767027122163	Over the Hills and Far Away (V2)
+105709475271894	Cerebrawl
+118360650239946	25 Years of the Red Army Jubilee March (1975)
+117343819298638	Dadao Song (Historical Chinese WW2 song)
+96250382358929	Mabuhay Singers: Tayo Na Sa Antipolo
+112265473274179	Renault (Car brand intro sound effect)
+133438796381152	SPECTRUM: F-L-Y
+70488588721865	Block Tales OST: Modern Bizville
+99390289741507	aughmen
+102766130330169	Drop of Water (Alternative name for KingSammelot’s audio)
+131309332550057	DELTARUNE: It’s TV Time!
+85636935224818	DELTARUNE: Black Knife
+123499020817770	DELTARUNE: Ruder Buster
+76639063309599	DELTARUNE: GUARDIAN
+84366721951154	JEFFYS INFINITE IRIDA OST - Shucks (ft. Ricky Index)
+90687777967238	gone (RE-REMASTERED)
+127653975701655	Badenweiler Marsch
+128100402743247	Preussens Gloria (Retro)
+111997387515584	Der _ Marsch (Piano)
+103636004917549	Alte Kameraden (Retro)
+95344017939821	_ Marsch [Indiana Jones version]
+94632742769959	Philippine National Anthem
+78779954606542	uk_Idle_001
+79056757238184	uk_Idle_002
+85723711430440	fi_retreat_001
+79079414619702	fi_retreat_002
+85128645160011	fi_retreat_003
+96624813403585	sp_Idle_001
+103780364851643	sp_Idle_002
+100469058846920	de_Idle_001
+102451548988988	de_Idle_002
+86318676569901	de_Idle_003
+99394971977150	Ceddin Deden (Senfonik Versiyon)
+72229466869366	Red Alert 3 OST: Soviet March [Metal Cover]
+121428979167137	Walla Zaman Ya Selahy (V2)
+81456179097947	"VOC" (Dutch East India Company Song)
+139732195769295	Jabba the Griffin (Sound effect)
+115626957072204	PvZ2 OST: Big Wave (0.667)
+122898724486055	DELTARUNE OST: Dark Sanctuary
+123279508328286	DELTARUNE OST: BURNING EYES
+92202062382726	DELTARUNE OST: Old wooden rafters
+117162787022730	DELTARUNE OST: Neverending Night
+101749751226847	DELTARUNE OST: Hammer of Justice
+104115254616267	Cars OST: Dinoco
+88732036304782	DELTARUNE OST: Welcome to the Green Room
+125940041711513	DELTARUNE OST: TV WORLD
+112610339554375	DELTARUNE OST: GLACEIR
+92885603020056	DELTARUNE OST: Vapor Buster
+132810735084593	RHS Legacy OST: Back to School (Morning 1)
+128616474827210	RHS Legacy OST: Kick Off Your Shoes (Evening 1)
+126119794441186	RHS Legacy OST: Feelin' Fancy (Morning 3)
+139010148955725	RHS Legacy OST: Cruise the Town (Evening 4)
+77226671127731	Nirvana: poop pee poop pee
+82713115934670	Paragon: Infiltration
+132622771018098	Panzerlied (Retro version)
+103686624226979	Legio Aeterna Victrix
+88339000622342	weird orchestra thing
+129720604280218	Samuel Petersons brutal bite interpretation
+98609907248575	Suspenseful Silence
+89000619379182	Segway Guy Screaming (Happy Wheels sound effect)
+77953499989381	When Johnny Comes Marching Home (Kaiserreich 0.8)
+118192779072246	Fortunate son but it's a medieval cover
+89857257842695	İstiklâl Marşı
+89759149309718	The Bayonets Waved (Instrumental)
+112098906750921	El Geal El Saed (Set pitch to 0.667 for normalcy)
+95785699490859	Muistoja Pohjolasta
+75308589490557	Njet Molotoff (MIDI Impossible Edition)
+114133434395141	Njet Molotoff (Instrumental)
+91505242133604	Uraliin (Instrumental)
+92937859003714	Maamme laulu/Porilaisten marssi/Jääkärimarssi
+135033881939531	Maantie on kova kävellä
+98847183714980	Das Deutschlandlied (Rare instrumental)
+133422932462406	USSR Hell March
+140683971986292	Greet Us, Beautiful Finland
+86863183371188	Kalinka sung by Nikitin (1948)
+111372995505441	Argentine Soldiers interrupt live radio broadcast in the Falkland Islands (Sound effect)
+87093102653095	Don't Advance, Night of Pyongyang
+130096326157077	Handog (Sung by Cardinal Tagle)
+92682648330859	fr_Idle_001
+74040822466344	fr_Idle_002
+101020613570225	fr_Idle_003
+80811837370690	fr_Idle_004
+87251268264234	fr_Idle_005
+84935291788891	dk_Idle_001
+109810405673361	it_Idle_001
+105917133598406	it_Idle_002
+89788154045919	it_Idle_003
+92766745568564	it_Idle_004
+100804109306873	it_Idle_005
+103747612610101	it_Idle_006
+87778472876588	it_Idle_007
+99462986531821	it_Idle_008
+138403087268356	it_Idle_009
+130619435811672	it_Idle_010
+95110409038789	MDK: GEOMETRY DASH
+124611288420756	Kummeli: Deutschland, Deutschland
+111329354187460	fi_retreat_004
+105201203368264	fi_retreat_005
+101800461892533	fi_retreat_006
+134373239820154	fi_retreat_007
+114115875581290	fi_retreat_008
+90758844584374	fi_retreat_009
+105425685999585	fi_retreat_010
+128210843453643	fi_positive_001
+97538500320569	fi_positive_002
+110774785222742	fi_positive_003
+76125679737199	fi_positive_004
+135837345253118	ru_Idle_001
+94449023014602	no_Idle_001
+77812086780843	no_Idle_002
+89240455348262	jp_Idle_001
+130905088219793	jp_Idle_002
+101913983218760	jp_Idle_003
+106331369227816	jp_Idle_004
+92497573660794	jp_Idle_007
+138061871163787	jp_Idle_008
+92057215190800	jp_Idle_009
+88263440004095	jp_Idle_010
+108477278969450	jp_Idle_011
+87637914418367	jp_Idle_012
+71891113485799	jp_Idle_013
+110211081087715	jp_Idle_014
+127583218606518	jp_Idle_015
+76280590715005	jp_Idle_016
+87024939986155	jp_Idle_017
+81815739785606	jp_Idle_018
+139183015466103	jp_Idle_019
+87757498973227	jp_Idle_020
+136939018131218	jp_Idle_021
+75903585491874	jp_Idle_022
+138133022371856	jp_Idle_023
+118766282660181	jp_Idle_024
+104399802696605	jp_Idle_025
+120195967397812	jp_Idle_026
+81575701724358	jp_Idle_027
+84325337465800	DELTARUNE OST: Raise Up Your Bat
+113380143620685	Squid Game Season 3 Ending Theme (Piano)
+71463677332644	PRESSURE GAME OST: Go Fish
+73670321503622	PRESSURE GAME OST: Wasteshredder
+97743996644793	PRESSURE GAME OST: Sewer Creature
+134761487047168	TFR Superevent: New Normal (Sound effect)
+92318141322524	I Have One Tank in Bosnia
+121958086403053	Korea Does What it's Determined to Do (조선은 결심하면 한다)
+130143177035932	Arirang Nation
+137449334924072	Ode of the Qin (秦颂)
+99890414641015	Night Raid
+119375528045181	Westerwaldlied (8-bit)
+84773925169454	Alte Kameraden (Rare Instrumental)
+77515086691537	Die Grenzwacht hielt im Osten
+132608086928452	Matrosen von Kronstadt (Rare Version)
+128619080448412	All Hail Oceania!
+139060596950609	One State Anthem (Red Flood)
+105056352001257	Fall of Ganzir [SCP-5000]
+102753249382157	Oversimplified sings All Star with instrumental (Sound effect)
+125097863642224	Oversimplified Napoleonic wars funniest moments (Sound effect)
+73340590667288	Teufelslied (8 bit)
+76014092257281	Kaiju Arisen Godzilla Minus One atomic breath sound effect
+85914180028151	HOI4 Second American Revolution super event (Sound effect)
+100713107966730	Plants vs. Zombies 2 OST: Final Wave (Modern Day)
+106004676797482	Lava Chicken (Minecraft 1.21.7 Music Disc)
+86502879910998	Song of National Revolution (國民革命歌)
+100703593260666	Ein Landsknecht bin ich von Natur
+99994434204669	Wo Alle Straßen Enden (Ayden George's Synth Cover)
+117576700838654	Die Toten Erwachen
+135764002290872	Welcome O Destined Battle
+123021551349811	Land of the Two Rivers (Pitch to 0.8 for normalcy)
+84248338376317	Oh, Our Homeland, Intended For Glory
+103564358824004	And How Does That Make You Feel？
+115194931910690	Welcome To The Crew, Idiot!
+118035498425396	May I Take Your Order
+101907508212835	Teufelslied (Chilean Army)
+75783442336455	Burgundian Lullaby (TNO Kraut Cover)
+107679791855278	Freikorps shoots red communist soldiers (Sound effect)
+78450540325590	Washing machine done sound effect
+73204088932184	Song about Motherland (Песня о Родине)
+123516856763094	F-777: Space Battle
+115555885507166	Boney M. Rasputin (Synthwave)
+77099515493777	Plants vs. Zombies 2 OST: Mid Wave B (Modern Day)
+133799425490595	OverSimplified Communist Meme
+134941333117373	Contribute to China (盡力中華)
+133078813089640	Walk the way of life (漫步人生路)
+124308160716594	USSR, DPR, LPR (СССР, ДНР, ЛНР) [Controversial]
+116125819434594	Long Live Our State (1978 October Revolution Parade)
+126672925300609	Banzai (Russo-Japanese War)
+100531066367477	Swords of Iraq (V3)
+133774939106344	Hei, Hulinaa!
+100442328073420	Undertale patience OST: The power of courage (El poder del coraje)
+115653714293214	Roblox High School Classic OST ：Back Row Of School (Fresh Air)
+78382041676808	Roblox High School Classic OST: Zzz (Overnight 1)
+140480909733791	Roblox High School Classic OST: Lets Explore the Map! (Evening 3)
+133887754583444	Im actually average height for the time! (Oversimplified sound effect)
+75536253426064	USSR 1977 Parade Troops March (set pitch to 0.667)
+102773107528589	Bravely, Comrades, Let's March! (1977 October Revolution)
+129538682713553	Random jazz tune song from 1979 Soviet Parade
+96543642938131	Vive Louis XVI
+91173226318392	Grand Dieu Sauve le Roi
+88210400351200	La Carmagnole
+99642197952622	Rule Britannia (Majestic Version)
+116508424642336	Delam Dewana Bood
+113081908433334	NZIRA DZEMASOJA
+111446380075730	Maruza Imi
+79557513575243	Ropa ReZimbabwe
+102660877898158	Jerkins Mandaza: Taive Gumi nevaviri
+136062090961532	LMG Choir: Vana Vakatiza
+124935222759303	It Has To Be This Way
+107717698954111	Ay Carmela! (British International Brigade variant)
+104804993776808	Assess Solar Compatibility For Free (Sound effect)
+80141736931286	The Mackenzie–Papineau Brigade
+75561711642067	Vorwärts, Internationale Brigade
+138715562645684	Getreu der Partei
+92591727224083	Interwar German Police vs. Communists (Babylon Berlin sound effect)
+137485733096545	國家 (The Country)
+124978719663848	The motherland will not forget
+81031748961504	The Hiking Song
+109440934275710	We've Got Hostiles but you're the last survivors of your platoon fighting for your life
+87407890583764	Shia Rave 1
+139912543067561	Shia Rave 5
+121340190626823	Rose of Starcross Demo OST: Violet Stars
+99682364441631	Prent Rodgers: At The Terminus of the Blue (Reality Engine Theme)
+88115364985941	Family Guy Peter Hehe Song
+128581319266502	Locknar: The 80's Called Back
+80176017670379	Europa is Dead 6
+135789242805429	Merry Go Round of Life (Old Piano)
+106850013378649	Ça Ira!
+133805939344847	Revolutionary march (Alternate)
+81576714664704	Victoria 2 OST: Handel This
+80558153150813	Victoria 2 OST: Johans Waltz
+74936970826654	Asgore Runs Over Dess (Deltarune)
+104750829824828	Ozzy Osbourne: Crazy Train
+125982939769989	Ozzy Osbourne: Mama, I’m Coming Home
+139220249828642	Kasane Teto: Teto territory
+133261835941132	Heavy Metal Mater: Dad Gum
+97158338049731	LobotomyCorporation OST: Second Warning
+93545499859589	Hatsune Miku: Triple Baka
+109639171782608	BLACK SABBATH: War Pigs (Set pitch to 0.8 for normalcy)
+12152761107	L Strikers Again (HOI4)
+12152748678	The Red Army (HOI4)
+12152768472	The Might of the Soviet Union (HOI4)
+80586707372998	Partisans Song (Soviet Version)
+97576265749563	Боят Настана (The Battle Begins/Instrumental)
+102723131763027	The Battle Has Begun! (Боят настана!)
+82921826773286	We were fleeing from Crimea
+85849116031009	Debout Les Gars
+116638663462483	Das Lied der Deutschen (1930 rare version)
+83861696048716	Deutschlandlied (Fall of Berlin 1945)
+95775944430236	When They Drop The Atomic Bomb
+130834942858939	shia rave 2
+109140467340838	shia rave 3
+103577073604331	shia rave 4
+129461539819657	Crazy Train
+105647269073113	Barry Song
+120302696941675	You Are My Friend (Half-Life Otis song)
+125861656428369	Pew Pew (Half-Life Weapons Song)
+85527782532620	The Caretaker: Libets Delay (Slowed+Reverb)
+112603091552035	PRESSURE GAME OST: Always Bet On Purple
+79574021016140	PRESSURE GAME OST: I Dream of Dreaming
+90585511190469	PRESSURE GAME OST: I Dream of Electric Sheep
+77491113805894	PRESSURE GAME OST: The Part Of The Game Where We Throw Everything At You
+100876966523944	WW2 Strategy & Tactics OST: Menu Theme
+81322512940198	WW2 Strategy and Tactics 2 OST： Axis 3 Theme
+119990626822821	WW2 Strategy and Tactics 2 OST： USSR 4 Theme
+85993116530460	WW2 Sandbox Strategy & Tactics OST: Battle Theme
+118452769012440	Last Wehrmacht Report (1945 sound effect)
+92640355388361	Street Fighter Peter vs Mr. Washee Washee (Sound effect)
+116523345970371	Lord have mercy, we must stay focused brothers (Sound effect)
+79452752994108	Peter Griffin Dancing to Axel F (loop sound )
+89158234244376	Brother Freeman
+75993687017309	German radio announcement of the Defeat in Stalingrad
+132195491987892	Freeman You Fool!
+85599502610772	Freeze Freeman Freeze!
+105935824184228	GbossIsBack's Song
+102464507769420	Unser liebe Fraue
+82853616889387	Sergeant Major
+91743787412515	Southern Transitional Council March： انا جنوبي (I'm Southern)
+135842677949279	Boeing 747 old pull up alarm (Sound effect)
+93986539739332	No Future: 147 Täg (Swiss Soldiers play some music on their last day of service)
+87872415952077	General Guisan Marsch
+70799498927452	SCP Secret Laboratory OST: The Final Flash of Existence
+132048288675649	The Insurgencys End (Chaos Insurgency Combat Theme) [SCP-5000]
+134799765259800	Suppress, Cleanse, Purge (SCP Foundation Theme) [SCP-5000]
+135770199530370	R U Ready 4 Ze New World Order? (Fixed Instrumental)
+126611889524822	Locknar: The 80s Called Back
+132452016162587	Auld Lang Syne (Handover Of Hong Kong Version)
+83505246928221	The Bayonets Waved
+110272517346669	Deutschland über alles (Very rare 1912 version)
+106207416846775	Ode to Joy (Remix)
+137452274869242	Cars The Video Game OST: One More Chicken
+138113045673704	Cars The Video Game OST: Here Comes Sheriff
+95158492948704	The End of the Epopee (Конецъ былины)
+82525969946189	Wenn alle untreu werden (3 Strophen)
+110076559624341	Wenn alle untreu werden (Rare organ version)
+123665527263766	Die Toten Erwachen
+100949835931608	Heckerlied
+129779794556327	Heino: Wenn alle untreu werden
+82580725730589	Kurt Audio Collage
+79471092836706	Играле се делије
+119570944414444	Anthem of the Empire of Brazil
+107948629973690	The S Revolt (Ayden George, TNO)
+125218416743330	nicos nextbots ost: shop
+77148224788783	Horse head fiddle player Ts Galbadrakh
+76536644719922	Cities Skylines OST: Pernu Apparel (set pitch to 0.667 for normalcy)
+105347994645441	Cities Skylines OST: Itsy Bitsy Critter (0.667)
+102166407572944	Мен, тыва мен (National Anthem of Tuva)
+121717358588630	Ondar: Tuva Groove (Hani Remix)
+99202099073593	Dorug Daiym
+112309628125175	Аа-шуу-декей-оо (Aa-shuu-dekei-oo)
+129161959900720	Selene Delgado... (Channel 5 sound effect)
+122328925604428	Do you hear the people sing (試問誰還未發聲)
+91752129839296	Farewell Of Slavankia (Remix)
+95221032486747	Enjoykin: Дорогие Юные Друзья
+127758484804894	1812 Overture (Melodica)
+82491208083603	RussBand Peddlers Коробейники
+98966537086685	Felix: Gorebox
+138002976077713	GoreBox V16 OST: Mirror Match [Hard Mode Mix]
+130512216799183	Lchavasse: Bossfight
+120481981236368	Rick Astley: Together Forever (Instrumental)
+130242786069161	Rick Astley: Together Forever (Casio CA-100 Demo)
+89987957718280	Native Mongolia
+90308441414287	I told you to go to the daycare. (Sound effect)
+115273903778870	Car-mart, This It Go Frozen. (Sound effect)
+111318874059844	Music To Become A Restful Cube To (7 min limit)
+136541357796371	Song for Denise (Maxi Version) but its actually good
+79140910982488	Whatsapp Dance
+105231623540144	Danimal Cannon: Agrobacter
+121705547038993	VOID STAR
+138780974537599	Haus in Neu Berlin (Instrumental)
+132377578294283	Forsaken OST: CORRUPTED REFLECTION
+79718038991195	Fools Village OST: Деревня Дураков. Главная тема (Main Theme)
+108616754312449	Gorebox OST: Verse Curse Theme (set pitch to 0.667 for normalcy)
+73213069683363	Nirvana: Season In The Sun
+85937028035732	Cars OST： 4m9 Piston Cups
+127207168518775	Forsaken UST: PARTY (SUBJECT_0 CHASE THEME)
+121305129553277	Bella Ciao (V2)
+103642187391581	Mater and the ghost-light (part 1)
+135106013702836	Mater and the ghost-light (part 2)
+111420474124769	John Goodman (Sound effect)
+89699795614860	Joo Won: Fly Me to the Moon
+95400390139088	Cacola: The Angel (Part I, 0.667)
+84789197628943	Cacola: The Angel (Part II, 0.8)
+139047880202942	Cacola: The Angel (Part III, 0.5)
+129936240701079	Cacola: The Angel (Part IV, 0.667)
+74491321644849	Cacola: The Angel (Part V, 0.363)
+70674578780679	Arabic Drums
+75634896338176	W moim ogródecku (In my garden)
+115944445007914	Turbo Transmission (Somewhat of a remix)
+120322082322829	Ойся, Ты Ойся
+70451228916474	Song of the Orenburg Cossacks
+112713580290019	Ayden George (TNO): Buryat Lullaby
+114004801985816	Timur (Epic Music)
+101612146785568	Ein Landsknecht bin ich von Natur
+104664819459621	Alte Kameraden (Rare)
+96923132702463	Дчинрин Дун
+107068793037014	Under the Green Rakita (Под Ракитою Зелёной)
+126112766540418	March of the Semenov Regiment (Марш Семёновского Полка)
+86412463862290	Combat song (Песня боевая)
+119375459309641	In the Garden or in the Vegetable Garden (Во Саду ли, В Огороде)
+94867586388423	On the Hills of Manchuria (На Сопках Маньчжурии) [V3]
+106992787607906	Black Hundreds (Черносотенцы) [Under review, may have to wait]
+89856300886864	United Nations on The March (Multi-language)
+124587851459344	Strategy and Tactics 2 OST： USSR Theme 1
+137976365215464	Strategy and Tactics 2 OST： Axis Theme 1
+77400842824473	Strategy and Tactics 2 OST： Axis Theme 2
+84510496637508	Strategy and Tactics 2 OST： Axis Theme 4
+120771761330448	Strategy and Tactics 2 OST： Allies Theme 2
+70379605871837	Strategy and Tactics 2 OST： Allies Theme 3
+104925943738343	Strategy and Tactics 2 OST： Allies Theme 4
+74452643795375	Strategy and Tactics 2 OST： Asian Allies Theme 1
+79959983779613	Strategy and Tactics 2 OST： Asian Allies Theme 2
+88367948970484	Strategy and Tactics 2 OST： Imperial Japan Theme 2
+71287056833026	Oj, Ružice Rumena
+78334608602377	Es war ein Edelweiß
+100943738770948	We trot, we trot into the red tournament
+118489386465255	La victoire est a nous (You are the Old Guard in the battle of Waterloo)
+110128605935374	Marat Plutony: Dombra (The History of the Khanate of Kazan)
+105180074785488	Madness Combat 8 Soundtrack OST: API Main Theme
+88750030065266	Le bourgeois gentilhomme, LWV 43： Ouverture
+88537926975115	project0
+120246675959692	THX Tex (Sound effect)
+92178503058911	THX Tex (Extended) (Sound effect)
+102489266680343	Cicha & Pałyga: Kirfeklere
+108237449944934	A Cars Toon DVD Menu Music
+74029860108292	A Cars Toon OST: Tokyo Mater End Song
+130378989738406	A Cars Toon OST: This is Tokyo where we pump that gas
+78534000465429	A Cars Toon OST: This is Tokyo where we pump that gas (Short version)
+120398351769850	A Cars Toon OST： Maters Tall Tales Theme (Instrumental)
+77854530882792	Kasane Teto: 大东北我的家乡
+127471685076491	Luigi Cherubini: Les Deux Journées, Ouverture (Set pitch to 0.8 for normalcy)
+92688841695482	Harmonica Beatboxing
+93925418609851	Ey, Reqîb!
+71910284118583	lukrembo x cloudscape: dreaming after work
+138166032640671	Last Speech of Salvador Allende (11 Sept 1973)
+91316243892727	500 something
+107743963633552	city_siren_loop1 (Half-Life 2 Beta)
+90186847566393	city_siren_loop2 (Half-Life 2 Beta)
+113022645920162	c17 pa1 (Half-Life 2 Beta)
+106727938795203	city_amb (Half-Life 2 Beta)
+78311288499390	Hit3 (Half-Life 2 Beta)
+106981078666537	Hit4 (Half-Life 2 Beta)
+126534107190048	marching (Half-Life 2 Beta)
+89212885513356	city_skypass1 (Half-Life 2 Beta)
+84204445653628	score4 (Half-Life 2 Beta)
+125404510778674	skylift_move (Half-Life 2 Beta)
+82480253270002	string1 (Half-Life 2 Beta)
+73713935639293	speech1 (Half-Life 2 Beta)
+127626602313160	speech2 (Half-Life 2 Beta)
+134539792515951	speech4 (Half-Life 2 Beta)
+80736149528294	speech5 (Half-Life 2 Beta)
+84992344975495	speech7 (Half-Life 2 Beta)
+90708537535651	thunder1 (Half-Life 2 Beta)
+108441939982180	thunder2 (Half-Life 2 Beta)
+74226222289910	surface_rain (Half-Life 2 Beta)
+129068059298652	tone_warehouse (Half-Life 2 Beta)
+72534221292186	Trans7 (Half-Life 2 Beta)
+121214380444735	word1 (Half-Life 2 Beta)
+115054979246534	war1 (Half-Life 2 Beta)
+134066613290783	war2 (Half-Life 2 Beta)
+127741480584465	theme1_loop (Half-Life 2 Beta)
+100492836995290	Theme3 (Half-Life 2 Beta)
+131131518978083	Office2LP (Half-Life 2 Beta)
+86621277711856	Generator1LP (Half-Life 2 Beta)
+132017720583641	drone2 (Half-Life 2 Beta)
+105495217353429	borealis_radio (Half-Life 2 Beta)
+132990095655164	wind2 (Half-Life 2 Beta)
+128023195226612	wind4 (Half-Life 2 Beta)
+114166656131420	Venceremos (Chile)
+122847752021068	Song to the Party (Chile)
+121734413873911	Forsaken OST: CREATION OF HATRED
+74923098297240	Forsaken OST:1x1x1x1 Milestone Terror Radius Theme
+84614983013408	Forsaken OST: 1x1x1x1 New Terror Radius Theme
+97643706148117	Forsaken OST: John Doe Terror Radius Theme
+101827616189396	Forsaken OST: MY COOL BLUU TUNE
+93152382232474	Forsaken OST: DEBITO DI SONNO
+98615123629177	Forsaken OST: READY OR NOT
+103367098642508	Forsaken OST: Noli Chase Theme (Old)
+127658610960963	Forsaken OST: BRUTAL ENIGMA
+71691433392469	DELTARUNE OST: The Second Sanctuary
+133365836965060	DELTARUNE OST: The Third Sanctuary
+96432842236815	Cars OST: McQueen’s Escape (Lost score)
+92983339881316	Alte Kameraden (Andre Rieu 2009)
+71971755912881	Groove Ride
+98334283439134	Roblox Shell Shock OST: Final Wave
+74018995398709	Roblox Shell Shock OST: Get ready America!
+82884494797184	Roblox Shell Shock OST: Get ready Austria!
+125786682275688	Roblox Shell Shock OST: Get ready Britain!
+97257964005491	Roblox Shell Shock OST: Get ready France!
+75592848688435	Roblox Shell Shock OST: Get ready Germany!
+86070615339114	Roblox Shell Shock OST: Get ready Italy!
+137125649572871	DOORS OST: THE GREAT OUTDOORS GARDEN CHASE THEME
+106252276242082	Hebrew Stewie (Family Guy sound effect)
+124155805767101	Was ist des Deutschen Vaterland (Rare 2)
+75375503838631	Ich bin Soldat (Retro version)
+99784909110246	Preußens gloria with vocals
+125726848449999	Revolutionary March (1976)
+138090770234074	G.T.O. (Red Army Potpourri)
+88512568209381	TNO OST: Our Flag was still there
+105004410874150	Heaven Pierce Her: ORDER (HESPERUS Cover)
+139378527922263	Song of the Light Infantry but you're a colonizer that stayed loyal to the Crown
+113311350531511	Vera Lynn: We'll Meet Again (With Choir, Karaoke)
+133561914798294	Come and See OST: The Sacred War
+73313475080112	Come and See OST: Oleg Yanchenko
+78904083106590	Then who makes horses? (Oversimplified sound effect)
+93208477699326	Kaiserjägermarsch
+129352574431344	In einem Polenstädtchen
+134252109749297	Was Ist Des Deutschen Vaterland (V2)
+76707804858338	Was ist des Deutschen Vaterland (1916 rare version)
+73358683277649	The Freedom Corps
+108006030228799	Ich Bin Soldat (Rare Version)
+127703242303102	Red Army
+118072898175886	Joker Kitchen: Crazy Hamburger
+87636376103744	This is Tokyo Where we Pump that Gas (Instrumental)
+128186979083157	TFR OST： War, What Is It Good For？(Instrumental)
+87228107320665	Dies Irae (No Choir)
+86254084280148	Ich bin Soldat (Rare version 2)
+118755388883766	Ich bin Soldat (Sing with Karl)
+119225450872482	S MARSCH VID NARVA (Suuri Sinfoniaorkesteri v. 1929)
+98563227002235	Nylands och Tavastehus (The March of Narva)
+95652785575618	Eternal Father Strong to Save
+126559004976496	Komeini is the leader
+133193827576935	Khomeini Ey Emam
+87616792347930	Fate of Petoria (TNO x Family Guy superevent sound effect)
+104680825992205	I Want That Thing (OverSimplified sound effect)
+72742558741857	FNAF 3 OST: Bonnie's Lullaby
+134323947933335	PLEAD: Last Man Standing
+94257717433663	Assassin's Creed Valhalla OST: Clouds Over Northumbria (Slowed + Reverb)
+127516638521348	Nirvana: Dive (Live 10/31/1993)
+77664949223678	Ave Maria (Best of Schubert version)
+105269589625587	Innovation Inc. Thermal Power Plant OST: Our Malignancy (Zombie Credits)
+134411401635469	Teufelslied (Slow instrumental)
+130356734318399	Nirvana: Radio Friendly Unit Shifter (Live performance)
+131631748166654	Her biji Filastin
+72280315084204	Sacred Banner (with Throat Singing)
+92378883235177	Rufst du mein Vaterland?
+90524184721654	Vexxs PVZ Roleplay OST: Herbage Hustle
+94669111577217	Vexxs PVZ Roleplay OST: Nocturnal Sway
+126949200079678	Fallout London OST: We'll Meet Again
+72451464819791	Home: We're Finally Landing
+129011849235073	Haus Abendrot (Ayden George's Remix)
+93006801278880	Håkon Den Gode
+78854195868496	Ved Stanford Brua
+124926018342848	SMG Live Orchestra Recording: Gusty Garden Galaxy
+92007451981653	When the soldier
+115714687206156	Die Gedanken sind frei
+132536461016700	All Star cover in Classical Latin (Bardcore)
+129657930828560	Papers, Please Theme but Arstotzka is corrupted
+128999136164635	Squid Game OST: No Way Back (Piano Version)
+125586522626224	bloodletting
+136734816103516	André Rieu: We'll Meet Again
+128922520189098	DELTARUNE OST: Castle Funk
+116270205899598	Jerry From Rick and Morthy Spotted (Sound effect)
+80971039477831	Nirvana: Something in the Way (1992 Osaka, Japan)
+83423620473886	Crazy guy smashes window while screaming bloody murder (Sound effect)
+126492822331379	TFR OST： Real American
+101518596650045	TFR OST： Synthesization
+82673095015579	TFR OST： Isolation
+98529107983117	TFR OST： Hell March
+128683047967413	TFR OST： The Flag Still Waving
+126263058800066	TFR OST： Brain Stew (The Fire Rises Remix)
+119333203131966	TFR OST： Chained Reaktion
+105321934050467	TFR OST： A Crimewave is Coming
+135098786496580	TFR OST： Desepoir
+76157677737970	Anthem of the Kingdom of Yugoslavia
+72999087756197	TFR OST： Red Army, Red Marshal
+131098419594376	Russian Empire 2nd European War Victory (TFR superevent sound effect)
+115666223077718	C&C Generals Zero Hour OST: Search And Destroy (USA)
+89261710748014	C&C Generals Zero Hour OST: Fight For Peace (USA)
+80967215112972	Red Sun in the Sky [Russian Hardbass Edition]
+119431018917275	C&C Generals Zero Hour OST: Red Army Rising (China)
+85688250712087	C&C Generals Zero Hour OST: Runaway Train (China)
+121856812058271	C&C Generals Zero Hour OST: The Dragon Awakes (China)
+76576015388366	Republic of China Flag Anthem (Nationalist Government Version)
+96659140957637	Tuntematon sotilas Traileri (1955 sound effect)
+137695346566159	Unknown Soldier 1955： Ending sequence (Sound effect)
+91021177538187	bee.
+129715879260643	Welcome to Radiator Springs (Mater Song)
+87633365700172	Necromancy
+126688473178248	Heavy Metal Mater: Dadgum
+85256681292749	Plants vs. Zombies 2 OST: Final Wave (Ancient Egypt)
+98973534815092	Falcons, grey Birds (Sokolovi, sivi tići)
+138489704804835	廣西軍軍歌 (Guangxi Army Song)
+118357009321469	1959 West Russian War (English Pathé TNO alternate history news sound effect)
+134648002348090	Your Martyrdom Che (Guevara)
+108570479323312	Ave Christus (Sound effect)
+109636475906134	Running From The Internet
+97333434077944	Verify your clock But it's Upbeat
+93452331026083	Ayden George: Syndie Swing
+132249680576558	Ayden George: To Bomb..
+89854422338759	Roblox Shell Shock OST: Pre-wave 3
+114791789825520	Roblox Shell Shock OST: Pre-wave 4
+81938058318227	Roblox Shell Shock OST: Pre-wave 5
+76907478608260	Roblox Shell Shock OST: Pre-wave 6
+139286911416839	Roblox Shell Shock OST: Wave 3 (V1)
+76263629853904	Roblox Shell Shock OST: Wave 4 (V2)
+72819017611850	Roblox Shell Shock OST: Wave 5
+136705335383684	Nirvana: On a plain (LIVE, Roskilde Festival, Denmark 1992)
+78500824071606	I Just Threw Out The Love Of My Dreams (Pinkerton Recording Recreation)
+134154146035596	Beat it Instrumental (Left Ear) and Lagtrain (Right Ear) combined
+137891953308415	Heart Shaped Box in drop A#
+78587275685794	KCK Mixes: Shut!
+139275312460209	Gurbanguly Berdimuhamedow: Sportly Türkmenistan
+74778900105238	Radetzky Marsch (With vocals)
+79401650321522	Njet Molotoff (German Perkele Polka Version)
+88767388919210	Wo alle Straßen enden (Ayden George, HOI4 mod Collapsing World)
+95712877825204	Ursula
+112691451627594	March of Conquerors (Instrumental)
+135139167112086	Welcome, O Battle of Fate (Instrumental)
+71026056215108	Arabian Eagle (Instrumental)
+133635997314675	The Army is a Wall for the Homeland (Instrumental)
+120125261379356	The Army is a Wall for the Homeland
+124505536100737	Saya Anak Malaysia (2020)
+120887715241650	I Drive The Speed Limit Cause There's Dogs In The Car
+86295585549999	Nirvana: On A Plain (Live in Dallas, Texas, 1991)
+101380259962295	Nirvana: On A Plain Nevermind (Rehearsal)
+122428531257231	itft voting screen music
+136392422921529	Shia Rave 8
+71590928094316	Shia Rave 9
+121871036291806	Shia Rave 10 (Set pitch to 0.8 for normalcy)
+119303619663709	Shia Rave 11
+131068318090318	Shia Rave 12
+139182711205322	Chamberlain: Peace In Our Time Speech (Sound effect)
+73346525060007	Chamberlain: War With Germany Speech (Sound effect)
+105832935171822	Nancy Jacobs & Her Sisters: Mielieland
+100330346875688	The Yellow Rose of Texas
+116717214006340	The Yellow Rose Of Texas (German)
+101657990892072	Frei Weg
+125588580861007	The Land
+106667112172584	Reconnaissance aircraft sound effect (Come and See)
+132573507196182	Come and See OST: Mozart's Lacrymosa (slowed)
+109928034002104	Georgian dictator said you should shoot and shoot
+103991452724643	Inky Boots
+82738595576470	tv room: Say It Back
+103525260133488	Baldi Basics OST: Dancin' Time (with vocals)
+110673998765764	Baldi Basics OST: Dancin' Time
+92445781308227	Miro Semberac: Puce puska na sred Semberije
+133761198436914	Lepi Mica: Hercegovino nasac
+129818048110095	Civil Defense Emergency Sirens
+125870744496949	The angry birds theme but it’s low quality
+99181085899218	MAMA RUSSIA: The Rule of Krupskaya Nadia (Instrumental)
+86996480598900	MAMA RUSSIA: Russian Revolution (Instrumental)
+70866398241120	MAMA RUSSIA: Вставай, товарищ (Instrumental)
+120178238085140	MAMA RUSSIA: Распутин (Instrumental)
+112542569440102	Anthem of the Brotherhood of Cain (TNO)
+90053224136096	Mistfulplays: untitled (Slowed)
+94412682958056	EAS NUW (Sound effect)
+96376602872735	Angry Birds Epic OST: Moar Boars!
+101664888360389	East vs West Soundtrack OST: Defcon 2
+134523476399326	Hearts Of Iron 4 OST: Battle Of Wuhan
+105656474240382	Hej, sokoły! (Kasane Teto Cover)
+89148199418184	Moscow Nights (Radio Moscow World Service)
+87892404894236	Aiobahn +81 feat. ななひら & P丸様: 天天天国地獄国
+129970438722305	Blinding Lights (Arabic, Eurobeat Remix)
+70969814163448	Wazir Quotes (Stronghold Crusader sound effect)
+127636238607387	Blksmiith: SR20DET
+77639565962968	Exodia: rayquaza ex
+120529191238425	Hellion
+83646298073718	Defiliermarsch
+111034812706728	Benny Hill Theme
+102002100646067	US Marines Hymn
+72793827769652	The British Grenadiers (Instrumental)
+89001426943944	Es klappert der Huf am Stege
+122705053003113	Pump Action: Maybe It’s You
+118254228880093	Isolation Waltz: Bryan Teoh
+98711701230144	Stealing Food
+108064948973703	Rome Total War OST: Journey to Rome Part II
+130996017551923	RobTop: Random Loop 003
+84664039439449	Jalur Gemilang (Stripes of Glory)
+84602666719233	How should I address you？
+126959244279242	Red Sun In The Sky (Eurobeat Remix)
+100134267741960	Shia Rave 6
+74313750271281	Shia Rave 7
+102984263917219	Animatic Battle OST: Dizzy and Done
+89510211423412	Wir Sind Des Geyers Schwarzer Haufen (Slowed/Reverbed)
+77040352332410	東莞 (Dong Guan)
+95711484073474	Pumpgun
+88330248681200	Unga bunga (Family guy sound effect)
+116443380349114	The Irish Brigade: My Little Armalite
+126707201528763	Billionaire Buffet (ft. Kasane Teto)
+124587594003667	Bung Karno Djaya
+124488217782218	Hayalim Almonim
+102063162522029	Iloilo City Hymn
+85654798154308	I hate these classes (1913)
+122962962884977	Madness Project Nexus OST： Chorus of the Damned (Cheshyre)
+102944721549783	Kirby Super Star OST: White Wing Dynablade
+127612450231624	Bread and Tomato (Arabic)
+118019630757530	Buông đôi tay nhau ra phiên bản thính phòng
+126452039095343	Anri: I can't stop the Loneliness (Teto Cover)
+128437908875204	Danimal Cannon: Boss Badass Theme
+137887413191015	Kommisar: Last Tile (海底撈月)
+140377548988755	Jar: Słowiański Taniec
+97868976420885	Nirvana Heart Shaped Box (P90 SG Cover)
+90085652836117	Marble Machine (Retro)
+121875536996177	Wintergatan: Marble Machine (C64 SID Chip Cover)
+105225605703540	Eurasia Anthem (Instrumental, a bit low pitched)
+94292460230660	BUTCHER VANITY but its an old 2009 Roblox song
+116715265190182	Compass but its an old 2009 Roblox song
+85688933552010	Die Of Death OST: A RETRO SOUL (NOW, SLOP)
+129328469935644	Nirvana: About A Girl (GarageBand Cover)
+139064230161833	Men of Harlech
+117007266021712	Us du present
+128219435789543	Le place has me
+83758539141879	Give a me
+90671187450274	La place so poor
+106459615617551	Sur love here?
+74452951377736	Shoe factory (Family Guy sound effect)
+85783220571156	zobi
+117350835685873	Nirvana: Breed [Early Smart Studios Demo]
+124542938471204	Nirvana: Mr. Moustache [Early Studio Demo]
+90587499429603	Animatic Battle OST: Bart Simpson
+79696402266895	Drain type loop song
+124266296545401	Hacken Lee: Red Sun (Vietnamese)
+79846479166881	rundownSD: THE CIRCUS IN THE SKY
+73449186600521	rundownSD: THE FINAL STRATEGY
+134912542357629	eiby: SIREN (Slowed and Reverb)
+97903077174307	我撕裂我的身体 (纯音乐版)
+79069841162678	Buong Doi Tay Nhau Ra
+103474071774035	Lac Troi
+104646476898180	FORSAKEN OST: KILLER VANITY
+110328698299730	Noi Nay Co Anh
+106207747319696	Khuan Mat Dang Thuong
+85986243168339	Nang Am Xa Dan
+95145007691591	Unknown Song 1 (TÂN NHẠC THÍNH PHÒNG No.1, BÁ TƯỚC SAIN TOINE MEVIPPI)
+73813053649789	Unknown Song 2 (TÂN NHẠC THÍNH PHÒNG No.1, BÁ TƯỚC SAIN TOINE MEVIPPI)
+134952937774069	Unknown Song 3 (TÂN NHẠC THÍNH PHÒNG No.1, BÁ TƯỚC SAIN TOINE MEVIPPI)
+95982310151655	Unknown Song 4 (TÂN NHẠC THÍNH PHÒNG No.1, BÁ TƯỚC SAIN TOINE MEVIPPI)
+121652872278619	de_Idle_004
+105351398585880	de_Idle_005
+100776808889439	de_Idle_006
+99133715168225	de_Idle_010
+121883632492941	de_Idle_011
+113456189312419	de_Idle_012
+118764702142891	de_Idle_016
+123350842777974	de_Idle_017
+124854979254903	de_Idle_018
+120571489839815	de_Idle_019
+81529701610684	e_Idle_020
+128492297309757	de_Idle_021
+77728368893923	de_Idle_022
+85352414727019	de_Idle_023
+79208052833494	de_Idle_024
+77260953627710	de_Idle_026
+105715033836697	de_Idle_027
+98920755307150	de_Neutral_001
+119161925745324	de_Neutral_002
+118725320648349	de_Neutral_003
+97983346636373	de_Neutral_004
+105882914289307	de_Neutral_005
+128565933120490	de_Neutral_006
+100118437302898	de_Neutral_007
+101541051994906	de_Neutral_008
+101655507041033	de_Neutral_009
+118241245520746	de_Neutral_010
+104213609419139	de_Neutral_012
+120321087043771	Dave & Bambi Golden Apple OST: Nutty (Instrumental)
+118409205426844	Nutshell (exact tone)
+129285165498996	MY MOTHER ATE FRIES FUNK
+76950205496652	SpeederBlitz: Clutterfunk x Bad apple (Trap Remix)
+87135586666851	Something Evil Will Happen OST whats up with that？
+120288059599895	Quan Sơn Tửu Remix
+101585447710272	Dégénération
+118882198529913	Colonial Beat
+102248200115105	Our Rabbi Goren
+137595184095384	Chào mừng Đảng Cộng Sản Việt Nam
+98724290414320	Reclaim The Mainland!
+82977073978499	Nkosi Sikelel' iAfrika
+78239410847348	Vive L'Empereur (Grenadier rally sound effect)
+104787071242567	Die of Death OST: ETERNITY (V2)
+97702107976391	Die of Death OST: SHOWTIME (ARTFUL VS BANANA PEEL LMS)
+70659850755739	Die of Death OST: ONE BOUNCE (8 Killers Vs 1 Survivor)
+137719438831271	Die of Death OST: Eternity (Last Man Standing Theme)
+138766303219551	Die Of Death OST: Caretaker LMS Theme
+79374023464248	Die of Death OST: Y2K
+84377381789533	Die of Death OST: Starvation (V2)
+118061313920062	Die of Death OST: Vigilante Shootdown
+114332616457855	Brezhnev 1979 speech (set pitch to 0.667, sound effect)
+95708485766462	BIRDBRAIN ft. Kasane Teto
+94872830911642	It's Going Down Now
+88915728773512	Unknown soviet song (suggested by erminedis)
+92686266544482	We are Communists (Historical use only, not politics)
+73109237706275	Good bye Mama I'm Off To Yokohama
+138742157256731	La Victoire est a Nous (V3)
+77397977344485	Ça Ira (V2)
+113259363028786	Ayden George: Kazakh Lullaby (TNO Parody)
+102287165683764	Story of Undertale but it's 448 KB
+70960053020312	Cup of Solid Gold but it's just the best part
+84191100375579	Moonlight Sonata Techno
+100673477322430	Preobrazhensky March (Fife & Drum, Hautbois)
+121069980289863	Preobrazhensky March (With vocals)
+101048219644389	Second Term
+121385514380822	We are Communists (V2, meant for historical/fictional purposes)
+71692520982532	the one
+76400646258814	Swords of Iraq (V4)
+114627508303183	Hej Sokoły (Long instrumental version)
+90343493484764	HRE Unification Report (TNO news sound effect)
+126818391975170	Forsaken OST: LIVING LEGEND
+76803637873755	Forsaken OST: NULL_AND_VOID
+104574376647191	Forsaken OST: FROSTBITE
+138289232678771	Forsaken OST: MIRACLE CATASTROPHE
+132442703434265	Forsaken OST: OBSESSION (GASHARPOON THEME)
+102338393570228	Forsaken OST: Close To Me
+121572447064163	Eminem: The Apple (Unreleased)
+88891094813685	Se Acabó
+104250733689590	Nirvana's Bass & toy drums solo (Buenos Aires 10⧸30⧸1992)
+119114695832328	The Aggi War Hymn (Texas A&M University)
+94798369526072	CYBERPUNK 2077 OST: ISOMETRIC AIR
+92501268927938	Hava Nagila (Instrumental)
+87318451283296	C&C Generals Zero Hour OST: Dawn of Courage
+97345539064308	Atundra: Anemotaxis
+78788962679552	Nirvana: All Apologies (Oakland, 12/31/1993)
+94268952714401	Nirvana: Smells Like Teen Spirit (Live In Rome 1994)
+74219462410435	System of a Down: B.Y.O.B. But it's Take Me Home, Country Roads
+139222569149662	Nirvana: In Bloom (San Diego 12⧸29⧸1993)
+110740966232741	If You See Me Out In Quahog
+83754663639896	Forsaken OST: FAMINE
+77710064347096	MadhouseDUDE: Check Out
+78513530202690	The New Order (Cyberpunk Electro ⧸ Darksynth)
+75816223246825	Luigi Cherubini: Médée (Overture, set pitch to 0.8 for normalcy)
+119819784896960	Gali Atari & Junior Eurovision Kids: Hallelujah (Eurovision: Europe Shine A Light)
+107265825612353	Milk and Honey: Hallelujah (Eurovision 1979)
+123962878268604	Belisarius (Set pitch to 0.8 for normalcy)
+86165712051673	The End Is Here
+86656955137465	A Portuguesa (Canal 1 RTP closedown⧸sign-off)
+73237807064067	Flower of Freedom (Instrumental)
+110078911817427	Are you ready for ze new world order? (Instrumental V2)
+114869700841660	JFK Campaign Song
+84092600995423	Polyushko Polye (1976 October Revolution Parade, instrumental)
+133728107224006	Когда Народ Един, Он Непобедим!
+94972619928643	Hej, sokoły (Alexandrov Red Army Ensemble)
+114994727361904	Hava Nagila
+114676394522970	Hej Sokoly (B5 Brass, Esplanade Concourse 26 June 2012)
+96155259394526	ITFT 9_00 Below Zero: Fuel Pump (Instrumental)
+80225359167543	A, a prosla si ti
+125930610957709	DJ Smash: Moscow Never Sleeps (Piano)
+72738546026073	Waterloo OST: The Old Guard is Broken!
+83408686105803	Waterloo OST: Ney's Cavalry Charge
+83293197985366	Changeover Day (Wolfenstein, for fictional purposes)
+120872990864760	Ça Ira (V3)
+136190772648705	Ode to a Decadent Life ft. Kasane Teto
+90607034985175	Masarada ft. Kasane Teto
+104176901627960	I didn't know Desmos could sing..
+112319231422236	Desmos sounds like a church organ..
+117364015773915	Desmos is enough to make a grown man cry..
+781210867136126	Don't Touch Me Please OST: Screen OFF
+103140274670735	Generic Emo Music ft. Where Do Cats go?
+88272091376026	Life Of A Pear ft. Kasane Teto
+107631344692350	Black midi nuclear arms (No notes and glitch mode, set pitch to 0.8 for normalcy)
+110643923115542	Mori no Chiisana Restaurant ft. Kasane Teto
+128556565211814	Machine Love (feat. Kasane Teto)
+79180548703250	Hatsune Miku: Miracle Paint
+121618117334993	D.. graue Kompanie (Filtered name)
+73572437288149	Der König.. Marsch (Filtered name, with crowd noises in the beginning)
+114335591304912	Nach Osten zu Fahren (Wandervögel Lied)
+104645675393098	Haubitzen! (WW1 verbal order sound effect, may be removed)
+134667003322657	Ay, Carmela! (German)
+99650252370161	I like Ike (1952 Presidential ad for Eisenhower)
+108815626668268	Hail Columbia (1789-1931)
+85036730683459	Mike Curb Congregation: More Than Ever
+86517886760807	Steve Lacy: Bad Habit (Acapella/Xander Schmidt)
+97986859820697	CG5: Locked Away (Instrumental)
+110787508136564	Sneaking Into the Kit
+98903701825912	Arthur Benson: Gossip Talk
+117488152339497	Sweet Glimpse
+140462502094649	Arthur Benson: Simple Pleasantries
+126679339724702	Guts and Blackpowder OST: Fraught Anxiety & Towards Finality
+122096011457808	Block Tales OST: Catacombs
+96279131273138	Block Tales OST: Ancient Tomb
+98981182638491	Block Tales OST: Scorched Dunes
+125284343638995	Block Tales OST: Modern Bizville
+136846628646051	Block Tales OST: Bizville Railways
+107418317681696	Block Tales OST: Turkey
+113310195724646	Block Tales OST: Hatred
+114713235499768	Block Tales OST: Redemption
+121636062069316	Block Tales OST: Greed
+83105109442309	Block Tales OST: Fear
+83132978528650	Block Tales OST: Bubonic Plant
+138784530268886	Block Tales OST: The Iron Cafe
+131921328803552	Block Tales OST: Cemetery
+118373480912752	Block Tales OST: Slasher
+84142665407798	Block Tales OST: Mudroads
+101217916846643	Block Tales OST: Nirvana
+121208426000485	Block Tales OST: Griefer
+99720832726326	Block Tales OST: Penguinland
+76016314722522	Block Tales OST: Ant Hill
+137049925746505	Block Tales OST: Panacea
+106370496446759	Block Tales OST: Plainstown
+75598373454840	Block Tales OST: Remorse
+119875221146511	Block Tales OST: Vermillion Village
+118452937968810	Block Tales OST: Pirate Camp
+116517542340042	Block Tales OST: The Temple of the Red Sun
+115176506557537	Block Tales OST: The Pit
+114493343696365	Block Tales OST: Bizville Docks
+93845509996741	Block Tales OST: The Great Floccinaucinihilipilification
+87309385654738	Block Tales OST: Bigfoot
+91070401346604	Block Tales OST: Desert Battle
+121632253718884	Block Tales OST: Train Battle
+71848660703801	Block Tales OST: Captain Trotter
+133783613091330	Block Tales OST: Supreme Mosquito
+139750146491235	Block Tales OST: Telamon's Manor
+135121496545384	Block Tales OST: Funky Battle
+73774182059498	Block Tales OST: Jungle Battle
+111718802800049	Block Tales OST: Green & Purple Noobs
+77437185463431	Block Tales OST: Temple Guardian
+77157502949166	Block Tales OST: Wizard's Tower
+122993070011258	Block Tales OST: Kingdom Battle
+78786509236025	Metsavendade laul
+74572757097519	Kangaroo: Máy lọc nước hàng đầu Việt Nam (Sound effect)
+112159926208466	High Hopes (Doug Adams): Score & Sound
+87564536178728	High Hopes (Michael Kamuf): Score & Sound
+86441370346860	Block Tales OST: Icy Caves
+124916316834379	Block Tales OST: Sentient Statue
+110780441848923	Block Tales OST: Weird Battle
+107830277413477	Block Tales OST: Red & Blue Noobs
+115918021578220	Block Tales OST: Mt. Blackrock
+86814407396771	Block Tales OST: Snowy Thicket
+97842509203527	Block Tales OST: Turitopulis
+103549546563261	Block Tales OST: Bizville Arcade
+136351951944364	Block Tales OST: Tutorial Terry
+100623798003984	Block Tales OST: Noobador
+112871044224806	Block Tales OST: Hotel Turitopulis
+80546256631992	Block Tales OST: Supreme Ant
+88514124847892	Block Tales OST: Roadtown
+93950957768427	Block Tales OST: Weak Battle
+112064451177460	Block Tales OST: Roblox HQ
+110190959023213	Block Tales OST: Sacred Hollow
+89373168853043	Waterloo OST: Prelude to Battle
+101186113018362	Waterloo OST: A Field of Death
+93803559226690	Waterloo OST: Waterloo Waltz
+84030083835458	ABBA: LAYLOM (AI Army Choir Cover)
+95769440255115	I'm Golden Freddy I like to scare
+136521662414982	STOP THAT USELESS NOISE! (Waterloo 1970 movie sound effect)
+80509593076387	Elton Britt: Uranium Fever
+104787550076964	SABATON: I, Emperor
+80578826310830	Frostpunk 2 OST: Anger
+117116289269212	Frostpunk 2 OST: The Great Old Enemy
+79586740905579	Daniele Pecorelli: Liminal Snow 005
+117202644405084	Dimrain47: Every End... (Set pitch to 0.8 for normalcy)
+114433215287388	The Fire Rise OST: Paris in Flames
+122458435911317	Nirvana: Territorial Pi.. (New York, 1992 live)
+105195804998837	Ace Combat 7 Skies Unknown OST: LRSSG Briefing I
+110281861316398	Ready Or Not OST: Gas Station Combat Theme
+137283533520817	Fox Fighters: Monkey Wretch (1997 live)
+79893958339057	Nirvana: Sappy (1994 Live)
+120964680934625	Foo Fighters: Learn To Fly (Georgia Comes Alive)
+137853328887990	Foo Fighters: My Hero (Live 2017)
+73929707851713	Foo Fighters: Walk (Los Angeles, 2011)
+115940605642543	Foo Fighters: Everlong (Live 2015)
+94115675170488	Foo Fighters: The Pretender (Live 2008)
+87159454582157	Star Spangled Banner (TFR American Caligula)
+84172465078172	When Johnny Comes Marching Home (TFR)
+70425867811868	AFIA Oil Song (Moroccan)
+119966620053358	FORSAKEN OST: F9CAE (Color and Electricityc00lkidd
+103561520066106	Every Time East Germany Says Ost Deutschland (Sound effect)
+106565516346679	Ode to Joy (Fehlinger's Remix)
+95180850518324	Erwin R. March
+135118590670421	Family guy prison Lois (Sound effect)
+102743837820176	National Anthem of Yara (Far Cry 6)
+122978972062509	Block Tales OST: Bizville
+75372629039376	Block Tales OST: Bizville Library
+126755732191763	Block Tales OST: Bizville Meadows
+82886020064832	Block Tales OST: Blackrock Castle
+105320679103053	Block Tales OST: Rugged Rainforest
+101258764173690	Block Tales OST: Caves
+120001074059580	Block Tales OST: Cruel King
+99601856126208	Block Tales OST: Mobile Battle
+81957133480639	Block Tales OST: In The Cards
+99175238616288	V Shadow: More Of The Same
+130322016088175	Song of the Motherland (1976)
+137269568384583	Lenin is Young Again! (Ленин такой молодой, alternative version)
+134192262838235	GHWB (US President): Hard Times
+95460016291949	Oh, Huey Long, What a Man! ((American Union State Kaiserreich Song, AI)
+128888677240255	Georgia Tech Band/Glee Club: Ramblin' Wreck (1953)
+98736194429491	Boris Johnson vs The Penguin (Shortened cut, not the full version)
+104075752621640	TFR Superevent: Fehlinger's Second European War Start + Victory
+129547180995113	青年行進曲
+131579152194231	AIYO: Street Rev Anthem
+131444457699457	Sliwa: Shot In The Back Of A Yellow Cab
+75189033406712	Worlds Collide (Instrumental)
+102335346853692	Field of Ambush
+112652536212556	Operation Evolution
+137541477588646	Shall Rise Again (Cautious to use)
+74773753953794	Charger Block & Michael: Baby, It's Cold Outside
+111832733475985	Please Review(请你检阅)
+70421342499982	If He's Good Enough for Lindy (Herbert Hoover's song)
+137605767626887	Row row row with Roosevelt (FDR's song)
+137154830089210	Karl Sternau: The British Grenadiers (German)
+82846091176724	Charles Gounod: God Save the Tsar! (Majestic Version, set pitch to 0.555 for normalcy)
+108193782456256	jschlatt: It's The Most Wonderful Time Of The Year
+100798958125985	jschlatt: The Christmas Song
+126901901987376	jschlatt: Santa Claus Is Coming To Town
+133179514364967	jschlatt: White Christmas
+95936011203497	jschlatt: Baby It's Cold Outside
+102678574274631	jschlatt: Have Yourself a Merry Christmas
+89822856569620	jschlatt: Let It Snow! Let It Snow! Let It Snow!
+126357989218098	ETERNITY OST: COMPROMISED (User Chase Theme)
+115360818016602	The Broken Script lullaby
+101158730139020	Smoke on the Water (Murtha)
+100570762446186	Monastery Bells
+73124243934665	Randall Standridge: Shadow Fire (Grade .5, Concert Band)
+118568790903212	Randall Standridge: Shadow Fire (String Orchestra)
+110631410577684	Mysterious Forest
+123829459361773	Flight of the Bumblebee
+124557910791212	Just don't tell mom that I'm going to Bakhmut (Controversial due to ongoing war)
+133506457489137	Pria ini Membuat Musik Dengan Kereta (Part 12, Minecraft)
+104838494218839	Pria ini Membuat Musik Dengan Kereta (Part 20, Minecraft)
+119859667719147	Jreg: Agree With Me
+108072812475679	Obligationsmarchen
+88269940666820	The Red Flag (Piano, O Tannenbaum version)
+121155876984055	Soviet March (Lvers)
+126923186502895	USSR (YMCA Parody)
+116027789704038	Keep Cool, And Keep Coolidge (Calvin Coolidge Campaign Song 1924)
+127711040910912	TNO OST: Germania’s Twilight
+98140829559845	Aao Bachcho Tumhe Dikhaye
+85225631768345	Door Hatho Ae Duniya Walo
+85163479590014	Ayden George: ARBEITER VON BERLIN (Arbeiter von Wien Remix)
+10417018417248	Dark Is The Night (Slowed)
+75714868117557	Socialism is good (Rock version, for fictional/historical use only)
+120487329389467	Hasan Phonk
+119867057963867	Gilbert & Sullivan (The Mikado): I've Got a Little List
+78913631962591	History Bombs: History of World War 1 (in One Take)
+104218094238141	Baklanov's Cossacks in the Caucasus
+76605399111146	Ар си анэбзэ, си Адыгэбзэ!
+77017093634192	Ӕртхурон
+121697249550693	Circassian folk music from Caucasus
+93108626763478	Хыӏушъо щыухэр (Cavalry of the Coast)
+121612053681580	Ayden George: The Tribal Leader (Major Tom TNO Remix)
+117491121684723	Ayden George: Requiem
+139725084640014	We'll meet again (Instrumental)
+111411789720940	Запорізький марш
+131140374889854	yatta is a birdbrain
+98338719163218	Vince Guarald/Paul Murtha: A Charlie Brown Christmas
+119433655503277	Ay, Lazzat
+75194046993964	Svans of north Georgia (Svanetia)
+131780512560658	Battle Cry of Freedom
+92912453344927	Sunrust Zombie Survival Last Human Music
+86105059334392	Simcity 4 OST: Bohemian Street Jam
+119721761854815	Simcity 4 OST: Oasis
+102255996917965	Simcity 4 OST: By The Bay
+87987126545616	Simcity 4 OST: Rush Hour
+95404233730640	Simcity 4 OST: Crosswalk Talk
+81433450391198	Gmod Zombie Survival Zombie Theme
+139219818666937	I'm for Nixon (1962 Campaign Ad Song)
+96079948285510	Grüne Teufel
+104822489517696	Fridricus Rex (Fredrick Rex)
+127234299784111	By Builderman we'll have our game again
+117534382647256	AMNESIA/FRACTURED MEMORY (Twisted Gourdy's Chase Theme/Panic Mode Theme)
+71253857607661	Volks Uns Gewher! (Guts and Blackpowder version, anti-blight song)
+130448788984257	All Quiet on the Western Front sound effects: The Charge
+96872525422075	Frank Sinatra: Blud's Calculator on Einstein (AI)
+102248781748022	Ade, Mein Liebes Schätzelein (Kaiserreich)
+100427627154149	How to play Latin in 40 seconds
+135379686720838	Sabaton: The Last Stand (Retro)
+130462080739234	JibJab: So Long To Ya, 2010
+126767404492299	Rally Round the Cause, Boys
+88426511508934	3rd Infantry Division Band: Dogface Soldier
+108750725188945	Deutschland du Land der Treue (Kaiserreich)
+114050035114985	Sergei Prokofiev: Crusaders In Pskov (Set pitch to 0.8 for normalcy)
+111278353197280	Work at a Pizza Place OST: Dancing Snowflakes
+105801068939811	Toon Turf OST: Credits Roll
+87976600751418	Nirvana: Old Age (Instrumental)
+137789262598592	Nirvana: Floyd the Barber (1989 NYC LIVE)
+118036888149586	Buddy Holly by Weezer but its multicultural
+92227834088637	America: A Horse With No Name (Live 1973)
+79594574629205	Go Vote Nixon
+75789730567290	Nixon Now!
+104348931557645	Richard Nixon's 1960 campaign song
+137049830859320	Revolutionary March (October Revolution Parade)
+103738885767101	Ted Kennedy Campaign Song (Massachusetts Senate)
+111032828774401	2nd South Carolina String Band: When Johnny Comes Marching Home
+136370918065348	The Best America is yet to come (Campaign song)
+79326858530951	California Here I Come (Campaign song)
+123857817114210	The Promenade Band: I like Ike (Campaign song)
+102272739260247	Hold the Fort
+117811937195252	Ain't Done Nothing If You Ain't Been Called A Red (Vocals + Piano)
+98315966326579	Marcha Nacional Filipina (1899-1901)
+127110939107732	Jaya Bharata Jananiya Tanujate
+79228911842643	Nirvana: Polly (Live in Estadio José Amalfitani, Argentina)
+71101820812140	Nirvana: Hairspray Queen (Live)
+86579102576873	Princess Mononoke OST: The Legend of Ashi-taka
+101432133303261	Toon Turf OST: Billy？
+127507337612013	Toon Turf OST: Main Theme
+118948066552545	Kazotsky Kick (TF2)
+124780848311833	barbecue chicken alert (Sound effect)
+96073110916686	Simcity 4 OST: Transit Angst
+93815207978694	Simcity 4 OST: Wheels of Progress
+134814002136706	Simcity 4 OST: Street Sweeper
+73069223895336	Simcity 4 OST: Gritty City
+112766458281362	Bass melodica and DIY tin whistle
+97834902361457	It's Raining Tacos (Patrick Roszell's Concert Band)
+113416581984824	Family guy but it’s Vocoded (Sound effect)
+101626989650690	iPad Goes Bye Bye (Sound effect)
+127184311223476	VIDEOCLUB: Roi (Instrumental, Slowed, and Reverb)
+104906477874967	Da Yoopers Rusty Chevrolet
+106568473234549	VIDEOCLUB: Roi (Instrumental with chants from the Waterloo movie)
+139715280585019	Radetzky March with vocals
+103582262736185	Papers, Please Theme but its a 2009 Roblox song
+131372295504336	James Vincent: Darker Skies Ahead
+91600179534848	The Real Heroes (GOC Site Raid Theme)
+83721158719397	Dramatic Workshop: Advancing Legions
+79253962227364	Dramatic Workshop: Entry of the Heroes
+98848693566206	March of Sweeping East Wind
+122446569071351	The East Is Red (2019 orchestra)
+88771878646449	赳赳老秦 (Mighty Old Qin)
+103875116350359	Under the double eagle (Wir, wir, haben win klavier)
+80100037844176	It’s a Long Way to Mukumbura (For historical use)
+108018914592304	Johnny Dollar: Bell of Freedom
+129405382119186	E tan que haram atau (Auprès de ma blonde)
+134440201315323	I am France, and France is me! (Sound effect)
+125868949931282	Ai vist lo lop
+92749363938550	Badenweiler Marsch (Instrumental)
+88797492799678	Badenweiler Marsch (Rare Instrumental)
+72876085164919	Talesweaver OST: Reminiscence
+93926974207679	Bundeswehr Musikkorps: König grätzer Marsch/Regimentsgruß/Preußens Gloria (Wachbataillon Parade)
+126293267893446	Under the Victory Banner (Unter dem Siegesbanner)
+77116822039890	Preußischer Präsentiermarsch
+95532146414200	JibJab: This Land
+114024730483102	I Love You, California
+78582945945493	Die Toten Erwachen (Instrumental V2)
+129840217470345	Morgen marschieren wir
+107171241853122	Argonnerwaldlied
+82012166829910	Wenn die Soldaten
+127064207160015	Wenn wir Marschieren
+136980501981662	Muss i denn
+101609616346263	Es ist so schon, soldat zu sein
+114934885269784	Lore Lore Lore
+95963007083715	Im Wald, im grünen walde
+111374164453854	Musikkorps der Robloxia: In Alter Freundschaft
+79695036845075	Musikkorps der Robloxia: Klar Zum Gefecht
+121204026794600	Musikkorps der Robloxia: Leibstandarten Marsch
+125812224740288	Musikkorps der Robloxia: Prasentiermarsch
+82494860544620	Monika (V2)
+105573485377851	On Pohjolan Hangissa Meil Isänmaa
+103340553837262	Suomi Herää 2025 (Event sound effect, set pitch to 0.8 for normalcy)
+100544060663828	WE ARE CHARLIE FUNK
+109373214785806	Nearer My God to thee (Organ performance by Manuel Böhm)
+129487520544644	Nearer my God, to thee (Church organ)
+121392469895377	All Saints Church Oystermouth Swansea: Eternal Father, Strong To Save For King Arthur
+116855799384134	All Saints Church Oystermouth Swansea: Thine Be The Glory Tune Maccabaeus
+128658490590663	I've always hated you (Springtrap speech sound effect)
+91379593512046	Row, Row, Row with Roosevelt (1932)
+74403694884252	Isänmaanvirsi/Sun Kätes, Herra, Voimakkaan
+107006121802904	Titanic (1997) OST: Eternal Father Strong To Save
+91197593382856	THIS IS FNAF (I'm Freddy Fazbear)
+123089218505938	MỘT NĂM KINH TẾ BUỒN
+125102117100327	KINO/КИНО: Calm Night
+107118160113707	It's Been So Long (APAngryPiggy's remix)
+116545832502664	TDX OST: Destructor
+77660401614504	Command & Conquer 3 Tigerium Essence (Mod) OST: Rush Attack
+85590466085827	Pop goes the Weasel (FNAF 2 Sound effect)
+76306015034745	FNAF 2 OST: The Puppet music box
+100342032748841	John Moss: Christmas at the Movies
+113713317744567	SimpsonWave1995 (High pitched/Reverb)
+140451374128258	Baldi's Super Tunes OST: three
+89901548697968	Rachmaninoff: Piano Concerto No. 2 (Movement 2)
+97712588916820	FNAF In Real Time OST: Foxy's Night
+105075367792631	FNAF 2 Movie OST: Toreador March
+72678746392427	The Toreador's Song (1902 Regina Music Box Double Comb)
+120776002313424	To Serve Russia (V2)
+93500996175377	USSR Anthem (Short, 1971 October Revolution Day)
+84075665266310	Hooray for Bill McKinley (1896)
+94376521006377	Hello Lyndon (1964)
+70574038440138	Billy Bragg: This Land Is Your Land (UK Version)
+134947729389686	Eternal Father, Strong to Save (Hymn of British Royal Navy/US Navy)
+73704285717427	Wir sind des Geyers schwarzer Haufen (Orchestra)
+129772538367862	S.T.A.L.K.E.R OST: Streets of Pripyat
+127544208683163	S.T.A.L.K.E.R. Call of Pripyat OST:Firelake Live to Forget
+99229884643466	Cheeki Breeki (Bandit Radio Orchestra)
+104756694345764	STALKER Bandit Radio: BREAKBEAT Remix
+78771727549477	battle against a release cut (Piano)
+98047662219520	Teufelslied (Organ)
+103542889131023	the limbo space in a video game
+81367412487676	Mitski: Washing Machine Heart (Ultra slowed)
+107732913137093	Waterflame: Grind District
+89180667787666	battle against a slap bass
+121382341934540	Cyber Space
+105362628684317	Fallout Miami OST: Enclave Combat Theme
+130328966804619	Papers Please: Arstotzka Theme (Orchestral V3)
+114069629272103	skeleton banging shield meme but its bad apple
+89311246826843	The Bureau and the Black Forge: Theme UIU (SCP)
+90111030097064	1984 OST: Victory Square
+86408851289356	Peace Forever (Metal)
+75721545651083	Raisin Mc Cain (Mc Cain's 2008 campaign song)
+133257884686411	Battle Hymn of the Republic
+75251839033529	Feeling Good (1976 Gerald Ford Campaign Song)
+129606874139305	Yankee Doodle (Caligula TFR)
+83259549575271	Don Mason: Where Are You Now When We Need You Ross Perot (Vocal)
+137886445890270	FE2 Community Maps OST: Mars Station
+107622718897663	FE2 Community Maps OST: Underworld Castle
+105581365623803	Flood Escape 2 OST: Ignis Peaks
+82891792739646	Flood Escape 2 OST: Poisonous Chasm
+71129079013784	Flood Escape 2 OST: Eye of the Storm
+105343485014975	Flood Escape 2 OST: Blue Moon
+96664588590980	Flood Escape 2 OST: Active Volcanic Mines
+113493160173316	Flood Escape 2 OST: Lighthouse
+74729858144889	FE2 Community Maps OST: Concrete Jungle
+117623205747297	FE2 Community Maps OST: Minds of Misery
+88810198207125	FE2 Community Maps OST: Central Mass Array
+79334466564221	FE2 Community Maps OST: Undersea Facility
+102078060963410	FE2 Community Maps OST: Sub-Zerosphere
+79445203431798	Undertale OST: Finale (Toby Fox)
+97825047977901	Undertale OST: Your Best Nightmare (Toby Fox)
+93784957562622	Sabaton: Attero Dominatus
+88721247463693	Bro wants the Debbie truck bad (Sound effect)
+85584432245087	Shadows Fear Us (UNGOC Theme, SCP)
+114021810217112	Matrix OST: Clubbed to Death (Set pitch to 0.8 for normalcy)
+89925999350011	t e l e p a t h テレパシー能力者 - 永遠に生きる: Live Forever
+140278881746024	Baldi's Basics Classic OST: Schoolhouse Trouble!
+75424390816128	FE2 Community Maps OST: Forest Facility
+72489215141032	It's A Long Way To Tipperary (Rare Version/WW1)
+92574892045311	SABATON: 40:1
+109693224948380	Just Consume Product (Sound effect)
+121660132077882	Franklin Will Eventually Show Up To Defend His Home (Sound effect)
+124312178543247	Sabaton: The Last Stand (Retro)
+124072120125036	Sabaton: Rorke's Drift (Retro)
+99241394125804	Roblox 3008 OST: Chase Theme
+138754209990057	Roblox 3008 OST: Blood Night Theme
+117432407197057	Roblox 3008 OST: Death Screen
+84392558789721	Roblox 3008 OST: Foggy Day Theme
+94662142272612	Roblox 3008 OST: Monday Theme
+85761458269172	birdie (Sound effect)
+110626547884943	TFR/The Fire Rises OST: Insurrection
+87033035734833	Half Life 2 Combine Techno Music
+127402749896654	FE2 Community Maps OST: Nightmare Castle 2023
+138617266375766	FE2 Community Maps OST: Abandoned Junkyard
+99952532018756	FE2 Community Maps OST: Abyssal Remnants
+85486734534397	FE2 Community Maps OST: Decaying Silo
+131172655829981	FE2 Community Maps OST: Casino of Envy
+73385198100992	FE2 Community Maps OST: Deserted District
+129361676807331	FE2 Community Maps OST: Desert Ruins
+120457110566457	FE2 Community Maps OST: Desolate Domain
+129083018754006	FE2 Community Maps OST: Distorted Ignis Dimension
+132843918052069	FE2 Community Maps OST: Duskland Enigma
+119392398077449	FE2 Community Maps OST: End Of The Line
+121152188818153	FE2 Community Maps OST: Spider Dungeon
+116927635675291	FE2 Community Maps OST: Snowy Stronghold
+130992130051104	FE2 Community Maps OST: End Of The Line
+91364179640065	FE2 Community Maps OST: Mirage Saloon
+101706244120402	FE2 Community Maps OST: Submerging Coastland
+83408024163210	Flood Escape 2 OST: Sandswept Ruins
+125533696843674	Flood Finale OST: Wildwood Waterways
+92464645457999	Flood Escape 2 OST: Rustic Jungle
+82188238462695	Castle Crashers OST: Chaoz Japan
+79782153293873	No Motherland Without You (Rock)
+123263061042698	Wice: Vendetta (With Soviet speeches for some reason)
+111458560329221	Gas mask played as an instrument (sound effect)
+84832736096474	Glory, Glory To Columbia (Use for fiction)
+106544767707614	Belisarius (Byzantine Song, set pitch to 0.8 for normalcy)
+80392486186536	CHÚNG TA LÀ PHẠM NHẬT VƯỢNG
+137865585415934	Arstotzka Anthem/Papers Please Theme (Orchestral V4)
+128970680220350	The Living Tombstone/Black Gryph0n: STUCK INSIDE
+128823495427739	Wice: Vendetta
+70979716552077	Ayden George: The Flames Extinguished (TFR)
+116916025328571	Θά 'ρθεις σαν αστραπή (Fall of Constantinople)
+117714972969601	Ayden George: The Axis (Remix)
+100716733137302	UNDERTALE OST: Hopes And Dreams
+99335297266221	To Serve Russia (Rare Children's Choir Version)
+111517275176238	Anthem of the Roman Empire (Epic Orchestra)
+91212465610016	KINO: Спокойная ночь (Slowed/Reverb)
+127521591143555	Gautis Bida (Prayer of Gaut)
+129039113761954	R U Ready 4 Ze New World Order (Daycore Slowed)
+74625646127245	Communism Marches On The Planet (Don't seriously use for politics)
+87528767746428	Jar: Pod Kamieńcem
+135169577501817	March of the Visigoths
+89016682285605	Neil Cicierega: Cannibals (Daydream In Black HOI4 Theme)
+136781035417657	Pirates of the Mediterranean
+86620432850163	Owen David: March of the Ostrogoths
+115982450269733	Toquz Oyuz
+109302714381917	Plague Rat (Industrial Thrash Metal)
+105126298717412	Rumós Gataúrþs
+106588305449241	March of the Vandals
+81669984121923	Lepi Mića: Teci Drino, teci
+130959574513323	Fall Rockwell (TNO Superevent Sound Effect)
+89771226655694	Half-Life 2 OST: Guard Down (remix)
+78685390431876	Ina Ray Hutton/Huey Long: Every Man a King
+80666811192860	Trei Culori (Socialist Romania Anthem 1977-1989)
+121499786240249	Das Hildebrandslied (Set pitch to 0.8 for normalcy)
+81267827180793	Baranavichy (Барановичи)
+81569207812687	Belisarius
+84517257775572	Wolfenstein OST: House of the Rising Sun (Remix)
+120398919883081	Wolfenstein OST: House of the Rising Sun (Ayden George)
+104888277768811	Wolfenstein OST: House of the Rising Sun (Ayden George, Instrumental)
+113128415905977	Era of the Setting Sun (Ayden George)
+89469263018289	Announcement
+118379344294914	The Seljuks
+123151354644002	The Forced Revolt (Ayden George)
+129163777347355	TNO OST： Drums of Hyperborea
+128752894189245	TNO OST： Palace Coup
+73421147529977	TNO OST： Goosestep
+108188437650372	SABATON: Race To The Sea
+117745142900417	SABATON: Shiroyama
+104585270290458	SABATON: Versailles
+112543626521599	SABATON: The Lost Battalion
+130955734180975	Hikanatoi (Set pitch to 0.8 for normalcy)
+77041596953516	Farya Farajii Nika X Renovatio Imperii (Set pitch to 0.8 for normalcy)
+88730737603426	C418: Clark but it's EXTRA nostalgic
+124009685605570	Minecraft Story Mode OST: Wither Storm Theme
+135204960220230	T34s in Golden Wheat (Ayden George)
+109222085786772	The Final War (Ayden George)
+110501069137333	Uz Maršala Tita/With Marshal Tito (Ayden George)
+116096299392095	Ratne Igre (Ayden George)
+99086904295952	California here I come (Reagan 1980 campaign song)
+95430053498574	Russia, Russia, Lay That Missile Down!
+78355761596817	Bella Ciao (Ayden George)
+71645486997143	Rise of Nations (Non-Roblox) OST: Brazil
+89381925940893	Rise of Nations (Non-Roblox) OST: Dark Forest
+84371267008172	Rise of Nations (Non-Roblox) OST: Galleons
+101302748440627	Rise of Nations (Non-Roblox) OST: Sri Lanka
+91956310193277	Rise of Nations (Non-Roblox) OST: Battle At Witch Creek
+125311218586418	Rise of Nations (Non-Roblox) OST: Simple Song
+84239667883634	Rise of Nations (Non-Roblox) OST: Thunder Bird
+77909608179394	Rise of Nations (Non-Roblox) OST: Dark Phonk
+124293638258998	TNO Don’t Surf OST: Paint it, Black (Ayden George)
+74402318558213	Discoplug: cry for me (Instrumental)
+91274143274341	the golden dandelion Phonk
+105191406806960	Die Eisenfaust am Lanzenschaft
+111040293906625	The European War
+96575576187123	Aty-Baty Shli Soldaty (Pop Version)
+111764132431391	Aty-Baty Shli Soldaty`
+95524413682398	BITE ME (Nightcore)
+110389743916151	FORSAKEN OST: Profitable Passion (Last Man Standing)
+111585849417890	SABATON: I, Emperor
+88139290032748	Τῇ ὑπερμάχῳ (Byzantine Empire Anthem)
+103061647909456	Woody Guthrie: Lindbergh
+76748573785438	Mayor The Musical: Good Times
+126563821035061	SABATON: Ghost Division
+89974771777013	Vote the George Way! (Controversial, historical use only)
+87783821905970	Battle Cry of Freedom (V3)
+140115027769636	Paint It, Black (TNO 1960s Japanese version)
+70899858041562	Paint it Black (Japanese TNO slow)
+90213615611633	Motherland, Vast in thy Might (Kaiserreich AI)
+140641451045580	To Serve Russia (Rock version)
+74913264402371	I Am Cyrus (Set pitch to 0.8)
+107999401994233	The Seleucids (Set pith to 0.625)
+74573718821597	Darius the Great
+70767434110432	Ego sum Iustinianus (I am Justinian)
+89802544782420	Boulgaroktόnos
+74959661245008	Saladin (Set pitch to 0.8)
+86615932141168	S.P.Q.R
+84298498368676	Poppy Playtime Secret OST: In a Giant's House
+85933523809774	Poppy Playtime OST: Poppy's Lullaby (Dramatic, Unused)
+109384670682684	Poppy Playtime OST: The Thousand Year Melody
+124923635290472	Poppy Playtime Secret OST: Poppy's Gone
+130139853788474	Poppy Playtime OST: Arachnophobia
+85744887267439	Project Yuro: Welcome To Paradise 2.0
+81813754652983	SCP Breach OST: (ZANICK)
+103419862406398	I Like Ike
+92901804758147	Vote Jesse In
+112197910488951	We are Charlie (Chinese)
+124226603973926	Drum Bun (Phonk)
+100759212291115	Муслим Магомаев: Под знаменем Родины
+136969004616966	Moscow's Worker
+93037766834361	VIA Tankist: Chakvardak
+121936744006516	Ceddin Deden (V4)
+79085699764145	Legio VI Ferrata
+106364954908848	Legio XIV Gemina
+130172273880977	Psalm 135
+98970042325761	Marching Through Iran
+119832911637205	Sons of Mars
+90581640717061	Lament for Al-Andalus
+91105633060873	Song of Carthage
+101096355460928	Farya Faraji: Nika (Turkish)
+139185394904219	Farya Faraji: Renovatio Imperii (Belisarius)
+109405243057426	Vandalic War Verse (Belisarius)
+99920282553124	Forsaken OST: ROCHAS CHASE THEME
+95334284075356	La Marseillaise (English)
+113209377339164	Battle Cry Of Freedom (Back to the Future III)
+92108373889918	When Johnny Come Marching Home (Unforeseen Consequences HOI4 mod)
+96819164627114	The Goober Man (Carter campaign song 1976)
+128134093152446	Bolshevik Leaves Home
+83119580582987	The Sound of Stalin (Histeria!)
+98133480445680	Crazy Stories OST: Arrythmia (SMVery's asthma version)
+122403519432256	Zhukov 2WRW Victory Superevent (TNO 2WRW)
+72798108902745	Native Homeland
+112907888749538	House Of The Rising Sun (Old French, Bardcore⧸Medieval version)
+81746388084986	Little Dark Age (Latin, Bardcore version)
+92884568044859	KOMOREBI警笛版［M-TAKU]
+107079703362821	東京真中: ブレインロット feat. 重音テト
+94373691187064	Tribes of Gaul
+123193315018237	The Silver Shields
+91498962624837	The Punic Wars
+115977704825472	Teutoburg
+106710463691447	Tabernis: Alveus Umbrae
+108697907993657	Pax Romana
+109936147637649	Under Siege
+103856104615558	Battle at the Gates
+103139196138265	Sons of Constantinople
+76944197127982	Charge of the Cataphracts
+81902138006849	Don't Join Team RED: Old Friends (Slowed)
+139979091747783	Sons of Mars (Latin × Greek)
+138069746782892	Ancient War Horns (Carnyx + Bronze Lur)
+118287294174524	MagicMan: Wizard in a Tower That You Could Never Siege
+111354272309979	La chanson d'Asterix
+88604447853285	Ayden George: The Butcher's Blitz
+126372139828765	Ayden George: The New Order
+138036700856443	Ayden George: Those Were the Days
+115853494547026	Ayden George: The Last Days of Europe
+72969443377811	Ayden George: Hyperborea Awakens
+130342066601104	My Hero Academia Main Theme
+127669637548906	Bakugo Vs All For One Theme
+103025473403691	1984 Revolution Main Menu music (2026, HOI4 mod)
+78214246422811	Ayden George: Poland is not yet Lost!
+71411851800166	Glory to Rome
+88359117000472	Heroic Warrior (Kuomintang)
+133239685008667	So Long… (We’ll Meet Again TNO)
+111726273760852	Ayden George: The Black League Rises
+103552452361983	Farewell of Slavianka (Ayden George)
+103120668814071	Ayden George: The Red Army Stands Strong!
+130781703805626	Ayden George: Victory Day
+104378195237046	Arirang Nation (V2)
+121746244751065	Medieval Madness
+71917264596579	When Johnny Comes Marching Home (Canadian Parody)
+104073525969580	Machinimasound: Aduro
+91310280001145	Machinimasound: Dance of the Pixies
+115559413764719	Machinimasound: Dustsucker
+139509341528224	Machinimasound: Leap of Faith
+95012508181003	Machinimasound: Digital Fortress
+109072114943244	Machinimasound: The Land of the Wizard
+125791272636672	Machinimasound: Remember the Dreams
+130796926920153	I'll leave
+88724333404640	Die of Death OST: ONE BOUNCE(8 Killers VS 1 Survivor)
+101318383220228	You reach your limit on talking, shut up (Sound effect)
+107722813760324	Rise of Nations (Non-Roblox) OST: Morocco
+96019876136534	Rise of Nations (Non-Roblox) OST: Rockets
+71963638186672	Rise of Nations (Non-Roblox) OST: Over The Dam
+92633088928122	Rise of Nations (Non-Roblox) OST: Bengal
+123041701374254	Total War Rome II OST: Might Of The East
+117710237192496	Narses the Armenian
+72198280038576	Cleveland knight theory
+139316673581835	Zabruje Tako Pjesme Znane
+78789343580957	Ey Iran (V2)
+96838318179930	Dark is the Night (Ayden George)
+71364183160839	Ярко реют геройские стяги
+108276972566475	Battle Cry of Freedom (Techno, censored to avoid modern political controversies)
+125127648276116	Star Spangled Banner (TFR, Non-Caligula)
+131036149018926	It’s Reagan-Bush in ‘84
+118728735087203	Wilson, That's All
+113451498763076	Natus in tufo Scipio Africanus
+140581515566365	Natus in tufo Scipio Africanus (V2)
+96978427897633	He's Barack
+107624510403726	We Are Coming, Father Abr'am !
+94018459372650	Roy Acuff: Advice to Joe
+111125508713496	Battle Cry of Freedom [Instrumental]
+135260479111093	Every Man a King (Instrumental)
+86470288449022	Franzl Lang: Der Jodel-express
+115967199762764	TNO OST： Day By Day
+74853845514552	Hail Mary OST: Time Go Fishing (What if Hail Mary sounded like Interstellar?)
+125086241995871	The Fire Redux Theme
+134958815795841	Jerusalem of Gold
+126867334333110	Ayden George: L’Amour Toujours
+87394573896000	Farya Faraji: Renovatio Imperii Part 2 (Sped Up)
+130288778129683	Mr. Macbeth's theme
+121090167665260	Hail Mary Theme (Life is Reason Epic Cover)
+134976623744721	The Martian OST: Work The Problem
+105842391826815	Heaven Pierce Her: War Without Reason (Epic Version by Vlad B)
+79365670142468	Minecraft Tricky Trials OST: Destructor
+107920818805939	Happy Days Are Here Again
+90213514324246	Do you hear the people sing (Hong Kong, English)
+76199704775197	Kansam Peak is Ringing with Arirang
+123139755514779	Voiton Paraati (Military)
+138300090791608	North Korea welcome song
+107745367933696	The Loyal Answer＂Yes＂
+75077621559329	Peace is On Our Bayonets
+80448879268560	When that Day comes (Instrumental)
+83662195317189	Our 27th of July
+114533069172698	Hullari
+84065669916017	Pochonbo Electronic Ensemble: This Is Offensive!
+120359556561631	Moranbong Band: Advancing Socialism
+93189625346110	Moranbong Band： Artillery song
+80437280647852	Friendly Father (Concert version)
+121906304622478	Od Vardara, pa do Triglava
+132966604163805	Zabruje Tako Pjesme Znane
+109972208673835	Björneborgarnas marsch
+130340132448790	Björneborgarnas marsch (V2)
+89839750385062	Kerenski
+118632962905165	Karjalan poikia (Instrumental)
+77913809166587	Ryssalauma
+130831466450496	Karjalan poikia
+109157699966887	Säkkijärven polkka (Remix)
+90089754758543	Bad Finnies (Bad Piggies Theme but Finnish)
+98098667577176	La Marche des Grognards
+82688772858516	Pas Cadencé
+98949789120149	Unsere Panzerdivision (remix)
+112748684031210	Look at the Owl (Kaiserreich AI)
+98281637709394	The British Grenadiers
+130972767122961	Gordon Highlander March (V2)
+122824517569840	Gordon Highlander March
+132034533710060	Ayden George: We are the Army of the People!
+94268454260297	Red Army Choir: Where does the Motherland begin?
+120994805093310	Ayden George: The Victory March
+82039452885389	Voice of Hassan (Set pitch to 0.667)
+99015802730778	CHIẾN ĐẤU VÌ ĐỘC LẬP TỰ DO
+84630370211971	Thang Cho Ho Chí Minh Nam Xua
+139536066675224	Dua Con Toi Loi
+73418543385327	Holy (Lord, God Of Hosts)
+78435570242618	O Come, All Ye Faithful
+119983290800543	Franzl Lang: Jodel Medley
+133233628368297	Stand Up For The Revolution!
+96183989076349	The Martian OST: Watney's Alive!
+111020973400618	Angels We Have Heard On High
+126148466120484	Ben 10 Opening Theme (Season 1-2)
+132547076818928	Sons of Mars Latin x Greek x Old Norse MASHUP
+114897917715109	Charlemagne (Old High German, Old Saxon, Latin)
+131238243196318	Farya Faraji/The Skaldic Bard: Sons of Mars
+84205915071033	The Henry Stickmin Collection: Toppat Turmoil
+117486772854388	Heaven Pierce Her: War Without Reason (Basmanov's Epic Version)
+112534826875803	The Henry Stickmin Collection: Not Again
+93296719920911	Minecraft Tricky Trials OST: Creator
+96222482682392	The Henry Stickmin Collection: Valiant Hero
+120009800232266	TheHenry Stickmin Collection: Preparations Interrumped
+82308008257882	The Henry Stickmin Collection: Toppat King
+108055461809623	The Henry Stickmin Collection: Vindicated
+71093943693509	The Henry Stickmin Collection: Toppat Launch Site
+104930976958759	The Henry Stickmin Collection: The Rocket Plan
+138742330863913	Destructor (NoughtZero's remake of 'Creator')
+96437898048612	The Henry Stickmin Collection: The Airship Themes
+129501693281726	The Henry Stickmin: Tactical Espionage Infiltration
+100972196242609	The Henry Stickmin Collection: Stranded
+88665304850804	HenryStickmancollection: Falling
+85614940366038	[ SILENCED ] ｜ Minecraft： The Broken Script OST
+136937906632370	The Henry Stickmin Collection: Criminal Record
+124297149356974	The Henry Stickmin Collection: Caravan Duty
+139946156173728	The Henry StickminCollection:DishonorableDischarge
+140451679557002	Waterflame Music: Field Of Memories(Stick War Legacy)
+75294546599564	Oj Allija Alljo! (Ayden George, controversial)
+132751605455585	Hark! The Herald Angels Sing
+116650754534312	Song of a Russian Soldier (Песня о русском солдате)
+127188788507600	Байкало-Амурская магистраль...
+78855936395946	Democratic Republic of Malaya Anthem (TNO)
+118850689909313	Perajurit Tanah Air
+121096224495573	Fida'i (Anthem of Palestine)
+90612667724841	Strategy & Tactics World War II OST: Njet Molotoff
+136007688107883	Inno dei Sommergibilisti
+74796969445008	流砂の護り
+117731883862478	VOYAGER: Peace in Vienna (Collapsing World OST)
+92321830760039	Rusty Chevrolet (BeamNG)
+129214639262269	Hej vojnici vazduhoplovci
