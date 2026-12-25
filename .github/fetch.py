@@ -101,9 +101,6 @@ def main():
     decals, noises = listed("all.txt"), listed("sounds.txt")
     try: decals += re.findall(r"[1-9]\d{0,15}", get(CONVERTER + "/v1/ids").decode())      # sent from the Roblox tab in Godot
     except OSError as e: print("::warning::No new IDs from the converter:", e)
-    if os.environ.get("PRIVATE") != "true":      # public: only what is ours
-        mine = ours(list(dict.fromkeys(decals + noises)))
-        decals, noises = [i for i in decals if i in mine], [i for i in noises if i in mine]
     ids = listed("publish.txt") + decals
     refused = json.loads(REFUSED.read_text()) if REFUSED.exists() else {}
     todo = [i for i in dict.fromkeys(ids) if i not in have() and i not in refused]
