@@ -1,3 +1,11 @@
 # Whose decals and sounds may be public: yours, your group's, or people who said yes.
 # One per line: "group 123" or "user 123" (the number in the Roblox profile link).
 group 10608653
+# Noby562
+user 86823328
+# RobloxAutoCheck
+user 1084364864
+# RevolutionaryCouncil
+user 1791347963
+# kidonsecondstreet
+user 1342769321

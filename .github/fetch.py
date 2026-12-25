@@ -5,6 +5,7 @@ THUMBS = os.environ.get("THUMBS", "https://thumbnails.roblox.com/v1/assets")
 CONVERTER = os.environ.get("CONVERTER", "https://roblox-decal-converter.quincianf3x.workers.dev")
 DETAILS = os.environ.get("DETAILS", "https://economy.roblox.com/v2/assets")
 PAUSE = float(os.environ.get("PAUSE", ".5"))
+CHECK_KIND = "THUMBS" not in os.environ
 KINDS = {".png", ".jpg", ".webp", ".ogg", ".mp3", ".wav"}
 home, noise = pathlib.Path("decals"), pathlib.Path("sounds")
 REFUSED = pathlib.Path("refused.json")        # Roblox said no. Delete a line there to try it again
@@ -120,6 +121,8 @@ def main():
                 if d.get("state") != "Completed" and d: refused[i] = "blocked, deleted or not a decal"; continue
                 failed[i] = "no answer for this one"
                 if not d or not trusted(d["imageUrl"]): continue
+                if CHECK_KIND and not re.search(r"/(Image|Decal)/", d["imageUrl"]):      # a sound or mesh only has an icon here
+                    refused[i] = "not a picture"; del failed[i]; continue
                 try: b = get(d["imageUrl"])
                 except OSError as e: failed[i] = str(e); continue
                 if b[:4] == b"\x89PNG":
