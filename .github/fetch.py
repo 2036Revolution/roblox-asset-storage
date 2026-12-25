@@ -1,7 +1,8 @@
-"""Downloads the decals in publish.txt that are not here yet, then writes index.json."""
+"""Downloads the decals in publish.txt (and all.txt, when the repo is private) that are not here yet, then writes index.json."""
 import json, os, pathlib, re, time, urllib.error, urllib.parse, urllib.request
 
 THUMBS = os.environ.get("THUMBS", "https://thumbnails.roblox.com/v1/assets")
+MORE = os.environ.get("MORE", "https://roblox-decal-converter.quincianf3x.workers.dev/v1/ids")
 KINDS = {".png", ".jpg", ".webp"}
 home = pathlib.Path("decals")
 have = lambda: {f.stem: f for f in sorted(home.iterdir()) if f.suffix in KINDS and re.fullmatch(r"[1-9]\d{0,15}", f.stem)}
@@ -23,7 +24,12 @@ def trusted(link):
     return "THUMBS" in os.environ or u.scheme == "https" and re.search(r"(^|\.)rbxcdn\.com$", u.hostname or "")
 
 def main():
-    ids = re.findall(r"(?m)^\s*([1-9]\d{0,15})\b", pathlib.Path("publish.txt").read_text())
+    text = pathlib.Path("publish.txt").read_text()
+    if os.environ.get("PRIVATE") == "true":      # the full list has other people's decals: never on a public repo
+        text += "\n" + pathlib.Path("all.txt").read_text()
+        try: text += "\n" + get(MORE).decode()   # IDs sent from the Roblox tab in Godot
+        except OSError as e: print("::warning::No new IDs from the converter:", e)
+    ids = re.findall(r"(?m)^\s*([1-9]\d{0,15})\b", text)
     todo = [i for i in dict.fromkeys(ids) if i not in have()]
     failed = {}
     for go in range(4):                      # Roblox sometimes needs a moment to make the picture

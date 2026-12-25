@@ -2,9 +2,9 @@ name: Download decals
 on:
   push:
     branches: [main]
-    paths: [publish.txt, 'decals/**', '.github/**']
+    paths: [publish.txt, all.txt, 'decals/**', '.github/**']
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '23 */2 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,7 +15,9 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/fetch.py
+      - run: PRIVATE=$(gh api "repos/$GITHUB_REPOSITORY" --jq .private || echo unknown) python3 .github/fetch.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       - run: |
           git add decals index.json
           git diff --cached --quiet && exit 0
