@@ -14,3 +14,6 @@ Decals and sounds for our Godot countryball roleplay game.
 Upload it to `decals/`, named with its ID, like `123456.png`. Yours is never replaced.
 
 Links look like this: `https://raw.githubusercontent.com/2036Revolution/roblox-asset-storage/main/decals/123456.png`
+
+## Credits
+- Icons of the building tools: [Building Tools by F3X](https://github.com/F3XTeam/RBX-Building-Tools), made by GigsD4X and the F3X team.
