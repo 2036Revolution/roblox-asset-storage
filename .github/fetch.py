@@ -2,16 +2,17 @@
 import json, os, pathlib, re, time, urllib.error, urllib.parse, urllib.request
 
 THUMBS = os.environ.get("THUMBS", "https://thumbnails.roblox.com/v1/assets")
-MORE = os.environ.get("MORE", "https://roblox-decal-converter.quincianf3x.workers.dev/v1/ids")
-KINDS = {".png", ".jpg", ".webp"}
-home = pathlib.Path("decals")
-have = lambda: {f.stem: f for f in sorted(home.iterdir()) if f.suffix in KINDS and re.fullmatch(r"[1-9]\d{0,15}", f.stem)}
+CONVERTER = os.environ.get("CONVERTER", "https://roblox-decal-converter.quincianf3x.workers.dev")
+KINDS = {".png", ".jpg", ".webp", ".ogg", ".mp3", ".wav"}
+home, noise = pathlib.Path("decals"), pathlib.Path("sounds")
+REFUSED = pathlib.Path("refused.json")        # Roblox said no. Delete a line there to try it again
+have = lambda: {f.stem: f for f in sorted([*home.iterdir(), *noise.iterdir()]) if f.suffix in KINDS and re.fullmatch(r"[1-9]\d{0,15}", f.stem)}
 
-def get(url):
+def get(url, most=9_000_000):
     for wait in (5, 20, 60, 0):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "roblox-asset-storage"}), timeout=40) as r:
-                return r.read(9_000_000)
+                return r.read(most)
         except urllib.error.HTTPError as e:
             if e.code != 429 and e.code < 500: raise
         except OSError:
@@ -23,14 +24,37 @@ def trusted(link):
     u = urllib.parse.urlparse(link)
     return "THUMBS" in os.environ or u.scheme == "https" and re.search(r"(^|\.)rbxcdn\.com$", u.hostname or "")
 
+def kind(b):
+    if b[:4] == b"OggS": return "ogg"
+    if b[:4] == b"RIFF": return "wav"
+    if b[:3] == b"ID3" or b[:1] == b"\xff" and b[1] >= 0xe0: return "mp3"
+
+def sounds(refused, failed):
+    """Roblox only gives sounds to a key. The converter has it, and only gives out the IDs in sounds.txt."""
+    for i in re.findall(r"(?m)^([1-9]\d{0,15})\b", pathlib.Path("sounds.txt").read_text()):
+        if i in refused or i in have(): continue
+        try: b = get(f"{CONVERTER}/v1/sound/{i}", 26_000_000)
+        except urllib.error.HTTPError as e:
+            why = e.read(200).decode(errors="replace")
+            if e.code == 410: refused[i] = why
+            else:
+                failed["sounds"] = why        # the same for all of them, so stop
+                return
+            continue
+        except OSError as e: failed[i] = str(e); continue
+        if kind(b): (noise / f"{i}.{kind(b)}").write_bytes(b)
+        else: refused[i] = "not a sound"
+        time.sleep(.3)
+
 def main():
     text = pathlib.Path("publish.txt").read_text()
     if os.environ.get("PRIVATE") == "true":      # the full list has other people's decals: never on a public repo
         text += "\n" + pathlib.Path("all.txt").read_text()
-        try: text += "\n" + get(MORE).decode()   # IDs sent from the Roblox tab in Godot
+        try: text += "\n" + get(CONVERTER + "/v1/ids").decode()   # IDs sent from the Roblox tab in Godot
         except OSError as e: print("::warning::No new IDs from the converter:", e)
     ids = re.findall(r"(?m)^\s*([1-9]\d{0,15})\b", text)
-    todo = [i for i in dict.fromkeys(ids) if i not in have()]
+    refused = json.loads(REFUSED.read_text()) if REFUSED.exists() else {}
+    todo = [i for i in dict.fromkeys(ids) if i not in have() and i not in refused]
     failed = {}
     for go in range(4):                      # Roblox sometimes needs a moment to make the picture
         again = []
@@ -45,8 +69,9 @@ def main():
             for i in some:
                 d = seen.get(i, {})
                 if d.get("state") == "Pending": again.append(i); continue
-                failed[i] = "blocked, deleted or not a decal"
-                if d.get("state") != "Completed" or not trusted(d["imageUrl"]): continue
+                if d.get("state") != "Completed" and d: refused[i] = "blocked, deleted or not a decal"; continue
+                failed[i] = "no answer for this one"
+                if not d or not trusted(d["imageUrl"]): continue
                 try: b = get(d["imageUrl"])
                 except OSError as e: failed[i] = str(e); continue
                 if b[:4] == b"\x89PNG":
@@ -56,9 +81,11 @@ def main():
         if not todo: break
         time.sleep(15)
     failed.update({i: "Roblox did not finish it, trying again later" for i in todo})
+    if os.environ.get("PRIVATE") == "true": sounds(refused, failed)
+    REFUSED.write_text(json.dumps(refused, indent=0) + "\n")
     index = {i: str(f) for i, f in sorted(have().items(), key=lambda x: int(x[0]))}
     pathlib.Path("index.json").write_text(json.dumps(index, indent=0) + "\n")
-    print(len(index), "decals in the repo")
+    print(len(index), "files in the repo,", len(refused), "refused by Roblox")
     for i, why in failed.items(): print(f"::warning::{i}: {why}")
 
 if __name__ == "__main__": main()

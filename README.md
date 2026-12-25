@@ -1,8 +1,8 @@
 # roblox-asset-storage
 
-Decals for our Godot countryball roleplay game.
+Decals and sounds for our Godot countryball roleplay game.
 
-- **While this repo is private:** every decal in `all.txt` is downloaded automatically, plus new IDs sent from Godot. It checks every 2 hours.
+- **While this repo is private:** every decal in `all.txt` and every sound in `sounds.txt` is downloaded automatically, plus new IDs sent from Godot. It checks every 2 hours.
 - **While it is public:** only `publish.txt` is downloaded. Put only decals there that we made or may share.
 
 ## Add a decal by ID
