@@ -35,18 +35,17 @@ def kind(b):
     if b[:3] == b"ID3" or b[:1] == b"\xff" and b[1] >= 0xe0: return "mp3"
 
 def smaller(b):
-    """Makes an mp3 at a quality you can't tell from the original (VBR V2). If the original is already smaller, that one stays:
-    converting it again would only make it bigger and worse."""
+    """Roblox mostly gives ogg, which is already small. Only wav is huge, so that becomes ogg."""
     try:
         if not shutil.which("ffmpeg"): subprocess.run("sudo apt-get update -qq && sudo apt-get install -qq -y ffmpeg", shell=True, check=True, stdout=subprocess.DEVNULL)
         with tempfile.TemporaryDirectory() as t:
-            a, o = pathlib.Path(t, f"a.{kind(b)}"), pathlib.Path(t, "o.mp3")
+            a, o = pathlib.Path(t, "a.wav"), pathlib.Path(t, "o.ogg")
             a.write_bytes(b)
-            subprocess.run(["ffmpeg", "-v", "error", "-i", a, "-map", "0:a:0", "-map_metadata", "-1", "-c:a", "libmp3lame", "-q:a", "2", o], check=True, timeout=120)
+            subprocess.run(["ffmpeg", "-v", "error", "-i", a, "-vn", "-c:a", "libvorbis", "-q:a", "6", o], check=True, timeout=120)
             new = o.read_bytes()
-            return new if kind(new) == "mp3" and len(new) < len(b) else b
+            return new if kind(new) == "ogg" and len(new) < len(b) else b
     except (OSError, subprocess.SubprocessError) as e:
-        print("::warning::Kept a sound as it is:", e)
+        print("::warning::Kept a wav as it is:", e)
         return b
 
 NAMES = noise / "names.txt"                   # id, tab, name of every sound
@@ -114,7 +113,7 @@ def sounds(ids, refused, failed):
                 return
             continue
         except OSError as e: failed[i] = str(e); continue
-        if kind(b): b = smaller(b)
+        if kind(b) == "wav": b = smaller(b)
         if kind(b): (noise / f"{i}.{kind(b)}").write_bytes(b)
         else: refused[i] = "not a sound"
         time.sleep(PAUSE)

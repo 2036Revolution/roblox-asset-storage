@@ -16,7 +16,7 @@ Upload it to `decals/`, named with its ID, like `123456.png`. Yours is never rep
 Links look like this: `https://raw.githubusercontent.com/2036Revolution/roblox-asset-storage/main/decals/123456.png`
 
 ## Sounds
-Each sound is `sounds/<ID>.mp3`, or `.ogg` when the original was already smaller than an mp3. `sounds/names.txt` says which ID has which name: ID, tab, name.
+Each sound is `sounds/<ID>.ogg` or `.mp3`, just as Roblox has it. Only `.wav` is turned into `.ogg`, because it is huge. `sounds/names.txt` says which ID has which name: ID, tab, name.
 
 ## Credits
 - Icons of the building tools: [Building Tools by F3X](https://github.com/F3XTeam/RBX-Building-Tools), made by GigsD4X and the F3X team.
